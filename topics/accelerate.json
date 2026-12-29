@@ -1,0 +1,133 @@
+{
+  "topic": "accelerate",
+  "letter": "A",
+  "title": "Accelerate",
+  "topicPill": "• VOCAB POWER • ACCELERATE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əkˈsel.ə.reɪt/",
+  "meaning": "To begin to move faster, or to cause a process or growth to happen more quickly.",
+  "meaningHindi": "Gati badhana, tezi se aage badhna ya jaldi karwana",
+  "etymology": "Latin ad- (to) + celer (swift, fast) → accelerare (to hasten) → accelerate",
+  "mnemonic": "ACCELERATOR = just like pressing the car accelerator pedal boosts speed instantly",
+  "synonyms": ["hasten", "quicken", "expedite", "boost"],
+  "antonyms": ["decelerate", "slow", "delay", "halt"],
+  "exampleSentence": "Better digital tools helped the small studio accelerate its animation projects.",
+  "exampleHindi": "Behtar digital tools ne chhote studio ko apne animation projects ki gati badhane mein madad ki.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#120F0A",
+    "groundInner": "#261F14",
+    "surface": "#33291A",
+    "border": "rgba(245, 158, 11, 0.22)",
+    "grid": "rgba(245, 158, 11, 0.06)",
+    "ink": "#FFFBEB",
+    "muted": "#CBB99B",
+    "accent": "#F59E0B",
+    "accent2": "#F43F5E",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#F59E0B"
+  },
+  "audioPath": "vocab/A/sound/accelerate.wav",
+  "syncPath": "vocab/A/sound/accelerate.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCELERATE",
+      "heroMode": "svg",
+      "visual": "Sleek glowing amber speedometer needle sweeping briskly upward with dynamic horizontal motion streaks.",
+      "text_devanagari": "गाड़ी में एक्सीलरेटर दबाते ही रफ़्तार दोगुनी हो जाती है! किसी काम या वाहन की गति बढ़ाने के लिए ऊर्जावान शब्द है, एक्सीलरेट!",
+      "text_caption": "Raftar aur gati tezi se badhana — word hai: accelerate!",
+      "callouts": [
+        { "label": "BOOST SPEED", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCELERATE",
+      "heroMode": "svg",
+      "visual": "Word Card showing accelerate (verb), /əkˈsel.ə.reɪt/ (uk-SEL-uh-rayt), with rising arrow curve.",
+      "text_devanagari": "एक्सीलरेट एक वर्ब है, और इसका सही उच्चारण है, अक-सेल-अ-रेट। इसका मतलब होता है ज़्यादा तेज़ी से आगे बढ़ना, या किसी प्रक्रिया, योजना और बदलाव को जल्दी पूरा करवाना। आसान हिंदी में, गति बढ़ाना या रफ़्तार तेज़ करना।",
+      "text_caption": "Accelerate ek verb hai, uk-SEL-uh-rayt. Meaning: move or happen faster — gati badhana.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "gold", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əkˈsel.ə.reɪt/", "color": "coral", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCELERATE",
+      "heroMode": "svg",
+      "visual": "Stylized glowing car pedal pressing down and launching twin speed chevrons.",
+      "text_devanagari": "इसे याद रखने के लिए किसी नई ट्रिक की ज़रूरत ही नहीं है। गाड़ी के एक्सीलरेटर पैडल को याद करो। जैसे ही उसे दबाते हो, गाड़ी की स्पीड बढ़ जाती है — बस वही एक्शन एक्सीलरेट कहलाता है।",
+      "text_caption": "Easy trick: CAR ACCELERATOR pedal! Jaise pedal dabate hi speed badhe = accelerate.",
+      "callouts": [
+        { "label": "like ACCELERATOR", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "faster motion", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCELERATE",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ad- (to) + celer (swift) → accelerare → accelerate.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा से निकली हैं। ऐब नहीं बल्कि ऐड यानी की ओर, और सेलर यानी बहुत तेज़ या फुर्तीला। दोनों मिलकर बने एक्सेलरेरे, जिसका मतलब था किसी चीज़ में तेज़ी लाना। यही शब्द इंग्लिश में एक्सीलरेट बना।",
+      "text_caption": "Latin ad- (to) + celer (swift, fast) → accelerare → English accelerate.",
+      "callouts": [
+        { "label": "ad- = toward", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "celer = swift", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCELERATE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (hasten, quicken, expedite, boost) vs Antonyms (decelerate, slow, delay, halt).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, हेसन, क्विकन, एक्सपेडाइट, और बूस्ट, जिनका मतलब है तेज़ी लाना और काम जल्दी निपटाना। वहीं इसके उल्टे एंटोनिम्स हैं, डिसेलरेट, स्लो, डिले, और हॉल्ट, यानी रफ़्तार धीमी करना, देर लगाना या पूरी तरह रोक देना।",
+      "text_caption": "Synonyms: hasten, quicken, expedite, boost. Antonyms: decelerate, slow, delay, halt.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Hasten / Boost", "desc": "hasten • quicken • expedite • boost" },
+        { "badge": "ANTONYMS", "title": "Slow / Halt", "desc": "decelerate • slow • delay • halt" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCELERATE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting accelerate with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। बेटर डिजिटल टूल्स हेल्प्ड द स्मॉल स्टूडियो एक्सीलरेट इट्स ऐनिमेशन प्रोजेक्ट्स। हिंदी में इसका मतलब है, बेहतर डिजिटल टूल्स ने उस छोटे स्टूडियो को अपने ऐनिमेशन प्रोजेक्ट्स की गति तेज़ी से बढ़ाने में मदद की।",
+      "text_caption": "Better digital tools helped the small studio accelerate its animation projects.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCELERATE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। एक्सीलरेट, याद रखो कार के एक्सीलरेटर पैडल से, मतलब गति बढ़ाना। अब दिमाग़ में एक्सीलरेट से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: accelerate — gati badhana, tezi lana. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "accelerate (v.)",
+        "meaning": "gati badhana • tezi se aage badhna",
+        "mnemonic": "like pressing a car ACCELERATOR",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

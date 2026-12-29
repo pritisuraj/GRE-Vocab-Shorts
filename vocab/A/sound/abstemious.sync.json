@@ -1,0 +1,58 @@
+{
+  "topic": "abstemious",
+  "audio": "abstemious.wav",
+  "duration": 107.55,
+  "fps": 30,
+  "frames": 3227,
+  "generatedAt": "2026-12-29T11:24:39.465Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 246
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 12.14,
+      "duration": 12.14
+    },
+    {
+      "index": 2,
+      "start": 12.14,
+      "end": 31.42,
+      "duration": 19.28
+    },
+    {
+      "index": 3,
+      "start": 31.42,
+      "end": 45.5,
+      "duration": 14.08
+    },
+    {
+      "index": 4,
+      "start": 45.5,
+      "end": 61.68,
+      "duration": 16.18
+    },
+    {
+      "index": 5,
+      "start": 61.68,
+      "end": 80.06,
+      "duration": 18.38
+    },
+    {
+      "index": 6,
+      "start": 80.06,
+      "end": 96.95,
+      "duration": 16.89
+    },
+    {
+      "index": 7,
+      "start": 96.95,
+      "end": 107.55,
+      "duration": 10.6
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "topic": "academic",
+  "letter": "A",
+  "title": "Academic",
+  "topicPill": "• VOCAB POWER • ACADEMIC",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/ˌæk.əˈdem.ɪk/",
+  "meaning": "Relating to education, schools, universities, or scholarly study; also purely theoretical rather than practical.",
+  "meaningHindi": "Shikshanik, padhai-likhai ya vishwavidyalaya se juda hua",
+  "etymology": "Greek Akademos (legendary Athenian hero) → Akademeia (Plato's garden school) → academic",
+  "mnemonic": "ACADEMY + -IC = anything connected to a school, college, library, or scholarly research",
+  "synonyms": ["scholarly", "educational", "theoretical", "collegiate"],
+  "antonyms": ["practical", "vocational", "hands-on", "applied"],
+  "exampleSentence": "Strong reading habits always lead to steady academic progress in every subject.",
+  "exampleHindi": "Mazboot padhne ki aadat har vishay mein lagatar shikshanik pragati ki taraf le jaati hai.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#150C10",
+    "groundInner": "#291720",
+    "surface": "#361F2A",
+    "border": "rgba(251, 113, 133, 0.22)",
+    "grid": "rgba(251, 113, 133, 0.06)",
+    "ink": "#FFF1F2",
+    "muted": "#CFAAB3",
+    "accent": "#FB7185",
+    "accent2": "#FBBF24",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#FB7185"
+  },
+  "audioPath": "vocab/A/sound/academic.wav",
+  "syncPath": "vocab/A/sound/academic.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACADEMIC",
+      "heroMode": "svg",
+      "visual": "Glowing brass graduation cap hovering cleanly above stacked burgundy hardcover books and sparkling quill.",
+      "text_devanagari": "स्कूल की किताबें हों, कॉलेज रिसर्च हो या लाइब्रेरी चर्चा — पढ़ाई-लिखाई और उच्च शिक्षा से जुड़े हर पहलू के लिए शब्द है, ऐकडेमिक!",
+      "text_caption": "School, college aur padhai-likhai se judi har cheez — word hai: academic!",
+      "callouts": [
+        { "label": "SCHOLARLY WORLD", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACADEMIC",
+      "heroMode": "svg",
+      "visual": "Word Card showing academic (adjective), /ˌæk.əˈdem.ɪk/ (ak-uh-DEM-ik), with open book icon.",
+      "text_devanagari": "ऐकडेमिक एक एडजेक्टिव है, और इसका सही उच्चारण है, ऐक-अ-डेम-इक। इसका मतलब होता है शिक्षा, स्कूल, विश्वविद्यालय या गंभीर अध्ययन से जुड़ा हुआ। कई बार इसका उपयोग किसी ऐसी बात के लिए भी होता है जो केवल सैद्धांतिक हो।",
+      "text_caption": "Academic ek adjective hai, ak-uh-DEM-ik. Meaning: related to education and study — shikshanik.",
+      "callouts": [
+        { "label": "Adjective", "color": "gold", "from": [220, 620], "to": [360, 730] },
+        { "label": "/ˌæk.əˈdem.ɪk/", "color": "coral", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACADEMIC",
+      "heroMode": "svg",
+      "visual": "Glowing pillar arch reading ACADEMY + -IC leading into a bright scholarly dome.",
+      "text_devanagari": "इसे याद रखने के लिए बस अपना पुराना परिचित शब्द याद रखो, ऐकैडमी। स्कूल या कोचिंग ऐकैडमी से जो भी चीज़ जुड़ी हो — चाहे किताबें, साल या प्रदर्शन — उसे ऐकडेमिक कहते हैं। सीधा कनेक्शन, बिल्कुल आसान।",
+      "text_caption": "Easy trick: ACADEMY + -IC! School ya college academy se juda sab kuch = academic.",
+      "callouts": [
+        { "label": "from ACADEMY", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "study related", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACADEMIC",
+      "heroMode": "svg",
+      "visual": "Root flow: Greek Akademeia (Plato's garden school) → Latin academia → English academic.",
+      "text_devanagari": "इसकी कहानी बड़ी रोचक है। प्राचीन एथेंस में महान दार्शनिक प्लेटो ने एक बाग़ के पास अपना स्कूल खोला था, जिसका नाम था ऐकैडमिया। यहीं से लैटिन होते हुए इंग्लिश में पढ़ाई और ज्ञान से जुड़ा हर शब्द ऐकडेमिक बन गया।",
+      "text_caption": "Greek Akademeia (Plato's garden school) → Latin academia → English academic.",
+      "callouts": [
+        { "label": "Akademeia", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "Plato's school", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACADEMIC",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (scholarly, educational, theoretical, collegiate) vs Antonyms (practical, vocational, hands-on, applied).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, स्कॉलरली, एजुकेशनल, थ्योरिटिकल, और कॉलेजिएट, जिनका मतलब है शैक्षणिक और अध्ययनशील। वहीं इसके उल्टे एंटोनिम्स हैं, प्रैक्टिकल, वोकेशनल, हैंड्स-ऑन, और अप्लाइड, यानी जो किताबी ज्ञान से हटकर सीधे काम और व्यावहारिक अनुभव से जुड़ा हो।",
+      "text_caption": "Synonyms: scholarly, educational, theoretical, collegiate. Antonyms: practical, vocational, hands-on, applied.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Scholarly / Study", "desc": "scholarly • educational • theoretical • collegiate" },
+        { "badge": "ANTONYMS", "title": "Practical / Applied", "desc": "practical • vocational • hands-on • applied" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACADEMIC",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting academic with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। स्ट्रॉन्ग रीडिंग हैबिट्स ऑलवेज़ लीड टू स्टेडी ऐकडेमिक प्रोग्रेस इन एवरी सब्जेक्ट। हिंदी में इसका मतलब है, रोज़ाना अच्छी पढ़ाई की आदत हर विषय में लगातार और ठोस शैक्षणिक तरक़्क़ी की ओर ले जाती है।",
+      "text_caption": "Strong reading habits always lead to steady academic progress in every subject.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACADEMIC",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। ऐकडेमिक, याद रखो प्लेटो की ऐकैडमी से, मतलब शिक्षा और पढ़ाई से जुड़ा। अब दिमाग़ में ऐकडेमिक से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: academic — shikshanik, padhai se juda. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "academic (adj.)",
+        "meaning": "shikshanik • padhai-likhai se juda",
+        "mnemonic": "from ACADEMY = school & university life",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "topic": "abysmal",
+  "letter": "A",
+  "title": "Abysmal",
+  "topicPill": "• VOCAB POWER • ABYSMAL",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/əˈbɪz.məl/",
+  "meaning": "Extremely bad, terrible, or shockingly low in quality; also impossibly deep.",
+  "meaningHindi": "Behad kharab, ghatiya ya athah gehra",
+  "etymology": "Greek a- (without) + byssos (bottom) → abyssos → Late Latin abyssimus + -al → abysmal",
+  "mnemonic": "ABYSS + -MAL = performance or quality that falls straight into a bottomless pit",
+  "synonyms": ["dreadful", "awful", "atrocious", "pathetic"],
+  "antonyms": ["excellent", "superb", "splendid", "outstanding"],
+  "exampleSentence": "The team apologized for its abysmal fielding during the championship final.",
+  "exampleHindi": "Team ne championship final ke dauran apni behad kharab fielding ke liye maafi maangi.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#07090F",
+    "groundInner": "#111724",
+    "surface": "#182133",
+    "border": "rgba(100, 116, 139, 0.25)",
+    "grid": "rgba(100, 116, 139, 0.06)",
+    "ink": "#F8FAFC",
+    "muted": "#9AA8BC",
+    "accent": "#64748B",
+    "accent2": "#38BDF8",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#38BDF8"
+  },
+  "audioPath": "vocab/A/sound/abysmal.wav",
+  "syncPath": "vocab/A/sound/abysmal.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABYSMAL",
+      "heroMode": "svg",
+      "visual": "A glowing performance meter plunging straight off the bottom of a deep slate trench.",
+      "text_devanagari": "जब कोई स्कोर या सर्विस इतनी बुरी हो कि पाताल में गिर जाए! ऐसी बेहद ख़राब हालत के लिए दमदार शब्द है, अबिज़्मल!",
+      "text_caption": "Itna behad kharab ki bilkul gaddhe mein gir jaye — word hai: abysmal!",
+      "callouts": [
+        { "label": "SHOCKINGLY BAD", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABYSMAL",
+      "heroMode": "svg",
+      "visual": "Word Card showing abysmal (adjective), /əˈbɪz.məl/ (uh-BIZ-mul), with plummeting graph arrow.",
+      "text_devanagari": "अबिज़्मल एक एडजेक्टिव है, और इसका सही उच्चारण है, अ-बिज़-मल। इसका मुख्य मतलब होता है बेहद घटिया, दयनीय या शर्मनाक रूप से ख़राब। कभी-कभी इसका इस्तेमाल बहुत ज़्यादा या अथाह गहराई बताने के लिए भी किया जाता है।",
+      "text_caption": "Abysmal ek adjective hai, uh-BIZ-mul. Meaning: extremely bad or bottomlessly deep — behad kharab.",
+      "callouts": [
+        { "label": "Adjective", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbɪz.məl/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABYSMAL",
+      "heroMode": "svg",
+      "visual": "Glowing rating star dropping down into a deep dark abyssal pit labeled ABYSS + MAL.",
+      "text_devanagari": "इसे याद रखने की कमाल की ट्रिक देखो। अबिज़्मल में दो हिस्से दिखते हैं, अबिस यानी गहरी खाई, और मल यानी गंदा या ख़राब। जब किसी चीज़ की क्वालिटी इतनी गिर जाए कि सीधी गहरी खाई में समा जाए, बस वही अबिज़्मल है।",
+      "text_caption": "Easy trick: ABYSS (gehri khaai) + MAL (bura)! Itna kharab ki khaai mein gir jaye = abysmal.",
+      "callouts": [
+        { "label": "ABYSS = pit", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "MAL = bad", "color": "cyan", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABYSMAL",
+      "heroMode": "svg",
+      "visual": "Root flow: Greek a- (without) + byssos (bottom) → abyssos → abysmal.",
+      "text_devanagari": "इसकी जड़ें प्राचीन ग्रीक भाषा से निकली हैं। अ का मतलब बिना, और बिसोस का मतलब तल या किनारा। मिलाकर बना अबिसोस, यानी बिना तली की अथाह खाई। यहीं से लैटिन होते हुए इंग्लिश में आज का शब्द अबिज़्मल बना।",
+      "text_caption": "Greek a- (without) + byssos (bottom) → abyssos → English abysmal.",
+      "callouts": [
+        { "label": "a- = without", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "byssos = bottom", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABYSMAL",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (dreadful, awful, atrocious, pathetic) vs Antonyms (excellent, superb, splendid, outstanding).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, ड्रेडफ़ुल, ऑफ़ुल, एट्रोशियस, और पैथेटिक, जिनका मतलब है बेहद ख़राब या दयनीय। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, एक्सीलेंट, सुपर्ब, स्प्लेंडिड, और आउटस्टैंडिंग, यानी बहुत शानदार, उम्दा और तारीफ़ के क़ाबिल प्रदर्शन।",
+      "text_caption": "Synonyms: dreadful, awful, atrocious, pathetic. Antonyms: excellent, superb, splendid, outstanding.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Dreadful / Awful", "desc": "dreadful • awful • atrocious • pathetic" },
+        { "badge": "ANTONYMS", "title": "Excellent / Superb", "desc": "excellent • superb • splendid • outstanding" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABYSMAL",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abysmal with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द टीम अपोलोजाइज़्ड फ़ॉर इट्स अबिज़्मल फ़ील्डिंग ड्यूरिंग द चैंपियनशिप फ़ाइनल। हिंदी में इसका मतलब है, टीम ने चैंपियनशिप फ़ाइनल के दौरान अपनी बेहद ख़राब और निराशाजनक फ़ील्डिंग के लिए माफ़ी माँगी।",
+      "text_caption": "The team apologized for its abysmal fielding during the championship final.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABYSMAL",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। अबिज़्मल, याद रखो गहरी खाई और ख़राब प्रदर्शन से, मतलब घटिया या अथाह गहरा। अब दिमाग़ में अबिज़्मल से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abysmal — behad kharab ya athah gehra. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abysmal (adj.)",
+        "meaning": "behad kharab • athah gehra",
+        "mnemonic": "ABYSS + MAL = dropped into a deep pit",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

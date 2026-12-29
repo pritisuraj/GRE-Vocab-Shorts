@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>abstinence — Hook</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="1" data-duration="12.000" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#67E8F9" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
+        <circle cx="540" cy="740" r="590" stroke="#818CF8" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="w-topbar">
+      <div class="w-hero-badge">
+        <div class="w-eyebrow">• VOCAB POWER •</div>
+        <div class="w-word">ABSTINENCE</div>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="scene-card">
+        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+          <defs>
+      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#67E8F9" stop-opacity="0.34"/><stop offset="100%" stop-color="#0C1015" stop-opacity="0"/></radialGradient>
+    </defs>
+    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
+    <g id="hero-float">
+      <rect x="200" y="160" width="480" height="360" rx="34" fill="#202E3D" stroke="#67E8F9" stroke-width="6"/>
+      <rect x="200" y="160" width="480" height="82" rx="34" fill="#17212C" stroke="#67E8F9" stroke-width="4"/>
+      <text x="440" y="214" text-anchor="middle" fill="#FACC15" font-size="30" font-weight="900" letter-spacing="4">30-DAY STREAK</text>
+      <g fill="#34D399">
+        <rect x="248" y="276" width="68" height="68" rx="14"/><rect x="336" y="276" width="68" height="68" rx="14"/>
+        <rect x="424" y="276" width="68" height="68" rx="14"/><rect x="512" y="276" width="68" height="68" rx="14"/>
+        <rect x="248" y="366" width="68" height="68" rx="14"/><rect x="336" y="366" width="68" height="68" rx="14"/>
+        <rect x="424" y="366" width="68" height="68" rx="14"/><rect x="512" y="366" width="68" height="68" rx="14" fill="#67E8F9"/>
+      </g>
+    </g>
+          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
+          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+        </svg>
+        <div id="co-main" class="callout-pill cyan" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
+          DAILY DISCIPLINE
+        </div>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Kisi buri aadat se lambe samay tak sanyam aur parhez rakhna — word hai: abstinence!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("abstinence-scene-01", 12.000, function (tl, ctx) {
+      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
+      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
+      ctx.ambient.pulse(tl, "#hero-aura", 12.000, 1.09, 3.0);
+      ctx.ambient.float(tl, "#hero-float", 12.000, -8, 3.4);
+      ctx.ambient.pulse(tl, ".w-hero-badge", 12.000, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

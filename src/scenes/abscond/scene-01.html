@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>abscond — Hook</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="1" data-duration="13.260" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#2DD4BF" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
+        <circle cx="540" cy="740" r="590" stroke="#FBBF24" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="w-topbar">
+      <div class="w-hero-badge">
+        <div class="w-eyebrow">• VOCAB POWER •</div>
+        <div class="w-word">ABSCOND</div>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="scene-card">
+        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+          <defs>
+      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.34"/><stop offset="100%" stop-color="#081414" stop-opacity="0"/></radialGradient>
+    </defs>
+    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
+    <g id="hero-float">
+      <rect x="200" y="130" width="320" height="400" rx="26" fill="#183636" stroke="#2DD4BF" stroke-width="5"/>
+      <rect x="234" y="164" width="252" height="332" rx="14" fill="#081414" stroke="#FBBF24" stroke-opacity="0.5" stroke-width="3"/>
+      <path d="M360 164 L360 496" stroke="#2DD4BF" stroke-opacity="0.35" stroke-width="3"/>
+      <circle cx="430" cy="245" r="28" fill="#2DD4BF"/>
+      <path d="M398 300 Q450 280 486 332 L540 390" stroke="#2DD4BF" stroke-width="24" stroke-linecap="round" fill="none"/>
+      <path d="M430 330 L402 440 L464 468" stroke="#2DD4BF" stroke-width="20" stroke-linecap="round" fill="none"/>
+      <g fill="#FACC15" opacity="0.85">
+        <ellipse cx="578" cy="442" rx="16" ry="8" transform="rotate(-12 578 442)"/>
+        <ellipse cx="634" cy="416" rx="14" ry="7" transform="rotate(-18 634 416)" opacity="0.7"/>
+        <ellipse cx="688" cy="384" rx="12" ry="6" transform="rotate(-24 688 384)" opacity="0.5"/>
+        <ellipse cx="734" cy="348" rx="9" ry="5" transform="rotate(-28 734 348)" opacity="0.3"/>
+      </g>
+    </g>
+          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
+          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+        </svg>
+        <div id="co-main" class="callout-pill mint" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
+          SECRET ESCAPE
+        </div>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Chupke se bina kisi ko bataye faraar ho jaana — word hai: abscond!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("abscond-scene-01", 13.260, function (tl, ctx) {
+      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
+      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
+      ctx.ambient.pulse(tl, "#hero-aura", 13.260, 1.09, 3.0);
+      ctx.ambient.float(tl, "#hero-float", 13.260, -8, 3.4);
+      ctx.ambient.pulse(tl, ".w-hero-badge", 13.260, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

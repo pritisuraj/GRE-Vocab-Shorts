@@ -1,0 +1,133 @@
+{
+  "topic": "abscond",
+  "letter": "A",
+  "title": "Abscond",
+  "topicPill": "• VOCAB POWER • ABSCOND",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əbˈskɒnd/",
+  "meaning": "To leave hurriedly and secretly, typically to escape capture or legal trouble.",
+  "meaningHindi": "Chupke se bhaag nikalna, faraar ho jaana",
+  "etymology": "Latin ab- (away) + condere (to hide or put away) → abscondere → abscond",
+  "mnemonic": "AB + SECOND = vanishing in a single second without leaving a trace",
+  "synonyms": ["flee", "escape", "bolt", "decamp"],
+  "antonyms": ["stay", "remain", "surrender", "appear"],
+  "exampleSentence": "The dishonest cashier tried to abscond with the store savings before sunrise.",
+  "exampleHindi": "Beimaan cashier suryoday se pehle dukan ki bachat lekar faraar hone ki koshish kar raha tha.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#081414",
+    "groundInner": "#112929",
+    "surface": "#183636",
+    "border": "rgba(45, 212, 191, 0.2)",
+    "grid": "rgba(45, 212, 191, 0.06)",
+    "ink": "#F0FDFA",
+    "muted": "#9AC4BF",
+    "accent": "#2DD4BF",
+    "accent2": "#FBBF24",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#2DD4BF"
+  },
+  "audioPath": "vocab/A/sound/abscond.wav",
+  "syncPath": "vocab/A/sound/abscond.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABSCOND",
+      "heroMode": "svg",
+      "visual": "Shadowy silhouetted figure slipping through an open window into misty teal night with fading footprints.",
+      "text_devanagari": "रात के सन्नाटे में, बिना भनक लगे, कोई क़ैदी चुपचाप रफ़ूचक्कर हो जाए! यूँ छिपकर फ़रार होने के लिए इंग्लिश में सटीक शब्द है, एब्सकॉन्ड!",
+      "text_caption": "Chupke se bina kisi ko bataye faraar ho jaana — word hai: abscond!",
+      "callouts": [
+        { "label": "SECRET ESCAPE", "color": "mint", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABSCOND",
+      "heroMode": "svg",
+      "visual": "Word Card showing abscond (verb), /əbˈskɒnd/ (ub-SKOND), with fleeing arrow.",
+      "text_devanagari": "एब्सकॉन्ड एक वर्ब है, उच्चारण है अब-स्कॉन्ड। मतलब चुपके और जल्दबाज़ी में भाग निकलना, ख़ासकर गिरफ़्तारी या सज़ा से बचने के लिए। हिंदी में, फ़रार होना।",
+      "text_caption": "Abscond ek verb hai, ub-SKOND. Meaning: leave hurriedly and secretly to escape — faraar ho jaana.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "mint", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əbˈskɒnd/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABSCOND",
+      "heroMode": "svg",
+      "visual": "Glowing stopwatch ticking one second beside disappearing smoke silhouette.",
+      "text_devanagari": "इसे याद रखने की कमाल की ट्रिक देखो। एब्सकॉन्ड की आवाज़ सुनने में लगती है, एब्सेंट इन वन सेकंड। जो इंसान एक सेकंड में ही आँखों से ओझल हो जाए और बिना बताए ग़ायब हो जाए, समझ लो वो एब्सकॉन्ड कर गया।",
+      "text_caption": "Easy trick: ABSCOND = absent in a second! Ek second mein chupke se gaayab = abscond.",
+      "callouts": [
+        { "label": "absent in 1 sec", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "vanish fast", "color": "mint", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABSCOND",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + condere (to hide) → abscondere → abscond.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा से आई हैं। ऐब का मतलब दूर, और कॉन्डेरे का मतलब छिपकर रख देना या ग़ायब हो जाना। दोनों मिलकर बने एब्सकॉन्डेरे, यानी खुद को दूर छिपा लेना। यहीं से इंग्लिश में बना आज का शब्द, एब्सकॉन्ड।",
+      "text_caption": "Latin ab- (away) + condere (to hide) → abscondere → English abscond.",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "condere = hide", "color": "mint", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABSCOND",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (flee, escape, bolt, decamp) vs Antonyms (stay, remain, surrender, appear).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, फ़्ली, एस्केप, बोल्ट, और डीकैंप, जिनका मतलब है तेज़ी से चुपके भाग जाना। वहीं इसके उल्टे एंटोनिम्स हैं, स्टे, रिमेन, सरेंडर, और अपीयर, यानी वहीं रुकना, सामने आना या ख़ुद को क़ानून के हवाले कर देना।",
+      "text_caption": "Synonyms: flee, escape, bolt, decamp. Antonyms: stay, remain, surrender, appear.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Flee / Escape", "desc": "flee • escape • bolt • decamp" },
+        { "badge": "ANTONYMS", "title": "Stay / Surrender", "desc": "stay • remain • surrender • appear" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABSCOND",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abscond with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द डिसऑनेस्ट कैशियर ट्राइड टू एब्सकॉन्ड विद द स्टोर सेविंग्स बिफ़ोर सनराइज़। हिंदी में इसका मतलब है, वह बेईमान कैशियर सूरज उगने से पहले दुकान की सारी बचत लेकर चुपचाप फ़रार होने की कोशिश कर रहा था।",
+      "text_caption": "The dishonest cashier tried to abscond with the store savings before sunrise.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABSCOND",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। एब्सकॉन्ड, याद रखो एब्सेंट इन वन सेकंड से, मतलब चुपके से फ़रार होना। अब दिमाग़ में एब्सकॉन्ड से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abscond — chupke se faraar hona. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abscond (v.)",
+        "meaning": "chupke se bhaag nikalna • faraar hona",
+        "mnemonic": "absent in a SECOND = secret escape",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

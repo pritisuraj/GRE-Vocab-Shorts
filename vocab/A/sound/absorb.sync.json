@@ -1,0 +1,58 @@
+{
+  "topic": "absorb",
+  "audio": "absorb.wav",
+  "duration": 104.19,
+  "fps": 30,
+  "frames": 3126,
+  "generatedAt": "2026-12-29T11:23:11.193Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 236
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 12.16,
+      "duration": 12.16
+    },
+    {
+      "index": 2,
+      "start": 12.16,
+      "end": 24.92,
+      "duration": 12.76
+    },
+    {
+      "index": 3,
+      "start": 24.92,
+      "end": 42.58,
+      "duration": 17.66
+    },
+    {
+      "index": 4,
+      "start": 42.58,
+      "end": 55.52,
+      "duration": 12.94
+    },
+    {
+      "index": 5,
+      "start": 55.52,
+      "end": 76.3,
+      "duration": 20.78
+    },
+    {
+      "index": 6,
+      "start": 76.3,
+      "end": 93.18,
+      "duration": 16.88
+    },
+    {
+      "index": 7,
+      "start": 93.18,
+      "end": 104.19,
+      "duration": 11.01
+    }
+  ]
+}

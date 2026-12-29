@@ -1,0 +1,58 @@
+{
+  "topic": "abstract",
+  "audio": "abstract.wav",
+  "duration": 106.19,
+  "fps": 30,
+  "frames": 3186,
+  "generatedAt": "2026-12-29T11:25:34.156Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 236
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 9.98,
+      "duration": 9.98
+    },
+    {
+      "index": 2,
+      "start": 9.98,
+      "end": 22.24,
+      "duration": 12.26
+    },
+    {
+      "index": 3,
+      "start": 22.24,
+      "end": 39.26,
+      "duration": 17.02
+    },
+    {
+      "index": 4,
+      "start": 39.26,
+      "end": 55.46,
+      "duration": 16.2
+    },
+    {
+      "index": 5,
+      "start": 55.46,
+      "end": 76.82,
+      "duration": 21.36
+    },
+    {
+      "index": 6,
+      "start": 76.82,
+      "end": 94.5,
+      "duration": 17.68
+    },
+    {
+      "index": 7,
+      "start": 94.5,
+      "end": 106.19,
+      "duration": 11.69
+    }
+  ]
+}

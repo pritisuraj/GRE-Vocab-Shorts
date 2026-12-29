@@ -1,0 +1,133 @@
+{
+  "topic": "absolve",
+  "letter": "A",
+  "title": "Absolve",
+  "topicPill": "• VOCAB POWER • ABSOLVE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əbˈzɒlv/",
+  "meaning": "To officially declare someone free from guilt, blame, obligation, or punishment.",
+  "meaningHindi": "Dosh mukt karna, aarop ya zimmedari se azaad karna",
+  "etymology": "Latin ab- (away) + solvere (to loosen or set free) → absolvere → absolve",
+  "mnemonic": "AB + SOLVE = once a mystery or problem is SOLVED, the innocent person is freed from blame",
+  "synonyms": ["acquit", "exonerate", "pardon", "clear"],
+  "antonyms": ["blame", "convict", "condemn", "accuse"],
+  "exampleSentence": "The new security footage helped absolve the night guard of all responsibility.",
+  "exampleHindi": "Naye security footage ne night guard ko saari zimmedari aur aaropon se mukt karne mein madad ki.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0A140F",
+    "groundInner": "#14291F",
+    "surface": "#1C382B",
+    "border": "rgba(74, 222, 128, 0.2)",
+    "grid": "rgba(74, 222, 128, 0.06)",
+    "ink": "#F0FDF4",
+    "muted": "#9FC4AD",
+    "accent": "#4ADE80",
+    "accent2": "#FDE047",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#4ADE80"
+  },
+  "audioPath": "vocab/A/sound/absolve.wav",
+  "syncPath": "vocab/A/sound/absolve.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABSOLVE",
+      "heroMode": "svg",
+      "visual": "Heavy glowing chain links snapping cleanly open around a bright emerald shield of innocence.",
+      "text_devanagari": "किसी बेक़सूर इंसान पर इल्ज़ाम लगा हो, और असली सबूत मिलने पर उसे साफ़ दोषमुक्त कर दिया जाए! इस क्रिया को इंग्लिश में कहते हैं, एब्सॉल्व!",
+      "text_caption": "Kisi ko aarop, dosh ya zimmedari se azaad kar dena — word hai: absolve!",
+      "callouts": [
+        { "label": "FREED FROM BLAME", "color": "mint", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABSOLVE",
+      "heroMode": "svg",
+      "visual": "Word Card showing absolve (verb), /əbˈzɒlv/ (ub-ZOLV), with glowing checkmark shield.",
+      "text_devanagari": "एब्सॉल्व एक वर्ब है, उच्चारण है अब-ज़ॉल्व। मतलब किसी को दोष, ज़िम्मेदारी या सज़ा से आधिकारिक तौर पर मुक्त करना। आसान हिंदी में, बरी करना।",
+      "text_caption": "Absolve ek verb hai, ub-ZOLV. Meaning: declare free from guilt or blame — dosh mukt karna.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "mint", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əbˈzɒlv/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABSOLVE",
+      "heroMode": "svg",
+      "visual": "Split graphic showing CASE SOLVED puzzle unlocking heavy blame lock.",
+      "text_devanagari": "इसे याद रखने की सबसे सीधी ट्रिक देखो। एब्सॉल्व के अंदर एक जाना-पहचाना शब्द छुपा है, सॉल्व। जैसे ही कोई पेचीदा केस सॉल्व हो जाता है, बेक़सूर इंसान पर लगा सारा इल्ज़ाम हट जाता है और उसे एब्सॉल्व कर दिया जाता है।",
+      "text_caption": "Easy trick: AB + SOLVE! Case solve hote hi beqasoor insaan dosh se azaad = absolve.",
+      "callouts": [
+        { "label": "contains SOLVE", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "guilt lifted", "color": "mint", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABSOLVE",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + solvere (to loosen) → absolvere → absolve.",
+      "text_devanagari": "इसकी जड़ें ठीक पिछले शब्द एब्सोल्यूट जैसी ही लैटिन जोड़ी से जुड़ी हैं। ऐब यानी दूर, और सॉल्वेरे यानी खोलना या बंधन मुक्त करना। मिलाकर बना एब्सॉल्वेरे, जिसका मतलब था किसी इंसान को इल्ज़ाम के बोझ से पूरी तरह आज़ाद करना।",
+      "text_caption": "Latin ab- (away) + solvere (to loosen/free) → absolvere → English absolve.",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "solvere = free", "color": "mint", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABSOLVE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (acquit, exonerate, pardon, clear) vs Antonyms (blame, convict, condemn, accuse).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, अक्विट, एग्ज़ॉनरेट, पार्डन, और क्लियर, जिनका मतलब है दोषमुक्त या माफ़ कर देना। वहीं इसके उल्टे एंटोनिम्स हैं, ब्लेम, कॉन्विक्ट, कंडेम, और एक्यूज़, यानी किसी पर इल्ज़ाम लगाना, दोषी ठहराना या कड़ी सज़ा सुनाना।",
+      "text_caption": "Synonyms: acquit, exonerate, pardon, clear. Antonyms: blame, convict, condemn, accuse.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Acquit / Clear", "desc": "acquit • exonerate • pardon • clear" },
+        { "badge": "ANTONYMS", "title": "Blame / Convict", "desc": "blame • convict • condemn • accuse" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABSOLVE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting absolve with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द न्यू सिक्योरिटी फ़ुटेज हेल्प्ड एब्सॉल्व द नाइट गार्ड ऑफ़ ऑल रिस्पॉन्सिबिलिटी। हिंदी में इसका मतलब है, नए सिक्योरिटी फ़ुटेज ने रात के गार्ड को सभी आरोपों और ज़िम्मेदारियों से मुक्त करने में मदद की।",
+      "text_caption": "The new security footage helped absolve the night guard of all responsibility.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABSOLVE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। एब्सॉल्व, याद रखो केस सॉल्व होने से, मतलब दोषमुक्त कर देना। अब दिमाग़ में एब्सॉल्व शब्द से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: absolve — dosh mukt karna (like SOLVE). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "absolve (v.)",
+        "meaning": "dosh mukt karna • aarop se azaad karna",
+        "mnemonic": "AB + SOLVE = case solved, blame removed",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

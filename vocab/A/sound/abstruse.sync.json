@@ -1,0 +1,58 @@
+{
+  "topic": "abstruse",
+  "audio": "abstruse.wav",
+  "duration": 111.83,
+  "fps": 30,
+  "frames": 3355,
+  "generatedAt": "2026-12-29T11:26:07.837Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 258
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 10.14,
+      "duration": 10.14
+    },
+    {
+      "index": 2,
+      "start": 10.14,
+      "end": 27.77,
+      "duration": 17.63
+    },
+    {
+      "index": 3,
+      "start": 27.77,
+      "end": 43.79,
+      "duration": 16.02
+    },
+    {
+      "index": 4,
+      "start": 43.79,
+      "end": 59.42,
+      "duration": 15.63
+    },
+    {
+      "index": 5,
+      "start": 59.42,
+      "end": 82.525,
+      "duration": 23.105
+    },
+    {
+      "index": 6,
+      "start": 82.525,
+      "end": 99.68,
+      "duration": 17.155
+    },
+    {
+      "index": 7,
+      "start": 99.68,
+      "end": 111.83,
+      "duration": 12.15
+    }
+  ]
+}

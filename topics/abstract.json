@@ -1,0 +1,133 @@
+{
+  "topic": "abstract",
+  "letter": "A",
+  "title": "Abstract",
+  "topicPill": "• VOCAB POWER • ABSTRACT",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective / Noun",
+  "pronunciation": "/ˈæb.strækt/",
+  "meaning": "Existing as a thought or idea rather than a physical object; also a brief summary of a text.",
+  "meaningHindi": "Amurt, jo kewal vichar mein ho; ya kisi lekh ka saransh",
+  "etymology": "Latin ab- (away) + trahere (to draw or pull) → abstractus (drawn away) → abstract",
+  "mnemonic": "AB + TRACTOR = pulling an idea away from the physical world into pure thought",
+  "synonyms": ["theoretical", "conceptual", "intangible", "summary"],
+  "antonyms": ["concrete", "tangible", "physical", "specific"],
+  "exampleSentence": "Freedom and honesty are abstract ideas that you can feel but cannot hold in your hand.",
+  "exampleHindi": "Azaadi aur imandari aise amurt vichar hain jinhein aap mehsoos kar sakte hain par haath mein nahi pakad sakte.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#160A18",
+    "groundInner": "#2B1430",
+    "surface": "#381B3E",
+    "border": "rgba(232, 121, 249, 0.22)",
+    "grid": "rgba(232, 121, 249, 0.06)",
+    "ink": "#FDF4FF",
+    "muted": "#C9A8CF",
+    "accent": "#E879F9",
+    "accent2": "#22D3EE",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#E879F9"
+  },
+  "audioPath": "vocab/A/sound/abstract.wav",
+  "syncPath": "vocab/A/sound/abstract.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABSTRACT",
+      "heroMode": "svg",
+      "visual": "Floating geometric neon fuchsia shapes morphing into glowing thought clouds without physical borders.",
+      "text_devanagari": "किताब को हाथ से छू सकते हो, पर क्या ईमानदारी या आज़ादी को पकड़ सकते हो? जो केवल विचारों में रहे, उसे कहते हैं, एब्स्ट्रैक्ट!",
+      "text_caption": "Jo cheez kewal vicharon mein ho, chhui na ja sake — word hai: abstract!",
+      "callouts": [
+        { "label": "PURE IDEA", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABSTRACT",
+      "heroMode": "svg",
+      "visual": "Word Card showing abstract (adj./noun), /ˈæb.strækt/ (AB-strakt), with thought prism.",
+      "text_devanagari": "एब्स्ट्रैक्ट एडजेक्टिव और नाउन दोनों है, उच्चारण है ऐब-स्ट्रैक्ट। एडजेक्टिव मतलब अमूर्त विचार, और नाउन मतलब किसी लेख का संक्षिप्त सारांश।",
+      "text_caption": "Abstract ek adjective/noun hai, AB-strakt. Meaning: conceptual, not physical (amurt); ya brief summary (saransh).",
+      "callouts": [
+        { "label": "Adj. / Noun", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/ˈæb.strækt/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABSTRACT",
+      "heroMode": "svg",
+      "visual": "A playful glowing outline of a tractor pulling an idea star away from heavy solid blocks.",
+      "text_devanagari": "इसे याद रखने की आसान ट्रिक देखो। एब्स्ट्रैक्ट में आवाज़ छुपी है, ट्रैक्टर जैसी। मानो एक दिमागी ट्रैक्टर किसी बड़ी ठोस चीज़ से केवल मुख्य विचार को खींचकर हवा में अलग ले आया, बस वही अमूर्त विचार एब्स्ट्रैक्ट है।",
+      "text_caption": "Easy trick: AB-STRACT sounds like TRACTOR! Physical duniya se idea kheench kar alag karna = abstract.",
+      "callouts": [
+        { "label": "like TRACTOR", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "pull out idea", "color": "cyan", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABSTRACT",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + trahere (to draw/pull) → abstractus → abstract.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा से जुड़ी हैं। ऐब का मतलब दूर, और त्राहेरे का मतलब खींचना। इससे बना एब्स्ट्रैक्टस, यानी किसी वस्तु से खींचकर अलग निकाला गया विचार। यही खींचने वाला रूट ट्रैक्टर और अट्रैक्ट जैसे शब्दों में भी है।",
+      "text_caption": "Latin ab- (away) + trahere (to pull) → abstractus → abstract. Same root as tractor aur attract!",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "trahere = pull", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABSTRACT",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (theoretical, conceptual, intangible, summary) vs Antonyms (concrete, tangible, physical, specific).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, थ्योरिटिकल, कॉन्सेप्चुअल, इनटैंजिबल, और समरी, जिनका मतलब है वैचारिक या सारांश। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, कॉन्क्रीट, टैंजिबल, फ़िज़िकल, और स्पेसिफ़िक, यानी कोई ठोस, वास्तविक और स्पष्ट रूप से दिखाई देने वाली चीज़।",
+      "text_caption": "Synonyms: theoretical, conceptual, intangible, summary. Antonyms: concrete, tangible, physical, specific.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Conceptual / Idea", "desc": "theoretical • conceptual • intangible • summary" },
+        { "badge": "ANTONYMS", "title": "Concrete / Physical", "desc": "concrete • tangible • physical • specific" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABSTRACT",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abstract with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। फ़्रीडम ऐंड ऑनेस्टी आर एब्स्ट्रैक्ट आइडियाज़ दैट यू कैन फ़ील बट कैननॉट होल्ड इन योर हैंड। हिंदी में इसका मतलब है, आज़ादी और ईमानदारी ऐसे अमूर्त विचार हैं जिन्हें महसूस तो किया जा सकता है, पकड़ा नहीं।",
+      "text_caption": "Freedom and honesty are abstract ideas that you can feel but cannot hold in your hand.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABSTRACT",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। एब्स्ट्रैक्ट, याद रखो ट्रैक्टर की तरह विचार अलग खींचने से, मतलब अमूर्त या सारांश। अब दिमाग़ में एब्स्ट्रैक्ट से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abstract — amurt vichar ya saransh. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abstract (adj./n.)",
+        "meaning": "amurt vichar • ya kisi lekh ka saransh",
+        "mnemonic": "AB + TRACTOR = pull an idea away from matter",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

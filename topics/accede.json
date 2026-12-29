@@ -1,0 +1,133 @@
+{
+  "topic": "accede",
+  "letter": "A",
+  "title": "Accede",
+  "topicPill": "• VOCAB POWER • ACCEDE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əkˈsiːd/",
+  "meaning": "To agree to a request, demand, or treaty, often after discussion or hesitation.",
+  "meaningHindi": "Sweekar karna, maang ya prastav maan lena",
+  "etymology": "Latin ad- (to) + cedere (to yield, go, or give way) → accedere → accede",
+  "mnemonic": "AC + CEDE (ACCEPT) = stepping forward to ACCEPT and say YES to a polite request",
+  "synonyms": ["agree", "consent", "assent", "comply"],
+  "antonyms": ["refuse", "reject", "decline", "oppose"],
+  "exampleSentence": "After reviewing the safety report, the director agreed to accede to the workers' request.",
+  "exampleHindi": "Safety report dekhne ke baad, director mazdooron ki maang ko sweekar karne par razi ho gaye.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#091410",
+    "groundInner": "#122921",
+    "surface": "#19382D",
+    "border": "rgba(16, 185, 129, 0.22)",
+    "grid": "rgba(16, 185, 129, 0.06)",
+    "ink": "#ECFDF5",
+    "muted": "#9AC4B5",
+    "accent": "#10B981",
+    "accent2": "#60A5FA",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#10B981"
+  },
+  "audioPath": "vocab/A/sound/accede.wav",
+  "syncPath": "vocab/A/sound/accede.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCEDE",
+      "heroMode": "svg",
+      "visual": "Two glowing minimalist hands meeting in agreement with a luminous emerald checkmark pulsing above a document.",
+      "text_devanagari": "सीनियर से छुट्टी माँगी और थोड़ी चर्चा के बाद वह मान जाएँ! औपचारिक रूप से किसी माँग को स्वीकार करने के लिए शब्द है, अक्सीड!",
+      "text_caption": "Charcha ke baad kisi maang ya prastav ko maan lena — word hai: accede!",
+      "callouts": [
+        { "label": "AGREE TO REQUEST", "color": "mint", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCEDE",
+      "heroMode": "svg",
+      "visual": "Word Card showing accede (verb), /əkˈsiːd/ (uk-SEED), with green approval stamp.",
+      "text_devanagari": "अक्सीड एक वर्ब है, और इसका सही उच्चारण है, अक-सीड। इसका मतलब होता है किसी अनुरोध, माँग या संधि के लिए अपनी सहमति देना, ख़ासकर जब शुरुआत में थोड़ी हिचकिचाहट रही हो। आसान हिंदी में, स्वीकार करना या मान लेना।",
+      "text_caption": "Accede ek verb hai, uk-SEED. Meaning: agree to a request or demand — sweekar karna.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "mint", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əkˈsiːd/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCEDE",
+      "heroMode": "svg",
+      "visual": "Glowing seed sprouting upward next to a bold YES badge labeled ACCEPT + SEED.",
+      "text_devanagari": "इसे याद रखने की बढ़िया ट्रिक देखो। अक्सीड की शुरुआत बिल्कुल एक्सेप्ट जैसी है, और आख़िर में सीड यानी आगे बढ़ना। जब आप किसी की बात को स्वीकार करके सहमति का बीज बो देते हैं, वही अक्सीड करना है।",
+      "text_caption": "Easy trick: AC (accept) + CEDE (yes)! Kisi ki maang ko accept karke razi hona = accede.",
+      "callouts": [
+        { "label": "AC = accept", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "say YES", "color": "mint", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCEDE",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ad- (to) + cedere (to yield/go) → accedere → accede.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा से आई हैं। ऐड यानी की ओर, और सेडेरे यानी झुकना या सहमति में कदम आगे बढ़ाना। दोनों मिलकर बने एक्सेडेरे, यानी किसी प्रस्ताव के लिए राज़ी होना। यही रूट प्रसीड और सक्सीड में भी है।",
+      "text_caption": "Latin ad- (to) + cedere (to yield/go) → accedere → accede. Same root as succeed!",
+      "callouts": [
+        { "label": "ad- = toward", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "cedere = yield", "color": "mint", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCEDE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (agree, consent, assent, comply) vs Antonyms (refuse, reject, decline, oppose).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, अग्री, कंसेंट, असेंट, और कम्प्लाई, जिनका मतलब है राज़ी होना और बात मान लेना। वहीं इसके उल्टे एंटोनिम्स हैं, रिफ़्यूज़, रिजेक्ट, डिक्लाइन, और अपोज़, यानी साफ़ मना कर देना, ठुकरा देना या किसी प्रस्ताव का विरोध करना।",
+      "text_caption": "Synonyms: agree, consent, assent, comply. Antonyms: refuse, reject, decline, oppose.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Agree / Consent", "desc": "agree • consent • assent • comply" },
+        { "badge": "ANTONYMS", "title": "Refuse / Reject", "desc": "refuse • reject • decline • oppose" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCEDE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting accede with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। आफ़्टर रिव्यूइंग द सेफ़्टी रिपोर्ट, द डायरेक्टर अग्रीड टू अक्सीड टू द वर्कर्स रिक्वेस्ट। हिंदी में इसका मतलब है, सेफ़्टी रिपोर्ट देखने के बाद, डायरेक्टर मज़दूरों की माँग को स्वीकार करने के लिए राज़ी हो गए।",
+      "text_caption": "After reviewing the safety report, the director agreed to accede to the workers' request.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCEDE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। अक्सीड, याद रखो एक्सेप्ट से, मतलब किसी माँग या प्रस्ताव को मान लेना। अब दिमाग़ में अक्सीड से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: accede — maang ya prastav maan lena. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "accede (v.)",
+        "meaning": "sweekar karna • maang maan lena",
+        "mnemonic": "AC (accept) + CEDE = agree to a request",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

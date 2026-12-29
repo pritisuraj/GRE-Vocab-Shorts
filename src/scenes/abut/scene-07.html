@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>abut — Quick Recap / Self-Check</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="7" data-duration="11.340" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#FB923C" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
+        <circle cx="540" cy="740" r="590" stroke="#60A5FA" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="w-topbar">
+      <div class="w-hero-badge">
+        <div class="w-eyebrow">• VOCAB POWER •</div>
+        <div class="w-word">ABUT</div>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="recap-card" id="recap-card">
+        <div class="recap-badge">✓ QUICK RECAP</div>
+        <div class="recap-word">abut <span>(v.)</span></div>
+        <div id="rc-meaning" class="recap-row">
+          <div class="recap-row-label">MEANING</div>
+          <div class="recap-row-value">sata hua hona • seema ya deewar milna</div>
+        </div>
+        <div id="rc-hook" class="recap-row" style="border-color: #FB923C77;">
+          <div class="recap-row-label" style="color:#FB923C;">MEMORY HOOK</div>
+          <div class="recap-row-value">edge-to-edge border with zero gap</div>
+        </div>
+        <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Quick recap: abut — sata hua hona, seema milna. Ab apne dimaag mein iska ek sentence banao."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("abut-scene-07", 11.340, function (tl, ctx) {
+      tl.from("#recap-card", { scale: 0.9, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
+      tl.from("#rc-meaning", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 1.0);
+      tl.from("#rc-prompt", { scale: 0.85, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.5);
+      ctx.ambient.pulse(tl, "#rc-prompt", 11.340, 1.035, 2.8);
+      ctx.ambient.pulse(tl, ".w-hero-badge", 11.340, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

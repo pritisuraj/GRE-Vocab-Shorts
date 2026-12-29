@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>absorb — Hook</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="1" data-duration="12.160" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#38BDF8" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
+        <circle cx="540" cy="740" r="590" stroke="#34D399" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="w-topbar">
+      <div class="w-hero-badge">
+        <div class="w-eyebrow">• VOCAB POWER •</div>
+        <div class="w-word">ABSORB</div>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="scene-card">
+        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+          <defs>
+      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/><stop offset="100%" stop-color="#07111F" stop-opacity="0"/></radialGradient>
+    </defs>
+    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
+    <g id="hero-float">
+      <rect x="280" y="210" width="320" height="250" rx="58" fill="#173152" stroke="#38BDF8" stroke-width="7"/>
+      <circle cx="360" cy="292" r="22" fill="#10243D" stroke="#34D399" stroke-width="3"/>
+      <circle cx="470" cy="278" r="28" fill="#10243D" stroke="#38BDF8" stroke-width="3"/>
+      <circle cx="534" cy="368" r="20" fill="#10243D" stroke="#34D399" stroke-width="3"/>
+      <circle cx="394" cy="388" r="26" fill="#10243D" stroke="#38BDF8" stroke-width="3"/>
+      <circle cx="442" cy="340" r="14" fill="#38BDF8" opacity="0.6"/>
+      <g fill="#38BDF8">
+        <path d="M170 260 Q192 230 214 260 Q214 282 192 282 Q170 282 170 260 Z"/>
+        <path d="M674 238 Q694 210 714 238 Q714 258 694 258 Q674 258 674 238 Z"/>
+        <path d="M210 430 Q226 408 242 430 Q242 446 226 446 Q210 446 210 430 Z"/>
+        <path d="M652 406 Q668 384 684 406 Q684 422 668 422 Q652 422 652 406 Z"/>
+      </g>
+      <path d="M234 276 L272 296 M646 254 L608 278" stroke="#FACC15" stroke-width="5" stroke-dasharray="6 6" stroke-linecap="round"/>
+    </g>
+          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
+          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+        </svg>
+        <div id="co-main" class="callout-pill cyan" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
+          SOAK IT IN
+        </div>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Paani, roshni ya nayi jaankari ko andar sokh lena — word hai: absorb!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("absorb-scene-01", 12.160, function (tl, ctx) {
+      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
+      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
+      ctx.ambient.pulse(tl, "#hero-aura", 12.160, 1.09, 3.0);
+      ctx.ambient.float(tl, "#hero-float", 12.160, -8, 3.4);
+      ctx.ambient.pulse(tl, ".w-hero-badge", 12.160, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

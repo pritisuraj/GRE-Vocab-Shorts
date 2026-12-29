@@ -1,0 +1,58 @@
+{
+  "topic": "abstain",
+  "audio": "abstain.wav",
+  "duration": 104.98,
+  "fps": 30,
+  "frames": 3149,
+  "generatedAt": "2026-12-29T11:23:38.186Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 257
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 9.58,
+      "duration": 9.58
+    },
+    {
+      "index": 2,
+      "start": 9.58,
+      "end": 22.43,
+      "duration": 12.85
+    },
+    {
+      "index": 3,
+      "start": 22.43,
+      "end": 38.55,
+      "duration": 16.12
+    },
+    {
+      "index": 4,
+      "start": 38.55,
+      "end": 55.84,
+      "duration": 17.29
+    },
+    {
+      "index": 5,
+      "start": 55.84,
+      "end": 77.68,
+      "duration": 21.84
+    },
+    {
+      "index": 6,
+      "start": 77.68,
+      "end": 93.8,
+      "duration": 16.12
+    },
+    {
+      "index": 7,
+      "start": 93.8,
+      "end": 104.98,
+      "duration": 11.18
+    }
+  ]
+}

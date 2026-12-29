@@ -1,0 +1,133 @@
+{
+  "topic": "abstain",
+  "letter": "A",
+  "title": "Abstain",
+  "topicPill": "• VOCAB POWER • ABSTAIN",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əbˈsteɪn/",
+  "meaning": "To deliberately choose not to do, enjoy, or participate in something.",
+  "meaningHindi": "Parhez karna, jaan-bujhkar door rehna",
+  "etymology": "Latin ab- (away) + tenere (to hold) → abstinere (to hold oneself back) → abstain",
+  "mnemonic": "AB + STAIN = keeping yourself AWAY from a bad habit that could STAIN your health or record",
+  "synonyms": ["refrain", "forbear", "avoid", "withhold"],
+  "antonyms": ["indulge", "participate", "partake", "yield"],
+  "exampleSentence": "Three committee members chose to abstain from voting on the controversial bill.",
+  "exampleHindi": "Committee ke teen sadasyon ne us vivaadit bill par vote dene se parhez kiya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#140F12",
+    "groundInner": "#291D24",
+    "surface": "#35262E",
+    "border": "rgba(244, 114, 182, 0.2)",
+    "grid": "rgba(244, 114, 182, 0.06)",
+    "ink": "#FDF2F8",
+    "muted": "#C9AAB9",
+    "accent": "#F472B6",
+    "accent2": "#94A3B8",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#F472B6"
+  },
+  "audioPath": "vocab/A/sound/abstain.wav",
+  "syncPath": "vocab/A/sound/abstain.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABSTAIN",
+      "heroMode": "svg",
+      "visual": "A raised glowing palm politely declining a floating temptation cup surrounded by a calm rose boundary ring.",
+      "text_devanagari": "सामने जंक फ़ूड रखा हो या वोटिंग हो, और आप अपनी मर्ज़ी से दूर रहें! ऐसे ख़ुद को रोकने को कहते हैं, एब्स्टेन!",
+      "text_caption": "Apni marzi se kisi cheez se door rehna ya parhez karna — word hai: abstain!",
+      "callouts": [
+        { "label": "HOLD BACK", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABSTAIN",
+      "heroMode": "svg",
+      "visual": "Word Card showing abstain (verb), /əbˈsteɪn/ (ub-STAYN), with neat stop circle.",
+      "text_devanagari": "एब्स्टेन एक वर्ब है, उच्चारण है अब-स्टेन। मतलब जान-बूझकर किसी आदत, खाने या मतदान से ख़ुद को दूर रखना। आसान हिंदी में, परहेज़ करना।",
+      "text_caption": "Abstain ek verb hai, ub-STAYN. Meaning: choose not to do or vote — parhez karna.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əbˈsteɪn/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABSTAIN",
+      "heroMode": "svg",
+      "visual": "A sparkling clean white shirt shielded away from a glowing ink blot labeled STAIN.",
+      "text_devanagari": "इसे याद रखने की कमाल की ट्रिक देखो। एब्स्टेन में दो हिस्से हैं, ऐब यानी दूर, और स्टेन यानी दाग़। जो इंसान अपनी सेहत या नाम पर कोई दाग़ नहीं लगने देना चाहता, वो बुरी आदतों से दूरी बनाकर एब्स्टेन करता है।",
+      "text_caption": "Easy trick: AB + STAIN! Daag se door rehna = buri aadaton se abstain karna.",
+      "callouts": [
+        { "label": "AB = away", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "from STAIN", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABSTAIN",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + tenere (to hold) → abstinere → abstain.",
+      "text_caption": "Latin ab- (away) + tenere (to hold) → abstinere → English abstain.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा से जुड़ी हैं। ऐब का मतलब दूर, और टेनेरे का मतलब थामना या रोके रखना। मिलाकर बना एब्स्टिनेरे, यानी ख़ुद को पीछे खींचकर रोक लेना। यही टेनेरे रूट कंटेन और रिटेन जैसे शब्दों में भी है।",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "tenere = hold", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABSTAIN",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (refrain, forbear, avoid, withhold) vs Antonyms (indulge, participate, partake, yield).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, रिफ़्रेन, फ़ॉरबेयर, अवॉइड, और विदहोल्ड, जिनका मतलब है ख़ुद को रोकना और परहेज़ करना। वहीं इसके उल्टे एंटोनिम्स हैं, इंडल्ज, पार्टिसिपेट, पारटेक, और यील्ड, यानी पूरी तरह शामिल हो जाना, मज़ा लेना या लालच के आगे झुक जाना।",
+      "text_caption": "Synonyms: refrain, forbear, avoid, withhold. Antonyms: indulge, participate, partake, yield.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Refrain / Avoid", "desc": "refrain • forbear • avoid • withhold" },
+        { "badge": "ANTONYMS", "title": "Indulge / Yield", "desc": "indulge • participate • partake • yield" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABSTAIN",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abstain with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। थ्री कमेटी मेंबर्स चोज़ टू एब्स्टेन फ्रॉम वोटिंग ऑन द कॉन्ट्रोवर्शियल बिल। हिंदी में इसका मतलब है, कमेटी के तीन सदस्यों ने उस विवादित बिल पर अपनी मर्ज़ी से वोट देने से साफ़ परहेज़ किया।",
+      "text_caption": "Three committee members chose to abstain from voting on the controversial bill.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABSTAIN",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। एब्स्टेन, याद रखो स्टेन यानी दाग़ से दूरी से, मतलब परहेज़ करना। अब दिमाग़ में एब्स्टेन से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abstain — parhez karna (away from STAIN). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abstain (v.)",
+        "meaning": "parhez karna • jaan-bujhkar door rehna",
+        "mnemonic": "AB + STAIN = stay away from a bad stain",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

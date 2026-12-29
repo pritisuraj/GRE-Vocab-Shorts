@@ -1,0 +1,58 @@
+{
+  "topic": "absolute",
+  "audio": "absolute.wav",
+  "duration": 103.53,
+  "fps": 30,
+  "frames": 3106,
+  "generatedAt": "2026-12-29T11:22:20.749Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 237
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 12.9,
+      "duration": 12.9
+    },
+    {
+      "index": 2,
+      "start": 12.9,
+      "end": 25.6,
+      "duration": 12.7
+    },
+    {
+      "index": 3,
+      "start": 25.6,
+      "end": 41.1,
+      "duration": 15.5
+    },
+    {
+      "index": 4,
+      "start": 41.1,
+      "end": 57.13,
+      "duration": 16.03
+    },
+    {
+      "index": 5,
+      "start": 57.13,
+      "end": 76.68,
+      "duration": 19.55
+    },
+    {
+      "index": 6,
+      "start": 76.68,
+      "end": 93.37,
+      "duration": 16.69
+    },
+    {
+      "index": 7,
+      "start": 93.37,
+      "end": 103.53,
+      "duration": 10.16
+    }
+  ]
+}

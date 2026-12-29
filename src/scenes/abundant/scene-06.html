@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>abundant — Example Sentence</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="6" data-duration="17.990" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#22C55E" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
+        <circle cx="540" cy="740" r="590" stroke="#FACC15" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="w-topbar">
+      <div class="w-hero-badge">
+        <div class="w-eyebrow">• VOCAB POWER •</div>
+        <div class="w-word">ABUNDANT</div>
+      </div>
+    </div>
+
+    <div class="hero-stage" style="align-items: flex-start; padding-top: 70px;">
+      <div class="sentence-card" id="sent-card">
+        <div class="sentence-eyebrow">• IN A REAL SENTENCE •</div>
+        <div class="sentence-en">“The coastal valley receives <span id="glow-target" class="glow-word">abundant</span> rainfall and produces sweet mangoes every summer.”</div>
+        <div class="sentence-divider"></div>
+        <div class="sentence-hi">Tatiya ghaati mein bharpoor barish hoti hai aur har garmi mein meethe aam ugte hain.</div>
+      </div>
+    </div>
+    <svg class="leader-layer" id="loupe-svg" viewBox="0 0 1080 1920" fill="none"></svg>
+    <div class="loupe-wrap" id="loupe-wrap" style="right: 78px; bottom: 370px;">
+      <div class="loupe-circle" style="width: 268px; height: 268px; background: radial-gradient(circle at 50% 45%, #1B381E 0%, #0A140B 88%);">
+        <svg viewBox="0 0 268 268" width="268" height="268" fill="none">
+          <text x="134" y="122" text-anchor="middle" fill="#F0FDF4" font-size="44" font-weight="900">abundant</text>
+          <text x="134" y="168" text-anchor="middle" fill="#FACC15" font-size="22" font-weight="800">ADJ.</text>
+        </svg>
+      </div>
+      <div class="loupe-label">zoom karke dekho</div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="The coastal valley receives abundant rainfall and produces sweet mangoes every summer."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("abundant-scene-06", 17.990, function (tl, ctx) {
+      tl.from("#sent-card", { y: 30, opacity: 0, duration: 0.55, ease: "power2.out" }, 0.15);
+      tl.from("#glow-target", { scale: 0.85, duration: 0.45, ease: "back.out(2)" }, 0.85);
+      tl.from("#loupe-wrap", { scale: 0.5, opacity: 0, duration: 0.55, ease: "back.out(1.6)" }, 1.25);
+      window.renderLoupeConnector(document.getElementById("loupe-svg"), 560, 580, 810, 1290, tl, 1.35);
+      ctx.ambient.pulse(tl, "#glow-target", 17.990, 1.05, 2.6);
+      ctx.ambient.float(tl, "#loupe-wrap", 17.990, -8, 3.2);
+      ctx.ambient.pulse(tl, ".w-hero-badge", 17.990, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

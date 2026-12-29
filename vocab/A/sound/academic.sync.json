@@ -1,0 +1,58 @@
+{
+  "topic": "academic",
+  "audio": "academic.wav",
+  "duration": 108.7,
+  "fps": 30,
+  "frames": 3261,
+  "generatedAt": "2026-12-29T11:29:02.046Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 269
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 11.04,
+      "duration": 11.04
+    },
+    {
+      "index": 2,
+      "start": 11.04,
+      "end": 27.63,
+      "duration": 16.59
+    },
+    {
+      "index": 3,
+      "start": 27.63,
+      "end": 42.51,
+      "duration": 14.88
+    },
+    {
+      "index": 4,
+      "start": 42.51,
+      "end": 58.34,
+      "duration": 15.83
+    },
+    {
+      "index": 5,
+      "start": 58.34,
+      "end": 80.27,
+      "duration": 21.93
+    },
+    {
+      "index": 6,
+      "start": 80.27,
+      "end": 97.48,
+      "duration": 17.21
+    },
+    {
+      "index": 7,
+      "start": 97.48,
+      "end": 108.7,
+      "duration": 11.22
+    }
+  ]
+}

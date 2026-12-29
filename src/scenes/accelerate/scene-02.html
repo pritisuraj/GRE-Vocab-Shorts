@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>accelerate — Word &amp; Meaning</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="2" data-duration="17.950" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
+        <circle cx="540" cy="740" r="590" stroke="#F43F5E" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="w-topbar">
+      <div class="w-hero-badge">
+        <div class="w-eyebrow">• VOCAB POWER •</div>
+        <div class="w-word">ACCELERATE</div>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="scene-card" id="def-card" style="padding: 52px 54px; gap: 30px; justify-content: flex-start;">
+        <svg id="def-icon" viewBox="0 0 760 220" width="760" height="220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="14" width="720" height="192" rx="34" fill="#261F14" stroke="#F59E0B77" stroke-width="2.5" />
+          <g transform="translate(88, 110)">
+            <circle cx="0" cy="0" r="46" fill="#33291A" stroke="#F59E0B" stroke-width="3.5" />
+            <text x="0" y="16" text-anchor="middle" fill="#FACC15" font-size="48" font-weight="900">A</text>
+          </g>
+          <text x="166" y="96" fill="#FFFBEB" font-size="50" font-weight="900" letter-spacing="1.2">accelerate</text>
+          <text x="166" y="148" fill="#F59E0B" font-size="30" font-weight="700" font-family="Consolas, monospace">/əkˈsel.ə.reɪt/</text>
+          <rect x="546" y="54" width="166" height="58" rx="29" fill="rgba(255,255,255,0.08)" stroke="#F43F5E" stroke-width="2.5" />
+          <text x="629" y="92" text-anchor="middle" fill="#FFFBEB" font-size="22" font-weight="800" letter-spacing="1">VERB</text>
+          <g id="sound-bars" transform="translate(588, 134)" fill="#34D399">
+            <rect x="0" y="10" width="8" height="20" rx="4" /><rect x="16" y="2" width="8" height="36" rx="4" />
+            <rect x="32" y="8" width="8" height="24" rx="4" /><rect x="48" y="0" width="8" height="40" rx="4" />
+            <rect x="64" y="12" width="8" height="16" rx="4" /><rect x="80" y="6" width="8" height="28" rx="4" />
+          </g>
+        </svg>
+        <div id="en-box" style="width:100%; padding: 34px 40px; border-radius: 34px; background: rgba(0,0,0,0.42); border: 2px solid #F59E0B66;">
+          <div style="font-size:24px; font-weight:800; letter-spacing:0.22em; color:#F59E0B; text-transform:uppercase; margin-bottom:14px;">ENGLISH MEANING</div>
+          <div style="font-size:40px; line-height:1.28; font-weight:800; color:#FFFBEB;">To begin to move faster, or to cause a process or growth to happen more quickly.</div>
+        </div>
+        <div id="hi-box" style="width:100%; padding: 34px 40px; border-radius: 34px; background: rgba(255,255,255,0.06); border: 2px solid #F43F5E88;">
+          <div style="font-size:24px; font-weight:800; letter-spacing:0.22em; color:#FACC15; text-transform:uppercase; margin-bottom:14px;">HINDI TRANSLATION</div>
+          <div style="font-size:38px; line-height:1.3; font-weight:800; color:#FFFBEB;">Gati badhana, tezi se aage badhna ya jaldi karwana</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Accelerate ek verb hai, uk-SEL-uh-rayt. Meaning: move or happen faster — gati badhana."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("accelerate-scene-02", 17.950, function (tl, ctx) {
+      tl.from("#def-card", { scale: 0.92, opacity: 0, duration: 0.55, ease: "power2.out" }, 0.1);
+      tl.from("#def-icon", { y: -20, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.35);
+      tl.from("#en-box", { x: -30, opacity: 0, duration: 0.55, ease: "power2.out" }, 1.0);
+      tl.from("#hi-box", { x: 30, opacity: 0, duration: 0.55, ease: "power2.out" }, 2.2);
+      ctx.ambient.pulse(tl, "#sound-bars", 17.950, 1.08, 1.8);
+      ctx.ambient.pulse(tl, ".w-hero-badge", 17.950, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

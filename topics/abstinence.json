@@ -1,0 +1,133 @@
+{
+  "topic": "abstinence",
+  "letter": "A",
+  "title": "Abstinence",
+  "topicPill": "• VOCAB POWER • ABSTINENCE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/ˈæb.stɪ.nəns/",
+  "meaning": "The practice of restraining oneself from indulging in something, especially alcohol or unhealthy habits.",
+  "meaningHindi": "Sanyam, kisi aadat ya cheez se poorn parhez",
+  "etymology": "Latin ab- (away) + tenere (to hold) → abstinentia (holding back) → abstinence",
+  "mnemonic": "ABSTINENCE = the noun form of ABSTAIN; turning a one-time 'no' into a disciplined daily habit",
+  "synonyms": ["restraint", "sobriety", "forbearance", "moderation"],
+  "antonyms": ["indulgence", "excess", "addiction", "intemperance"],
+  "exampleSentence": "Months of strict abstinence from refined sugar noticeably improved his daily energy.",
+  "exampleHindi": "Chini se mahinon tak sakht parhez karne se uski roz ki energy mein saaf sudhar aaya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0C1015",
+    "groundInner": "#17212C",
+    "surface": "#202E3D",
+    "border": "rgba(103, 232, 249, 0.2)",
+    "grid": "rgba(103, 232, 249, 0.06)",
+    "ink": "#ECFEFF",
+    "muted": "#9DB8C2",
+    "accent": "#67E8F9",
+    "accent2": "#818CF8",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#67E8F9"
+  },
+  "audioPath": "vocab/A/sound/abstinence.wav",
+  "syncPath": "vocab/A/sound/abstinence.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABSTINENCE",
+      "heroMode": "svg",
+      "visual": "A crystal-clear ice-blue calendar streak ticking steady calm days with glowing shield barrier.",
+      "text_devanagari": "एक दिन मना करना आसान है, लेकिन महीनों तक बुरी आदत से दूर रहना असली ताक़त है! इस लगातार परहेज़ को कहते हैं, एब्सटिनेंस!",
+      "text_caption": "Kisi buri aadat se lambe samay tak sanyam aur parhez rakhna — word hai: abstinence!",
+      "callouts": [
+        { "label": "DAILY DISCIPLINE", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABSTINENCE",
+      "heroMode": "svg",
+      "visual": "Word Card showing abstinence (noun), /ˈæb.stɪ.nəns/ (AB-sti-nuns), with shield emblem.",
+      "text_devanagari": "एब्सटिनेंस एक नाउन है, और इसका सही उच्चारण है, ऐब-स्टि-नन्स। इसका मतलब होता है किसी सुख, खाने-पीने या नशे की आदत से स्वेच्छा से लगातार दूर रहने का अभ्यास। आसान हिंदी में, पूर्ण परहेज़ या आत्म-संयम।",
+      "text_caption": "Abstinence ek noun hai, AB-sti-nuns. Meaning: practice of self-restraint — poorn parhez ya sanyam.",
+      "callouts": [
+        { "label": "Noun (n.)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/ˈæb.stɪ.nəns/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABSTINENCE",
+      "heroMode": "svg",
+      "visual": "Arrow linking ABSTAIN (one action) to ABSTINENCE (steady lifestyle habit) on a clean path.",
+      "text_devanagari": "इसे याद रखने का सबसे सीधा कनेक्शन देखो। एब्सटिनेंस ठीक शब्द एब्सटेन का नाउन रूप है। जब आप एक बार मना करते हैं तो वो एब्सटेन है, और जब वही संयम आपकी पक्की आदत बन जाए तो उसे एब्सटिनेंस कहते हैं।",
+      "text_caption": "Easy trick: ABSTAIN (verb) → ABSTINENCE (noun)! Jab parhez aadat ban jaye = abstinence.",
+      "callouts": [
+        { "label": "from ABSTAIN", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "steady habit", "color": "cyan", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABSTINENCE",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + tenere (to hold) → abstinentia → abstinence.",
+      "text_devanagari": "इसकी जड़ें वही पुरानी लैटिन जोड़ी है, ऐब यानी दूर, और टेनेरे यानी रोके रखना। इससे लैटिन नाउन बना एब्सटिनेंशिया, यानी आत्म-नियंत्रण और संयम की अवस्था। यही शब्द फ्रेंच होते हुए इंग्लिश में एब्सटिनेंस बन गया।",
+      "text_caption": "Latin ab- (away) + tenere (to hold) → abstinentia → English abstinence.",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "tenere = hold", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABSTINENCE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (restraint, sobriety, forbearance, moderation) vs Antonyms (indulgence, excess, addiction, intemperance).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, रिस्ट्रेंट, सोब्रायटी, फ़ॉरबेयरेंस, और मॉडरेशन, जिनका मतलब है संयम, संतुलन और नशे से दूरी। वहीं इसके उल्टे एंटोनिम्स हैं, इंडल्जेंस, एक्सेस, एडिक्शन, और इनटेम्परेंस, यानी बेकाबू लालच, अति या किसी चीज़ की बुरी लत।",
+      "text_caption": "Synonyms: restraint, sobriety, forbearance, moderation. Antonyms: indulgence, excess, addiction, intemperance.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Restraint / Sobriety", "desc": "restraint • sobriety • forbearance • moderation" },
+        { "badge": "ANTONYMS", "title": "Excess / Addiction", "desc": "indulgence • excess • addiction • intemperance" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABSTINENCE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abstinence with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। मंथ्स ऑफ़ स्ट्रिक्ट एब्सटिनेंस फ्रॉम रिफ़ाइंड शुगर नोटिसेबली इम्प्रूव्ड हिज़ डेली एनर्जी। हिंदी में इसका मतलब है, रिफ़ाइंड चीनी से महीनों तक सख़्त परहेज़ रखने से उसकी रोज़मर्रा की ऊर्जा में साफ़ सुधार आया।",
+      "text_caption": "Months of strict abstinence from refined sugar noticeably improved his daily energy.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABSTINENCE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। एब्सटिनेंस, मतलब लगातार आत्म-संयम और पूर्ण परहेज़। अब दिमाग़ में एब्सटिनेंस से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abstinence — sanyam aur poorn parhez. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abstinence (n.)",
+        "meaning": "sanyam • poorn parhez ki aadat",
+        "mnemonic": "noun form of ABSTAIN = disciplined restraint",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

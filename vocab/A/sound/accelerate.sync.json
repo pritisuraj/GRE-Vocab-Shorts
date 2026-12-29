@@ -1,0 +1,58 @@
+{
+  "topic": "accelerate",
+  "audio": "accelerate.wav",
+  "duration": 109.56,
+  "fps": 30,
+  "frames": 3287,
+  "generatedAt": "2026-12-29T11:29:59.368Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 266
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 10.84,
+      "duration": 10.84
+    },
+    {
+      "index": 2,
+      "start": 10.84,
+      "end": 28.79,
+      "duration": 17.95
+    },
+    {
+      "index": 3,
+      "start": 28.79,
+      "end": 40.98,
+      "duration": 12.19
+    },
+    {
+      "index": 4,
+      "start": 40.98,
+      "end": 57.9,
+      "duration": 16.92
+    },
+    {
+      "index": 5,
+      "start": 57.9,
+      "end": 80.76,
+      "duration": 22.86
+    },
+    {
+      "index": 6,
+      "start": 80.76,
+      "end": 98.19,
+      "duration": 17.43
+    },
+    {
+      "index": 7,
+      "start": 98.19,
+      "end": 109.56,
+      "duration": 11.37
+    }
+  ]
+}

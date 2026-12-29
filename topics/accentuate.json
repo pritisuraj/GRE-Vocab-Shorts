@@ -1,0 +1,133 @@
+{
+  "topic": "accentuate",
+  "letter": "A",
+  "title": "Accentuate",
+  "topicPill": "• VOCAB POWER • ACCENTUATE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əkˈsen.tʃu.eɪt/",
+  "meaning": "To make a feature, quality, or detail more noticeable, prominent, or clearly emphasized.",
+  "meaningHindi": "Ubharna, kisi khoobi ya baat par zyada zor dena",
+  "etymology": "Latin ad- (to) + cantus (song, tone) → accentus (emphasis) → accentuate",
+  "mnemonic": "ACCENT + -UATE = putting a bold glowing spotlight or vocal ACCENT on one key detail",
+  "synonyms": ["emphasize", "highlight", "underscore", "stress"],
+  "antonyms": ["downplay", "minimize", "conceal", "mask"],
+  "exampleSentence": "Soft golden lighting helped accentuate the carved wooden doors of the heritage hall.",
+  "exampleHindi": "Halki sunehri roshni ne virasat bhawan ke nakashidar lakdi ke darwazon ko aur ubhar diya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#130916",
+    "groundInner": "#26122B",
+    "surface": "#33183A",
+    "border": "rgba(192, 132, 252, 0.22)",
+    "grid": "rgba(192, 132, 252, 0.06)",
+    "ink": "#FAF5FF",
+    "muted": "#C4A8D1",
+    "accent": "#C084FC",
+    "accent2": "#FB7185",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#C084FC"
+  },
+  "audioPath": "vocab/A/sound/accentuate.wav",
+  "syncPath": "vocab/A/sound/accentuate.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCENTUATE",
+      "heroMode": "svg",
+      "visual": "A bright violet spotlight beam illuminating one glowing diamond detail amid softer dimmed shapes.",
+      "text_devanagari": "फोटो में हल्की रोशनी या हाईलाइटर एक ख़ास हिस्से को तुरंत उभार देता है! किसी ख़ूबी को ज़ोर देकर उभारना कहलाता है, ऐक्सेंचुएट!",
+      "text_caption": "Kisi khas khoobi ya baat ko roshni mein ubharna — word hai: accentuate!",
+      "callouts": [
+        { "label": "SPOTLIGHT IT", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCENTUATE",
+      "heroMode": "svg",
+      "visual": "Word Card showing accentuate (verb), /əkˈsen.tʃu.eɪt/ (uk-SEN-choo-ayt), with highlighter marker.",
+      "text_devanagari": "ऐक्सेंचुएट एक वर्ब है, और इसका सही उच्चारण है, अक-सेन-चु-एट। इसका मतलब होता है किसी गुण, विशेषता या अंतर को और ज़्यादा स्पष्ट, प्रमुख या ध्यान खींचने वाला बना देना। आसान हिंदी में, उभारना या ख़ास ज़ोर देना।",
+      "text_caption": "Accentuate ek verb hai, uk-SEN-choo-ayt. Meaning: make more noticeable — ubharna ya zor dena.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əkˈsen.tʃu.eɪt/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCENTUATE",
+      "heroMode": "svg",
+      "visual": "Audio accent wave rising boldly on a single highlighted syllable card.",
+      "text_devanagari": "इसे याद रखने की सबसे सीधी ट्रिक देखो। ऐक्सेंचुएट के अंदर शब्द छुपा है, ऐक्सेंट। जब आप किसी शब्द के एक हिस्से पर बोलने में ऐक्सेंट यानी ज़्यादा ज़ोर डालते हैं, तो वो अलग चमकता है — वही ऐक्सेंचुएट है।",
+      "text_caption": "Easy trick: ACCENT + -UATE! Jaise bolne mein ek hisse pe accent de kar ubharna = accentuate.",
+      "callouts": [
+        { "label": "contains ACCENT", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "make prominent", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCENTUATE",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ad- (to) + cantus (song/tone) → accentus → accentuate.",
+      "text_devanagari": "इसकी जड़ें लैटिन संगीत और भाषा से आई हैं। ऐड यानी की ओर, और कैंटस यानी गाना या सुर। मिलाकर बना एक्सेंटस, जिसका मतलब था किसी सुर या आवाज़ पर विशेष ज़ोर देना। यहीं से बना आज का शब्द ऐक्सेंचुएट।",
+      "text_caption": "Latin ad- (to) + cantus (song/tone) → accentus → English accentuate.",
+      "callouts": [
+        { "label": "ad- = toward", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "cantus = tone", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCENTUATE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (emphasize, highlight, underscore, stress) vs Antonyms (downplay, minimize, conceal, mask).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, एम्फ़साइज़, हाईलाइट, अंडरस्कोर, और स्ट्रेस, जिनका मतलब है मुख्य बात को चमकाना और उभारना। वहीं इसके उल्टे एंटोनिम्स हैं, डाउनप्ले, मिनिमाइज़, कंसील, और मास्क, यानी किसी बात को दबा देना, छोटा दिखाना या पूरी तरह छिपा देना।",
+      "text_caption": "Synonyms: emphasize, highlight, underscore, stress. Antonyms: downplay, minimize, conceal, mask.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Highlight / Stress", "desc": "emphasize • highlight • underscore • stress" },
+        { "badge": "ANTONYMS", "title": "Downplay / Mask", "desc": "downplay • minimize • conceal • mask" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCENTUATE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting accentuate with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। सॉफ्ट गोल्डन लाइटिंग हेल्प्ड ऐक्सेंचुएट द कार्व्ड वुडन डोर्स ऑफ़ द हेरिटेज हॉल। हिंदी में इसका मतलब है, हल्की सुनहरी रोशनी ने उस विरासत भवन के नक़्क़ाशीदार लकड़ी के दरवाज़ों को और ख़ूबसूरती से उभार दिया।",
+      "text_caption": "Soft golden lighting helped accentuate the carved wooden doors of the heritage hall.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCENTUATE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। ऐक्सेंचुएट, याद रखो ऐक्सेंट यानी ख़ास ज़ोर से, मतलब किसी ख़ूबी को उभारना। अब दिमाग़ में ऐक्सेंचुएट से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: accentuate — ubharna ya highlight karna. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "accentuate (v.)",
+        "meaning": "ubharna • kisi baat par zor dena",
+        "mnemonic": "ACCENT + -UATE = spotlight a key detail",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

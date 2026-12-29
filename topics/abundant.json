@@ -1,0 +1,133 @@
+{
+  "topic": "abundant",
+  "letter": "A",
+  "title": "Abundant",
+  "topicPill": "• VOCAB POWER • ABUNDANT",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/əˈbʌn.dənt/",
+  "meaning": "Existing or available in very large quantities; more than enough.",
+  "meaningHindi": "Prachur matra mein, bharpoor, dher saara",
+  "etymology": "Latin ab- (away/off) + undare (to rise in waves, overflow) → abundare → abundant",
+  "mnemonic": "A + BUND + ANT = a huge bundle overflowing with ants or treats, way more than enough",
+  "synonyms": ["plentiful", "ample", "copious", "profuse"],
+  "antonyms": ["scarce", "rare", "meager", "deficient"],
+  "exampleSentence": "The coastal valley receives abundant rainfall and produces sweet mangoes every summer.",
+  "exampleHindi": "Tatiya ghaati mein bharpoor barish hoti hai aur har garmi mein meethe aam ugte hain.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0A140B",
+    "groundInner": "#142916",
+    "surface": "#1B381E",
+    "border": "rgba(34, 197, 94, 0.22)",
+    "grid": "rgba(34, 197, 94, 0.06)",
+    "ink": "#F0FDF4",
+    "muted": "#9BC4A2",
+    "accent": "#22C55E",
+    "accent2": "#FACC15",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#22C55E"
+  },
+  "audioPath": "vocab/A/sound/abundant.wav",
+  "syncPath": "vocab/A/sound/abundant.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABUNDANT",
+      "heroMode": "svg",
+      "visual": "Overflowing emerald waves and golden harvest grains cascading generously from a glowing bowl.",
+      "text_devanagari": "कमी तो बिल्कुल नहीं, बल्कि ज़रूरत से भी ज़्यादा भरमार! ऐसी प्रचुर और भरपूर उपलब्धता के लिए इंग्लिश में ख़ूबसूरत शब्द है, अबंडेंट!",
+      "text_caption": "Zaroorat se bhi zyada, bharpoor aur prachur matra mein — word hai: abundant!",
+      "callouts": [
+        { "label": "OVERFLOWING", "color": "mint", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABUNDANT",
+      "heroMode": "svg",
+      "visual": "Word Card showing abundant (adjective), /əˈbʌn.dənt/ (uh-BUN-dunt), with rising bar graph.",
+      "text_devanagari": "अबंडेंट एक एडजेक्टिव है, और इसका सही उच्चारण है, अ-बन-डंट। इसका मतलब होता है किसी चीज़ का बहुत बड़ी मात्रा में मौजूद या उपलब्ध होना, यानी ज़रूरत से काफ़ी ज़्यादा। आसान हिंदी में, भरपूर, प्रचुर या ढेर सारा।",
+      "text_caption": "Abundant ek adjective hai, uh-BUN-dunt. Meaning: available in very large quantities — prachur aur bharpoor.",
+      "callouts": [
+        { "label": "Adjective", "color": "mint", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbʌn.dənt/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABUNDANT",
+      "heroMode": "svg",
+      "visual": "Overflowing glowing bundle surrounded by tiny sparkling leaves labeled A BUNDLE.",
+      "text_devanagari": "इसे याद रखने की प्यारी ट्रिक देखो। अबंडेंट की शुरुआत बिल्कुल बंडल जैसी लगती है। जब किसी चीज़ का सिर्फ़ एक टुकड़ा नहीं, बल्कि बड़ा सा भरा हुआ बंडल मौजूद हो जो छलक रहा हो, समझ लो वो अबंडेंट है।",
+      "text_caption": "Easy trick: ABUNDANT sounds like A BUNDLE! Bada bhara hua bundle = dher saara / abundant.",
+      "callouts": [
+        { "label": "like A BUNDLE", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "more than enough", "color": "mint", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABUNDANT",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + undare (to surge in waves) → abundare → abundant.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा से जुड़ी हैं। ऐब यानी बाहर या ऊपर, और उंडारे यानी पानी की लहरों की तरह उमड़ना। दोनों मिलकर बने अबंडारे, जिसका मतलब था लहरों की तरह छलक उठना। यही उंडा रूट अनड्यूलेट में भी दिखता है।",
+      "text_caption": "Latin ab- + undare (to rise in waves / overflow) → abundare → English abundant.",
+      "callouts": [
+        { "label": "ab- = over", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "undare = waves", "color": "mint", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABUNDANT",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (plentiful, ample, copious, profuse) vs Antonyms (scarce, rare, meager, deficient).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, प्लेंटीफ़ुल, ऐम्पल, कोपियस, और प्रोफ़्यूज़, जिनका मतलब है भरपूर और बहुतायत में। वहीं इसके उल्टे एंटोनिम्स हैं, स्केर्स, रेयर, मीगर, और डेफ़िशिएंट, यानी जिसकी भारी कमी हो, जो बहुत कम या मुश्किल से मिलता हो।",
+      "text_caption": "Synonyms: plentiful, ample, copious, profuse. Antonyms: scarce, rare, meager, deficient.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Plentiful / Ample", "desc": "plentiful • ample • copious • profuse" },
+        { "badge": "ANTONYMS", "title": "Scarce / Meager", "desc": "scarce • rare • meager • deficient" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABUNDANT",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abundant with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द कोस्टल वैली रिसीव्स अबंडेंट रेनफ़ॉल ऐंड प्रोड्यूसेज़ स्वीट मैंगोज़ एवरी समर। हिंदी में इसका मतलब है, इस तटीय घाटी में हर साल भरपूर बारिश होती है और गर्मियों में मीठे आमों की अच्छी पैदावार होती है।",
+      "text_caption": "The coastal valley receives abundant rainfall and produces sweet mangoes every summer.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABUNDANT",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। अबंडेंट, याद रखो भरे बंडल और लहरों से, मतलब प्रचुर और भरपूर। अब दिमाग़ में अबंडेंट से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abundant — prachur aur bharpoor (like A BUNDLE). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abundant (adj.)",
+        "meaning": "prachur matra • bharpoor, dher saara",
+        "mnemonic": "A BUNDLE overflowing in waves",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

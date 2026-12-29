@@ -1,0 +1,58 @@
+{
+  "topic": "abyss",
+  "audio": "abyss.wav",
+  "duration": 111.58,
+  "fps": 30,
+  "frames": 3347,
+  "generatedAt": "2026-12-29T11:28:30.968Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 266
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 12.4,
+      "duration": 12.4
+    },
+    {
+      "index": 2,
+      "start": 12.4,
+      "end": 29.97,
+      "duration": 17.57
+    },
+    {
+      "index": 3,
+      "start": 29.97,
+      "end": 45.98,
+      "duration": 16.01
+    },
+    {
+      "index": 4,
+      "start": 45.98,
+      "end": 60.16,
+      "duration": 14.18
+    },
+    {
+      "index": 5,
+      "start": 60.16,
+      "end": 82.72,
+      "duration": 22.56
+    },
+    {
+      "index": 6,
+      "start": 82.72,
+      "end": 100.22,
+      "duration": 17.5
+    },
+    {
+      "index": 7,
+      "start": 100.22,
+      "end": 111.58,
+      "duration": 11.36
+    }
+  ]
+}

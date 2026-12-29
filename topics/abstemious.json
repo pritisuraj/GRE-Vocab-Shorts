@@ -1,0 +1,133 @@
+{
+  "topic": "abstemious",
+  "letter": "A",
+  "title": "Abstemious",
+  "topicPill": "• VOCAB POWER • ABSTEMIOUS",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/əbˈstiː.mi.əs/",
+  "meaning": "Moderate and self-restrained, especially in eating, drinking, or enjoying pleasures.",
+  "meaningHindi": "Sanyami, kam aur napaa-tula khane-peene wala",
+  "etymology": "Latin ab- (away) + temetum (strong drink/wine) → abstemius → abstemious",
+  "mnemonic": "AB + STEAM = a calm yogi taking only light steam food and staying away from excess",
+  "synonyms": ["moderate", "temperate", "frugal", "ascetic"],
+  "antonyms": ["gluttonous", "excessive", "indulgent", "greedy"],
+  "exampleSentence": "The marathon runner followed an abstemious diet throughout the training season.",
+  "exampleHindi": "Marathon daudne wale ne training ke poore samay ek sanyami aur santulit diet ka palan kiya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#12130B",
+    "groundInner": "#232614",
+    "surface": "#2E331B",
+    "border": "rgba(163, 230, 53, 0.2)",
+    "grid": "rgba(163, 230, 53, 0.06)",
+    "ink": "#F7FEE7",
+    "muted": "#BAC49E",
+    "accent": "#A3E635",
+    "accent2": "#F59E0B",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#A3E635"
+  },
+  "audioPath": "vocab/A/sound/abstemious.wav",
+  "syncPath": "vocab/A/sound/abstemious.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABSTEMIOUS",
+      "heroMode": "svg",
+      "visual": "Balanced olive-green bowl with modest fresh leaves and tiny rising steam curls on a glowing harmony scale.",
+      "text_devanagari": "भव्य दावत में जहाँ सब प्लेटें भरकर खाएँ, वहीं कोई नपा-तुला भोजन करे! ऐसे संयमी इंसान के लिए इंग्लिश में शानदार शब्द है, एबस्टीमियस!",
+      "text_caption": "Khane-peene aur shauq mein sanyami aur napaa-tula rehna — word hai: abstemious!",
+      "callouts": [
+        { "label": "SELF-RESTRAINED", "color": "mint", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABSTEMIOUS",
+      "heroMode": "svg",
+      "visual": "Word Card showing abstemious (adjective), /əbˈstiː.mi.əs/ (ub-STEE-mee-us), with calm balance meter.",
+      "text_devanagari": "एबस्टीमियस एक एडजेक्टिव है, और इसका सही उच्चारण है, अब-स्टी-मि-अस। इसका मतलब होता है खाने-पीने या आराम के मामलों में बहुत संयम और मर्यादा रखने वाला इंसान। आसान हिंदी में, संयमी, मितव्ययी या नपा-तुला खाने-पीने वाला।",
+      "text_caption": "Abstemious ek adjective hai, ub-STEE-mee-us. Meaning: moderate in eating and drinking — sanyami.",
+      "callouts": [
+        { "label": "Adjective", "color": "mint", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əbˈstiː.mi.əs/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABSTEMIOUS",
+      "heroMode": "svg",
+      "visual": "Glowing bowl of light steamed veggies rising gently against a clean discipline badge.",
+      "text_devanagari": "इसे याद रखने की मज़ेदार ट्रिक देखो। एबस्टीमियस के बीच में आवाज़ आती है, स्टीम की। सोचो एक ऐसा फिट और संयमी इंसान जो तले-भुने खाने से दूर रहता है और सिर्फ़ हल्का स्टीम किया हुआ खाना ही खाता है।",
+      "text_caption": "Easy trick: AB-STEAM-ious! Jo sirf halka STEAM khana khaye aur excess se bache = abstemious.",
+      "callouts": [
+        { "label": "light STEAM food", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "stay moderate", "color": "mint", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABSTEMIOUS",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + temetum (strong drink) → abstemius → abstemious.",
+      "text_devanagari": "इसकी जड़ें बहुत दिलचस्प हैं और लैटिन भाषा से आई हैं। ऐब यानी दूर, और टेमेटम यानी तेज़ शराब या नशीला पेय। मिलाकर बना एबस्टीमियस, जिसका असली अर्थ था नशे और ज़्यादती से दूर रहने वाला संयमी इंसान।",
+      "text_caption": "Latin ab- (away) + temetum (strong drink) → abstemius → English abstemious.",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "temetum = drink", "color": "mint", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABSTEMIOUS",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (moderate, temperate, frugal, ascetic) vs Antonyms (gluttonous, excessive, indulgent, greedy).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, मॉडरेट, टेम्परेट, फ़्रूगल, और एसैटिक, जिनका मतलब है संतुलित और सादा जीवन जीने वाला। वहीं इसके उल्टे एंटोनिम्स हैं, ग्लटनस, एक्सेसिव, इंडल्जेंट, और ग्रीडी, यानी बहुत लालची, पेटू या हद से ज़्यादा भोग-विलास करने वाला।",
+      "text_caption": "Synonyms: moderate, temperate, frugal, ascetic. Antonyms: gluttonous, excessive, indulgent, greedy.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Moderate / Frugal", "desc": "moderate • temperate • frugal • ascetic" },
+        { "badge": "ANTONYMS", "title": "Greedy / Excessive", "desc": "gluttonous • excessive • indulgent • greedy" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABSTEMIOUS",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abstemious with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द मैराथन रनर फ़ॉलोड ऐन एबस्टीमियस डाइट थ्रूआउट द ट्रेनिंग सीज़न। हिंदी में इसका मतलब है, उस मैराथन धावक ने ट्रेनिंग के पूरे मौसम के दौरान बेहद संयमी और संतुलित डाइट का पालन किया।",
+      "text_caption": "The marathon runner followed an abstemious diet throughout the training season.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABSTEMIOUS",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। एबस्टीमियस, याद रखो हल्के स्टीम भोजन से, मतलब खाने-पीने में संयमी। अब दिमाग़ में एबस्टीमियस से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abstemious — sanyami aur napaa-tula. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abstemious (adj.)",
+        "meaning": "sanyami • napaa-tula khane-peene wala",
+        "mnemonic": "AB + STEAM = light, disciplined diet",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

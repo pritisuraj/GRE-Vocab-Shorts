@@ -1,0 +1,58 @@
+{
+  "topic": "accede",
+  "audio": "accede.wav",
+  "duration": 111.49,
+  "fps": 30,
+  "frames": 3345,
+  "generatedAt": "2026-12-29T11:29:29.322Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 275
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 9.85,
+      "duration": 9.85
+    },
+    {
+      "index": 2,
+      "start": 9.85,
+      "end": 28.3,
+      "duration": 18.45
+    },
+    {
+      "index": 3,
+      "start": 28.3,
+      "end": 43.53,
+      "duration": 15.23
+    },
+    {
+      "index": 4,
+      "start": 43.53,
+      "end": 61.42,
+      "duration": 17.89
+    },
+    {
+      "index": 5,
+      "start": 61.42,
+      "end": 83.35,
+      "duration": 21.93
+    },
+    {
+      "index": 6,
+      "start": 83.35,
+      "end": 100.14,
+      "duration": 16.79
+    },
+    {
+      "index": 7,
+      "start": 100.14,
+      "end": 111.49,
+      "duration": 11.35
+    }
+  ]
+}

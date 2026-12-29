@@ -1,0 +1,58 @@
+{
+  "topic": "abusive",
+  "audio": "abusive.wav",
+  "duration": 107.17,
+  "fps": 30,
+  "frames": 3215,
+  "generatedAt": "2026-12-29T11:27:07.317Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 288
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 11.01,
+      "duration": 11.01
+    },
+    {
+      "index": 2,
+      "start": 11.01,
+      "end": 26.28,
+      "duration": 15.27
+    },
+    {
+      "index": 3,
+      "start": 26.28,
+      "end": 41.58,
+      "duration": 15.3
+    },
+    {
+      "index": 4,
+      "start": 41.58,
+      "end": 57.1,
+      "duration": 15.52
+    },
+    {
+      "index": 5,
+      "start": 57.1,
+      "end": 79.03,
+      "duration": 21.93
+    },
+    {
+      "index": 6,
+      "start": 79.03,
+      "end": 95.36,
+      "duration": 16.33
+    },
+    {
+      "index": 7,
+      "start": 95.36,
+      "end": 107.17,
+      "duration": 11.81
+    }
+  ]
+}

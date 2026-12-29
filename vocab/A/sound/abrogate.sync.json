@@ -1,0 +1,58 @@
+{
+  "topic": "abrogate",
+  "audio": "abrogate.wav",
+  "duration": 109.35,
+  "fps": 30,
+  "frames": 3281,
+  "generatedAt": "2026-12-29T11:21:26.290Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 263
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 13.11,
+      "duration": 13.11
+    },
+    {
+      "index": 2,
+      "start": 13.11,
+      "end": 27.25,
+      "duration": 14.14
+    },
+    {
+      "index": 3,
+      "start": 27.25,
+      "end": 44.44,
+      "duration": 17.19
+    },
+    {
+      "index": 4,
+      "start": 44.44,
+      "end": 57.74,
+      "duration": 13.3
+    },
+    {
+      "index": 5,
+      "start": 57.74,
+      "end": 80.78,
+      "duration": 23.04
+    },
+    {
+      "index": 6,
+      "start": 80.78,
+      "end": 98.1,
+      "duration": 17.32
+    },
+    {
+      "index": 7,
+      "start": 98.1,
+      "end": 109.35,
+      "duration": 11.25
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "topic": "abridge",
+  "letter": "A",
+  "title": "Abridge",
+  "topicPill": "• VOCAB POWER • ABRIDGE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əˈbrɪdʒ/",
+  "meaning": "To shorten a book, speech, or piece of writing without losing its core meaning.",
+  "meaningHindi": "Sankshipt karna, bina matlab khoye chhota karna",
+  "etymology": "Latin ad- (to) + brevis (short) → abbreviare → Old French abregier → abridge",
+  "mnemonic": "A + BRIDGE = a bridge shortens the long winding road across a river, just like abridging shortens a long book",
+  "synonyms": ["shorten", "condense", "curtail", "trim"],
+  "antonyms": ["expand", "lengthen", "extend", "elaborate"],
+  "exampleSentence": "The editor had to abridge the five-hundred-page biography into a crisp summary.",
+  "exampleHindi": "Editor ko paanch sau panno ki jeevani ko sankshipt karke ek chhote saransh mein badalna pada.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0D111A",
+    "groundInner": "#1A2236",
+    "surface": "#222C45",
+    "border": "rgba(96, 165, 250, 0.18)",
+    "grid": "rgba(96, 165, 250, 0.06)",
+    "ink": "#EFF6FF",
+    "muted": "#9DB2CE",
+    "accent": "#60A5FA",
+    "accent2": "#C084FC",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#60A5FA"
+  },
+  "audioPath": "vocab/A/sound/abridge.wav",
+  "syncPath": "vocab/A/sound/abridge.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABRIDGE",
+      "heroMode": "svg",
+      "visual": "Thick glowing hardcover book compressing smoothly through a luminous blue bridge into a sleek pocket summary.",
+      "text_devanagari": "पाँच सौ पन्नों की मोटी किताब अगर पचास पन्नों में मिल जाए और एक भी ज़रूरी बात न छूटे! किसी लंबी किताब या भाषण को बिना मतलब खोए छोटा करना कहलाता है, एब्रिज!",
+      "text_caption": "Paanch sau panno ki kitaab ko bina matlab khoye chhota karna — word hai: abridge!",
+      "callouts": [
+        { "label": "SHORTEN SMARTLY", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABRIDGE",
+      "heroMode": "svg",
+      "visual": "Word Card showing abridge (verb), /əˈbrɪdʒ/ (uh-BRIJ), English and Hindi meanings with shrinking page bars.",
+      "text_devanagari": "एब्रिज एक वर्ब है, उच्चारण है अ-ब्रिज। इसका मतलब है किताब, लेख या भाषण को छोटा करना, ताकि उसकी मुख्य जानकारी सुरक्षित रहे। आसान हिंदी में, संक्षिप्त करना।",
+      "text_caption": "Abridge ek verb hai, uh-BRIJ. Meaning: shorten without losing the core sense — sankshipt karna.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbrɪdʒ/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABRIDGE",
+      "heroMode": "svg",
+      "visual": "A curved long winding river road bypassed by a glowing straight bridge labeled A BRIDGE.",
+      "text_devanagari": "इसे याद रखने की ट्रिक देखो। एब्रिज में शब्द छुपा है, अ ब्रिज, यानी पुल। जैसे पुल लंबे रास्ते को छोटा कर देता है, वैसे ही एब्रिज करना किताब को छोटा बना देता है।",
+      "text_caption": "Easy trick: ABRIDGE = A BRIDGE! Jaise bridge lamba raasta chhota karta hai, waise abridge book chhoti karta hai.",
+      "callouts": [
+        { "label": "A + BRIDGE", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "shorter path", "color": "cyan", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABRIDGE",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ad- (to) + brevis (short) → Old French abregier → English abridge.",
+      "text_devanagari": "इसकी जड़ें लैटिन में हैं। ऐड यानी ओर, और ब्रेविस यानी छोटा। ओल्ड फ्रेंच में बना एब्रेजियर, जो इंग्लिश में एब्रिज बना। ब्रीफ़ और एब्रीविएट भी इसी परिवार से हैं।",
+      "text_caption": "Latin ad- + brevis (short) → abregier → abridge. Same family as brief aur abbreviate!",
+      "callouts": [
+        { "label": "ad- = to", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "brevis = short", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABRIDGE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (shorten, condense, curtail, trim) vs Antonyms (expand, lengthen, extend, elaborate).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, शॉर्टन, कंडेंस, करटेल, और ट्रिम, जिनका मतलब होता है काँट-छाँट कर छोटा और सटीक बनाना। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, एक्सपैंड, लेंग्थन, एक्सटेंड, और इलैबोरेट, यानी किसी चीज़ को और फैलाना, लंबा खींचना या विस्तार से समझाना।",
+      "text_caption": "Synonyms: shorten, condense, curtail, trim. Antonyms: expand, lengthen, extend, elaborate.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Shorten / Trim", "desc": "shorten • condense • curtail • trim" },
+        { "badge": "ANTONYMS", "title": "Expand / Extend", "desc": "expand • lengthen • extend • elaborate" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABRIDGE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abridge with circular yellow loupe over the glowing keyword.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द एडिटर हैड टू एब्रिज द फाइव-हंड्रेड-पेज बायोग्राफ़ी इंटू अ क्रिस्प समरी। हिंदी में इसका मतलब है, एडिटर को पाँच सौ पन्नों की उस लंबी जीवनी को संक्षिप्त करके एक छोटे और असरदार सारांश में बदलना पड़ा।",
+      "text_caption": "The editor had to abridge the five-hundred-page biography into a crisp summary.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABRIDGE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card with bridge icon.",
+      "text_devanagari": "चलो क्विक रीकैप करें। एब्रिज, याद रखो अ ब्रिज यानी पुल से, मतलब किताब या भाषण को संक्षिप्त करना। अब दिमाग़ में एब्रिज से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abridge — sankshipt karna (like A BRIDGE). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abridge (v.)",
+        "meaning": "sankshipt karna • bina matlab khoye chhota karna",
+        "mnemonic": "A + BRIDGE = shortens a long path or text",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

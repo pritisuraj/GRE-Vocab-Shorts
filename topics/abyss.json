@@ -1,0 +1,133 @@
+{
+  "topic": "abyss",
+  "letter": "A",
+  "title": "Abyss",
+  "topicPill": "• VOCAB POWER • ABYSS",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/əˈbɪs/",
+  "meaning": "A deep, seemingly bottomless chasm, pit, or dark gulf; also a state of extreme despair.",
+  "meaningHindi": "Athah khaai, gahra gaddha jiska koi ant na dikhe",
+  "etymology": "Greek a- (without) + byssos (bottom) → abyssos (bottomless gulf) → Latin abyssus → abyss",
+  "mnemonic": "A + BYSS = literally 'without a base' — a deep endless gulf or ocean trench with no bottom",
+  "synonyms": ["chasm", "gulf", "void", "trench"],
+  "antonyms": ["peak", "summit", "mound", "surface"],
+  "exampleSentence": "Divers dropped a bright camera down into the dark abyss of the ocean trench.",
+  "exampleHindi": "Gotakhoron ne samundar ki gehri aur kaali khaai mein ek chamakdar camera neeche bheja.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#050C14",
+    "groundInner": "#0C1E30",
+    "surface": "#122B42",
+    "border": "rgba(6, 182, 212, 0.24)",
+    "grid": "rgba(6, 182, 212, 0.06)",
+    "ink": "#ECFEFF",
+    "muted": "#92BCC7",
+    "accent": "#06B6D4",
+    "accent2": "#A78BFA",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#06B6D4"
+  },
+  "audioPath": "vocab/A/sound/abyss.wav",
+  "syncPath": "vocab/A/sound/abyss.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABYSS",
+      "heroMode": "svg",
+      "visual": "Concentric glowing cyan sonar rings descending infinitely into a dark bottomless ocean trench.",
+      "text_devanagari": "कल्पना करो ऐसी गहरी खाई की, जहाँ पत्थर गिराएँ तो नीचे टकराने की आवाज़ ही न आए! इस अथाह खाई को कहते हैं, अबिस!",
+      "text_caption": "Aisi andheri aur athah khaai jiski koi tali na dikhe — word hai: abyss!",
+      "callouts": [
+        { "label": "BOTTOMLESS GULF", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABYSS",
+      "heroMode": "svg",
+      "visual": "Word Card showing abyss (noun), /əˈbɪs/ (uh-BIS), with depth scale plunging downward.",
+      "text_devanagari": "अबिस एक नाउन है, और इसका सही उच्चारण है, अ-बिस। इसका मतलब होता है एक बेहद गहरा, अंधेरा और अथाह गड्ढा या खाई, जिसका कोई अंत दिखाई न दे। कई बार यह गहरी निराशा की स्थिति के लिए भी प्रयोग होता है।",
+      "text_caption": "Abyss ek noun hai, uh-BIS. Meaning: a seemingly bottomless chasm or pit — athah khaai.",
+      "callouts": [
+        { "label": "Noun (n.)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbɪs/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABYSS",
+      "heroMode": "svg",
+      "visual": "Glowing split card showing A (NO) + BYSS (BASE) opening over deep violet space.",
+      "text_devanagari": "इसे याद रखने की बेहद आसान ट्रिक देखो। अबिस में दो हिस्से हैं, अ यानी नहीं, और बिस यानी बेस या तली। जिस गहरी खाई या महासागर की कोई बेस यानी तली ही न दिखाई दे, वही अबिस कहलाती है।",
+      "text_caption": "Easy trick: A (no) + BYSS (base)! Jiska koi base ya tali hi na ho = abyss.",
+      "callouts": [
+        { "label": "A = without", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "BYSS = base", "color": "cyan", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABYSS",
+      "heroMode": "svg",
+      "visual": "Root flow: Greek a- (without) + byssos (bottom) → abyssos → abyss.",
+      "text_devanagari": "इस शब्द की जड़ प्राचीन ग्रीक भाषा में है। अ का मतलब बिना, और बिसोस का मतलब तल या गहराई। मिलाकर बना अबिसोस, यानी अथाह गहराई। यही रूट पिछले शब्द अबिज़्मल का भी जन्मदाता है।",
+      "text_caption": "Greek a- (without) + byssos (bottom) → abyssos → Latin abyssus → abyss.",
+      "callouts": [
+        { "label": "a- = without", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "byssos = bottom", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABYSS",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (chasm, gulf, void, trench) vs Antonyms (peak, summit, mound, surface).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, कैज़्म, गल्फ़, वॉइड, और ट्रेंच, जिनका मतलब है गहरी खाई, खालीपन या समुद्र की खंदक। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, पीक, समिट, माउंड, और सरफ़ेस, यानी पहाड़ की ऊँची चोटी, शिखर या ऊपर की समतल सतह।",
+      "text_caption": "Synonyms: chasm, gulf, void, trench. Antonyms: peak, summit, mound, surface.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Chasm / Void", "desc": "chasm • gulf • void • trench" },
+        { "badge": "ANTONYMS", "title": "Peak / Summit", "desc": "peak • summit • mound • surface" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABYSS",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abyss with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। डाइवर्स ड्रॉप्ड अ ब्राइट कैमरा डाउन इंटू द डार्क अबिस ऑफ़ द ओशन ट्रेंच। हिंदी में इसका मतलब है, गोताखोरों ने समुद्र की उस अंधेरी और अथाह खाई में रोशनी वाला एक कैमरा नीचे उतारा।",
+      "text_caption": "Divers dropped a bright camera down into the dark abyss of the ocean trench.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABYSS",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। अबिस, याद रखो बिना बेस या तली के गड्ढे से, मतलब अथाह खाई। अब दिमाग़ में अबिस से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abyss — athah khaai (no base). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abyss (n.)",
+        "meaning": "athah khaai • bina tali ka gaddha",
+        "mnemonic": "A + BYSS = without a bottom or base",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

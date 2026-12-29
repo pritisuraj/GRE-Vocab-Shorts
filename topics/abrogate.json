@@ -1,0 +1,133 @@
+{
+  "topic": "abrogate",
+  "letter": "A",
+  "title": "Abrogate",
+  "topicPill": "• VOCAB POWER • ABROGATE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/ˈæb.rə.ɡeɪt/",
+  "meaning": "To officially cancel, repeal, or abolish a law, right, or formal agreement.",
+  "meaningHindi": "Kanoon ya samjhaute ko aupcharik roop se radd karna",
+  "etymology": "Latin ab- (away) + rogare (to ask or propose a law) → abrogare → abrogate",
+  "mnemonic": "AB + ROGATE = like cancelling a rogue rule or taking away a formal vote on a law",
+  "synonyms": ["repeal", "revoke", "annul", "abolish"],
+  "antonyms": ["enact", "ratify", "institute", "uphold"],
+  "exampleSentence": "The new parliament voted to abrogate the outdated tax treaty immediately.",
+  "exampleHindi": "Nayi sansad ne purane tax samjhaute ko turant radd karne ke liye matdaan kiya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#140B0E",
+    "groundInner": "#29141B",
+    "surface": "#351B24",
+    "border": "rgba(244, 63, 94, 0.2)",
+    "grid": "rgba(244, 63, 94, 0.06)",
+    "ink": "#FFF1F2",
+    "muted": "#C9A3AE",
+    "accent": "#F43F5E",
+    "accent2": "#FB923C",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#F43F5E"
+  },
+  "audioPath": "vocab/A/sound/abrogate.wav",
+  "syncPath": "vocab/A/sound/abrogate.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABROGATE",
+      "heroMode": "svg",
+      "visual": "Official parchment treaty scroll stamped with a bold glowing crimson X seal shattering old wax ribbons.",
+      "text_devanagari": "जब कोई संसद पुराना क़ानून या समझौता एक झटके में आधिकारिक तौर पर रद्द कर दे, तो इसे सिर्फ़ कैंसिल नहीं कहते। इसके लिए ख़ास शब्द है, एब्रोगेट!",
+      "text_caption": "Kisi purane kanoon ya samjhaute ko officially radd karna — word hai: abrogate!",
+      "callouts": [
+        { "label": "OFFICIALLY REPEALED", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABROGATE",
+      "heroMode": "svg",
+      "visual": "Word Card showing abrogate (verb), /ˈæb.rə.ɡeɪt/ (AB-ruh-gayt), with gavel and scroll icons.",
+      "text_devanagari": "एब्रोगेट एक वर्ब है, उच्चारण है ऐब-र-गेट। मतलब किसी क़ानून, अधिकार या समझौते को औपचारिक रूप से रद्द कर देना। आसान हिंदी में, निरस्त करना।",
+      "text_caption": "Abrogate ek verb hai, AB-ruh-gayt. Meaning: formally repeal a law or agreement — aupcharik roop se radd karna.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/ˈæb.rə.ɡeɪt/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABROGATE",
+      "heroMode": "svg",
+      "visual": "A closed iron gate stamped NO with AB + GATE visual splitting away an unwanted document.",
+      "text_devanagari": "इसे याद रखने का आसान तरीक़ा देखो। एब्रोगेट को तोड़ो, अब रोको गेट। मानो कोई पुराना और बेकार नियम संसद के दरवाज़े से अंदर आने की कोशिश कर रहा है, और अधिकारियों ने गेट पर ही रोककर उसे पूरी तरह रद्द कर दिया।",
+      "text_caption": "Easy trick: AB-RO-GATE = ab roko gate pe! Galat ya purane kanoon ko gate pe hi radd kar do.",
+      "callouts": [
+        { "label": "AB-RO-GATE", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "cancel law", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABROGATE",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + rogare (to propose/ask) → abrogare → abrogate.",
+      "text_devanagari": "इसकी जड़ें लैटिन में हैं। ऐब यानी दूर, और रोगारे यानी प्रस्ताव रखना। मिलकर बना एब्रोगारे, यानी पुराने क़ानून को आधिकारिक रूप से वापस ले लेना।",
+      "text_caption": "Latin ab- (away) + rogare (propose a law) → abrogare → English abrogate.",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "rogare = propose", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABROGATE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (repeal, revoke, annul, abolish) vs Antonyms (enact, ratify, institute, uphold).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, रिपील, रिवोक, ऐनल, और अबॉलिश, जिनका मतलब है आधिकारिक रूप से रद्द करना। वहीं इसके उल्टे एंटोनिम्स हैं, इनैक्ट, रैटिफ़ाई, इंस्टीट्यूट, और अपहोल्ड, यानी किसी नए क़ानून को लागू करना, मंज़ूरी देना या पूरी तरह बनाए रखना।",
+      "text_caption": "Synonyms: repeal, revoke, annul, abolish. Antonyms: enact, ratify, institute, uphold.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Repeal / Revoke", "desc": "repeal • revoke • annul • abolish" },
+        { "badge": "ANTONYMS", "title": "Enact / Uphold", "desc": "enact • ratify • institute • uphold" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABROGATE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abrogate with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द न्यू पार्लियामेंट वोटेड टू एब्रोगेट द आउटडेटेड टैक्स ट्रीटी इमीडिएटली। हिंदी में इसका मतलब है, नई संसद ने उस पुराने और बेकार टैक्स समझौते को तुरंत औपचारिक रूप से रद्द करने के लिए मतदान किया।",
+      "text_caption": "The new parliament voted to abrogate the outdated tax treaty immediately.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABROGATE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card with cancelled scroll icon.",
+      "text_devanagari": "चलो क्विक रीकैप करें। एब्रोगेट, याद रखो अब रोको गेट से, मतलब क़ानून या समझौते को रद्द करना। अब दिमाग़ में एब्रोगेट से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abrogate — kanoon ya samjhauta radd karna. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abrogate (v.)",
+        "meaning": "kanoon ya samjhauta radd karna",
+        "mnemonic": "AB-RO-GATE = stop and cancel an old law",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

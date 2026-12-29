@@ -1,0 +1,58 @@
+{
+  "topic": "abscond",
+  "audio": "abscond.wav",
+  "duration": 109.3,
+  "fps": 30,
+  "frames": 3279,
+  "generatedAt": "2026-12-29T11:21:54.510Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 265
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 13.26,
+      "duration": 13.26
+    },
+    {
+      "index": 2,
+      "start": 13.26,
+      "end": 27.14,
+      "duration": 13.88
+    },
+    {
+      "index": 3,
+      "start": 27.14,
+      "end": 41.66,
+      "duration": 14.52
+    },
+    {
+      "index": 4,
+      "start": 41.66,
+      "end": 59.46,
+      "duration": 17.8
+    },
+    {
+      "index": 5,
+      "start": 59.46,
+      "end": 80.46,
+      "duration": 21
+    },
+    {
+      "index": 6,
+      "start": 80.46,
+      "end": 98.02,
+      "duration": 17.56
+    },
+    {
+      "index": 7,
+      "start": 98.02,
+      "end": 109.3,
+      "duration": 11.28
+    }
+  ]
+}

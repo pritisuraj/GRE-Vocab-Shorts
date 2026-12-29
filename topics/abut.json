@@ -1,0 +1,133 @@
+{
+  "topic": "abut",
+  "letter": "A",
+  "title": "Abut",
+  "topicPill": "• VOCAB POWER • ABUT",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əˈbʌt/",
+  "meaning": "To be next to or share a common border or wall with another building or area.",
+  "meaningHindi": "Sata hua hona, seema ya deewar milna",
+  "etymology": "Old French abuter (to touch at the end) from a- (to) + but (end, boundary) → abut",
+  "mnemonic": "A + BUTT = two blocks or houses literally bumping edge-to-edge on the exact same border",
+  "synonyms": ["adjoin", "border", "touch", "neighbor"],
+  "antonyms": ["separate", "divide", "distance", "disconnect"],
+  "exampleSentence": "Our small garden fences directly abut the peaceful city park on the east side.",
+  "exampleHindi": "Hamare chhote bagiche ki deewar poorab disha mein shant city park se seedhe sati hui hai.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#150F0B",
+    "groundInner": "#291D15",
+    "surface": "#36261C",
+    "border": "rgba(251, 146, 60, 0.2)",
+    "grid": "rgba(251, 146, 60, 0.06)",
+    "ink": "#FFF7ED",
+    "muted": "#C9B09C",
+    "accent": "#FB923C",
+    "accent2": "#60A5FA",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#FB923C"
+  },
+  "audioPath": "vocab/A/sound/abut.wav",
+  "syncPath": "vocab/A/sound/abut.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABUT",
+      "heroMode": "svg",
+      "visual": "Two crisp glowing isometric buildings sliding together until their shared copper border lights up with sparks.",
+      "text_devanagari": "दो मकान या खेत बिल्कुल सटे हों और उनकी दीवार मिलती हो! ठीक बगल में सटे रहने के लिए छोटा सा शब्द है, अबट!",
+      "text_caption": "Do imaaraton ya zameenon ki deewar aapas mein sati hona — word hai: abut!",
+      "callouts": [
+        { "label": "SHARED BORDER", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABUT",
+      "heroMode": "svg",
+      "visual": "Word Card showing abut (verb), /əˈbʌt/ (uh-BUT), with twin adjoining squares.",
+      "text_devanagari": "अबट एक वर्ब है, उच्चारण है अ-बट। मतलब किसी दूसरी इमारत या ज़मीन की सीमा से ठीक सटकर स्थित होना। हिंदी में, सटा होना।",
+      "text_caption": "Abut ek verb hai, uh-BUT. Meaning: share a common border or wall — sata hua hona.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "gold", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbʌt/", "color": "cyan", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABUT",
+      "heroMode": "svg",
+      "visual": "Two wooden puzzle tiles gently bumping together at a glowing center seam.",
+      "text_devanagari": "इसे याद रखने की ट्रिक देखो। सोचो दो मकान किनारे से टकराकर सटे खड़े हैं, बीच में कोई दूरी नहीं — यानी वे अबट करते हैं।",
+      "text_caption": "Easy trick: ABUT = kinare se takra kar satae hue khade hona, bina kisi gap ke!",
+      "callouts": [
+        { "label": "edge-to-edge", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "zero gap", "color": "cyan", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABUT",
+      "heroMode": "svg",
+      "visual": "Root flow: Old French a- (to) + but (end/boundary) → abuter → abut.",
+      "text_devanagari": "इस शब्द की जड़ें पुरानी फ्रेंच भाषा में हैं। अ यानी की ओर, और बट यानी किसी चीज़ का सिरा या सीमा। मिलाकर बना अबूटर, जिसका अर्थ था किसी दूसरे के सिरे से छूना। यही शब्द इंग्लिश में आकर छोटा हो गया और बना अबट।",
+      "text_caption": "Old French a- (to) + but (end, boundary) → abuter → English abut.",
+      "callouts": [
+        { "label": "a- = to", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "but = boundary", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABUT",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (adjoin, border, touch, neighbor) vs Antonyms (separate, divide, distance, disconnect).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, ऐडजॉइन, बॉर्डर, टच, और नेबर, जिनका मतलब है बिल्कुल पास में या सटे हुए होना। वहीं इसके उल्टे एंटोनिम्स हैं, सेपरेट, डिवाइड, डिस्टेंस, और डिस्कनेक्ट, यानी बीच में दूरी रखना, अलग करना या सीमाओं का आपस में न मिलना।",
+      "text_caption": "Synonyms: adjoin, border, touch, neighbor. Antonyms: separate, divide, distance, disconnect.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Adjoin / Border", "desc": "adjoin • border • touch • neighbor" },
+        { "badge": "ANTONYMS", "title": "Separate / Divide", "desc": "separate • divide • distance • disconnect" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABUT",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abut with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। आवर स्मॉल गार्डन फ़ेंसेज़ डायरेक्टली अबट द पीसफ़ुल सिटी पार्क ऑन द ईस्ट साइड। हिंदी में इसका मतलब है, हमारे छोटे बगीचे की बाड़ पूर्व दिशा की तरफ़ उस शांत सिटी पार्क से सीधे सटी हुई है।",
+      "text_caption": "Our small garden fences directly abut the peaceful city park on the east side.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABUT",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। अबट, याद रखो बिना गैप के किनारों के मिलने से, मतलब सटा होना। अब दिमाग़ में अबट से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abut — sata hua hona, seema milna. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abut (v.)",
+        "meaning": "sata hua hona • seema ya deewar milna",
+        "mnemonic": "edge-to-edge border with zero gap",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>abusive — Etymology</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="4" data-duration="15.520" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#EF4444" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
+        <circle cx="540" cy="740" r="590" stroke="#F97316" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="w-topbar">
+      <div class="w-hero-badge">
+        <div class="w-eyebrow">• VOCAB POWER •</div>
+        <div class="w-word">ABUSIVE</div>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="scene-card">
+        <svg viewBox="0 0 880 760" width="880" height="760" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="440" y="64" text-anchor="middle" fill="#EF4444" font-size="28" font-weight="800" letter-spacing="4">• WORD ROOTS •</text>
+          <g id="root-1" transform="translate(86, 118)">
+            <rect width="318" height="156" rx="30" fill="#2E1510" stroke="#FACC15" stroke-width="3.5" />
+            <text x="159" y="54" text-anchor="middle" fill="#FACC15" font-size="22" font-weight="800" letter-spacing="2">ROOT PART 1</text>
+            <text x="159" y="108" text-anchor="middle" fill="#FEF2F2" font-size="30" font-weight="900">ab- = wrongly</text>
+          </g>
+          <text x="440" y="214" text-anchor="middle" fill="#EF4444" font-size="54" font-weight="900">+</text>
+          <g id="root-2" transform="translate(476, 118)">
+            <rect width="318" height="156" rx="30" fill="#2E1510" stroke="#F97316" stroke-width="3.5" />
+            <text x="159" y="54" text-anchor="middle" fill="#F97316" font-size="22" font-weight="800" letter-spacing="2">ROOT PART 2</text>
+            <text x="159" y="108" text-anchor="middle" fill="#FEF2F2" font-size="30" font-weight="900">uti = use</text>
+          </g>
+          <g id="conn-1" stroke="#EF4444" stroke-width="4" stroke-dasharray="10 8">
+            <path d="M245 274 L245 316 L440 316 L440 342" fill="none" />
+            <path d="M635 274 L635 316 L440 316" fill="none" />
+          </g>
+          <g id="root-origin" transform="translate(96, 344)">
+            <rect width="688" height="156" rx="32" fill="#2E1510" stroke="#EF4444" stroke-width="3.5" />
+            <foreignObject x="32" y="20" width="624" height="116">
+              <div xmlns="http://www.w3.org/1999/xhtml" style="display:flex;align-items:center;justify-content:center;height:100%;text-align:center;color:#FEF2F2;font-family:Inter,system-ui,sans-serif;font-size:29px;line-height:1.3;font-weight:700;">
+                Latin ab- (away/wrong) + uti (to use) → abusus (misuse) + -ive → abusive
+              </div>
+            </foreignObject>
+          </g>
+          <path d="M440 500 L440 540 M424 524 L440 544 L456 524" stroke="#34D399" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+          <g id="root-en" transform="translate(130, 550)">
+            <rect width="620" height="136" rx="34" fill="rgba(255,255,255,0.06)" stroke="#34D399" stroke-width="4" />
+            <text x="310" y="48" text-anchor="middle" fill="#FACC15" font-size="22" font-weight="800" letter-spacing="2">MODERN ENGLISH</text>
+            <text x="310" y="102" text-anchor="middle" fill="#FEF2F2" font-size="48" font-weight="900" letter-spacing="3">ABUSIVE</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Latin ab- (wrong) + uti (to use) → abusus + -ive → English abusive."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("abusive-scene-04", 15.520, function (tl, ctx) {
+      tl.from("#root-1", { x: -34, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.3);
+      tl.from("#root-2", { x: 34, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.7);
+      tl.from("#root-origin", { y: 24, opacity: 0, duration: 0.55, ease: "back.out(1.4)" }, 1.4);
+      tl.from("#root-en", { scale: 0.88, opacity: 0, duration: 0.55, ease: "back.out(1.6)" }, 2.3);
+      ctx.ambient.pulse(tl, "#root-en", 15.520, 1.03, 3.0);
+      ctx.ambient.pulse(tl, ".w-hero-badge", 15.520, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

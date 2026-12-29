@@ -1,0 +1,133 @@
+{
+  "topic": "absolute",
+  "letter": "A",
+  "title": "Absolute",
+  "topicPill": "• VOCAB POWER • ABSOLUTE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/ˈæb.sə.luːt/",
+  "meaning": "Total, complete, and without any limits, exceptions, or doubt.",
+  "meaningHindi": "Poorna, nishchit, bina kisi shart ya seema ke",
+  "etymology": "Latin ab- (away/from) + solvere (to loosen or free) → absolutus (complete, unrestricted) → absolute",
+  "mnemonic": "ABSOLUTE = 100% solute-free pure certainty, like zero clouds in a completely clear sky",
+  "synonyms": ["complete", "total", "unconditional", "supreme"],
+  "antonyms": ["partial", "limited", "relative", "conditional"],
+  "exampleSentence": "The captain demanded absolute silence inside the control room during the launch.",
+  "exampleHindi": "Launch ke dauran captain ne control room mein poori tarah khamoshi ki maang ki.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#100B1C",
+    "groundInner": "#211638",
+    "surface": "#2B1E4A",
+    "border": "rgba(168, 85, 247, 0.22)",
+    "grid": "rgba(168, 85, 247, 0.06)",
+    "ink": "#FAF5FF",
+    "muted": "#BDA9D9",
+    "accent": "#A855F7",
+    "accent2": "#38BDF8",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#A855F7"
+  },
+  "audioPath": "vocab/A/sound/absolute.wav",
+  "syncPath": "vocab/A/sound/absolute.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABSOLUTE",
+      "heroMode": "svg",
+      "visual": "Glowing violet energy dial locked cleanly at 100% with orbiting rings and sparkling precision ticks.",
+      "text_devanagari": "निन्यानवे भी नहीं, पूरा सौ प्रतिशत! जहाँ कोई शर्त या शक न बचे, ऐसी संपूर्ण स्थिति के लिए इंग्लिश का दमदार शब्द है, एब्सोल्यूट!",
+      "text_caption": "Poora sau pratishat, bina kisi shart ya shaq ke — word hai: absolute!",
+      "callouts": [
+        { "label": "100% COMPLETE", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABSOLUTE",
+      "heroMode": "svg",
+      "visual": "Word Card showing absolute (adjective), /ˈæb.sə.luːt/ (AB-suh-loot), with full 100% bar.",
+      "text_devanagari": "एब्सोल्यूट एक एडजेक्टिव है, उच्चारण है ऐब-स-लूट। मतलब पूर्ण, असीमित और बिना संदेह के पूरी तरह पक्का। आसान हिंदी में, एकदम पूरा।",
+      "text_caption": "Absolute ek adjective hai, AB-suh-loot. Meaning: total and complete with zero limits — poorna aur nishchit.",
+      "callouts": [
+        { "label": "Adjective", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/ˈæb.sə.luːt/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABSOLUTE",
+      "heroMode": "svg",
+      "visual": "Glowing golden salute symbol connected to a 100% crown gauge.",
+      "text_devanagari": "इसे याद रखने का बढ़िया तरीक़ा देखो। एब्सोल्यूट के आख़िर में आवाज़ आती है, सैल्यूट जैसी। मानो कोई सेनापति ऐसा पक्का और संपूर्ण फ़ैसला ले जिस पर हर कोई बिना किसी सवाल के सौ प्रतिशत भरोसा करके सैल्यूट करे।",
+      "text_caption": "Easy trick: AB-SOLUTE sounds like SALUTE! Jis faisle pe 100% bharosa karke sab salute karein = absolute.",
+      "callouts": [
+        { "label": "sounds like SALUTE", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "zero limits", "color": "cyan", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABSOLUTE",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (from) + solvere (to loosen/free) → absolutus → absolute.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा से निकली हैं। ऐब का मतलब से अलग, और सॉल्वेरे का मतलब बंधन ढीला करना या मुक्त करना। इससे बना एब्सोल्यूटस, यानी सभी बंधनों और शर्तों से पूरी तरह आज़ाद। यही रूट सॉल्यूशन में भी है।",
+      "text_caption": "Latin ab- (from) + solvere (to free) → absolutus → English absolute.",
+      "callouts": [
+        { "label": "ab- = from", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "solvere = loosen", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABSOLUTE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (complete, total, unconditional, supreme) vs Antonyms (partial, limited, relative, conditional).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, कम्प्लीट, टोटल, अनकंडीशनल, और सुप्रीम, जिनका मतलब है पूरा और सर्वोपरि। वहीं इसके उल्टे एंटोनिम्स हैं, पार्शियल, लिमिटेड, रिलेटिव, और कंडीशनल, यानी किसी शर्त से बँधा हुआ, सीमित या सिर्फ़ आधा-अधूरा।",
+      "text_caption": "Synonyms: complete, total, unconditional, supreme. Antonyms: partial, limited, relative, conditional.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Complete / Total", "desc": "complete • total • unconditional • supreme" },
+        { "badge": "ANTONYMS", "title": "Partial / Limited", "desc": "partial • limited • relative • conditional" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABSOLUTE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting absolute with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द कैप्टन डिमांडेड एब्सोल्यूट साइलेंस इनसाइड द कंट्रोल रूम ड्यूरिंग द लॉन्च। हिंदी में इसका मतलब है, लॉन्च के दौरान कैप्टन ने कंट्रोल रूम के अंदर पूरी तरह और बिना किसी अपवाद के ख़ामोशी की माँग की।",
+      "text_caption": "The captain demanded absolute silence inside the control room during the launch.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABSOLUTE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। एब्सोल्यूट, याद रखो सौ प्रतिशत संपूर्ण और बिना शर्त के। अब दिमाग़ में एब्सोल्यूट शब्द से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: absolute — poorna aur nishchit (100%). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "absolute (adj.)",
+        "meaning": "poorna • bina kisi shart ya seema ke",
+        "mnemonic": "100% pure & unrestricted (like SALUTE)",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

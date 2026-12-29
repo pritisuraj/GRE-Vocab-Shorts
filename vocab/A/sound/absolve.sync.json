@@ -1,0 +1,58 @@
+{
+  "topic": "absolve",
+  "audio": "absolve.wav",
+  "duration": 109.27,
+  "fps": 30,
+  "frames": 3278,
+  "generatedAt": "2026-12-29T11:22:45.981Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 256
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 11.88,
+      "duration": 11.88
+    },
+    {
+      "index": 2,
+      "start": 11.88,
+      "end": 25.85,
+      "duration": 13.97
+    },
+    {
+      "index": 3,
+      "start": 25.85,
+      "end": 42.86,
+      "duration": 17.01
+    },
+    {
+      "index": 4,
+      "start": 42.86,
+      "end": 60.26,
+      "duration": 17.4
+    },
+    {
+      "index": 5,
+      "start": 60.26,
+      "end": 81.84,
+      "duration": 21.58
+    },
+    {
+      "index": 6,
+      "start": 81.84,
+      "end": 97.98,
+      "duration": 16.14
+    },
+    {
+      "index": 7,
+      "start": 97.98,
+      "end": 109.27,
+      "duration": 11.29
+    }
+  ]
+}

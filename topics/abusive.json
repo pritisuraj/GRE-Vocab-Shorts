@@ -1,0 +1,133 @@
+{
+  "topic": "abusive",
+  "letter": "A",
+  "title": "Abusive",
+  "topicPill": "• VOCAB POWER • ABUSIVE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/əˈbjuː.sɪv/",
+  "meaning": "Extremely cruel, insulting, or violent in language or behavior; misusing power.",
+  "meaningHindi": "Apmanjanak, kroor ya durvyavahar karne wala",
+  "etymology": "Latin ab- (away/wrong) + uti (to use) → abusus (misuse) + -ive → abusive",
+  "mnemonic": "AB + USE + -IVE = USING words or power in the WRONG, harmful way",
+  "synonyms": ["insulting", "cruel", "offensive", "violent"],
+  "antonyms": ["respectful", "kind", "gentle", "supportive"],
+  "exampleSentence": "The referee immediately stopped the match after hearing abusive remarks from the crowd.",
+  "exampleHindi": "Bheed se apmanjanak aur bhadde shabd sunte hi referee ne turant match rok diya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#170B09",
+    "groundInner": "#2E1510",
+    "surface": "#3D1C16",
+    "border": "rgba(239, 68, 68, 0.22)",
+    "grid": "rgba(239, 68, 68, 0.06)",
+    "ink": "#FEF2F2",
+    "muted": "#D1ABA4",
+    "accent": "#EF4444",
+    "accent2": "#F97316",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#EF4444"
+  },
+  "audioPath": "vocab/A/sound/abusive.wav",
+  "syncPath": "vocab/A/sound/abusive.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABUSIVE",
+      "heroMode": "svg",
+      "visual": "Cracked crimson speech bubble emitting sharp jagged ember shards against a dark shield boundary.",
+      "text_devanagari": "जब कोई शब्दों या ताक़त का ग़लत इस्तेमाल करके दूसरों को अपमानित करे या चोट पहुँचाए, तो ऐसे व्यवहार के लिए सटीक शब्द है, एब्यूसिव!",
+      "text_caption": "Apmanjanak shabd ya kroor durvyavahar karne wala — word hai: abusive!",
+      "callouts": [
+        { "label": "CRUEL & HARMFUL", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABUSIVE",
+      "heroMode": "svg",
+      "visual": "Word Card showing abusive (adjective), /əˈbjuː.sɪv/ (uh-BYOO-siv), with warning triangle.",
+      "text_devanagari": "एब्यूसिव एक एडजेक्टिव है, और इसका सही उच्चारण है, अ-ब्यू-सिव। इसका मतलब होता है अत्यंत क्रूर, अपमानजनक या हिंसक भाषा और व्यवहार अपनाने वाला। यह किसी ताक़त या अधिकार के ग़लत इस्तेमाल को भी दर्शाता है।",
+      "text_caption": "Abusive ek adjective hai, uh-BYOO-siv. Meaning: cruel, insulting, or violent — apmanjanak ya kroor.",
+      "callouts": [
+        { "label": "Adjective", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbjuː.sɪv/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABUSIVE",
+      "heroMode": "svg",
+      "visual": "Split badge showing AB (wrong) + USE (power/words) sparking a warning icon.",
+      "text_devanagari": "इसे याद रखने का सबसे सीधा तरीक़ा देखो। एब्यूसिव बनता है एब यानी ग़लत, और यूज़ यानी इस्तेमाल से। जब कोई अपने शब्दों, गुस्से या अधिकार का ग़लत और नुकसानदायक इस्तेमाल करे, तो वो व्यवहार एब्यूसिव कहलाता है।",
+      "text_caption": "Easy trick: AB (wrong) + USE! Shabdon ya power ka galat istemal = abusive.",
+      "callouts": [
+        { "label": "AB = wrong", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "USE wrongly", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABUSIVE",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away/wrong) + uti (to use) → abusus → abusive.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा से जुड़ी हैं। ऐब का मतलब दूर या भटका हुआ, और ऊती का मतलब उपयोग करना। मिलाकर बना एब्यूसस, यानी किसी चीज़ का अनुचित उपयोग करना। इसी में इव प्रत्यय जुड़कर बना आज का शब्द, एब्यूसिव।",
+      "text_caption": "Latin ab- (wrong) + uti (to use) → abusus + -ive → English abusive.",
+      "callouts": [
+        { "label": "ab- = wrongly", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "uti = use", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABUSIVE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (insulting, cruel, offensive, violent) vs Antonyms (respectful, kind, gentle, supportive).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, इनसल्टिंग, क्रूएल, ऑफ़ेंसिव, और वायलेंट, जिनका मतलब है अपमानजनक, कठोर या चोट पहुँचाने वाला। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, रिस्पेक्टफ़ुल, काइंड, जेंटल, और सपोर्टिव, यानी सम्मानजनक, दयालु, शांत और मददगार स्वभाव वाला।",
+      "text_caption": "Synonyms: insulting, cruel, offensive, violent. Antonyms: respectful, kind, gentle, supportive.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Insulting / Cruel", "desc": "insulting • cruel • offensive • violent" },
+        { "badge": "ANTONYMS", "title": "Respectful / Kind", "desc": "respectful • kind • gentle • supportive" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABUSIVE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abusive with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द रेफ़री इमीडिएटली स्टॉप्ड द मैच आफ़्टर हियरिंग एब्यूसिव रिमार्क्स फ्रॉम द क्राउड। हिंदी में इसका मतलब है, भीड़ से अपमानजनक और भद्दे शब्द सुनने के तुरंत बाद रेफ़री ने मैच को बीच में ही रोक दिया।",
+      "text_caption": "The referee immediately stopped the match after hearing abusive remarks from the crowd.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABUSIVE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। एब्यूसिव, याद रखो ऐब और यूज़ यानी ग़लत इस्तेमाल से, मतलब अपमानजनक। अब दिमाग़ में एब्यूसिव से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abusive — apmanjanak ya kroor vyavahar. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abusive (adj.)",
+        "meaning": "apmanjanak • kroor durvyavahar",
+        "mnemonic": "AB + USE = using words or power wrongly",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "topic": "absorb",
+  "letter": "A",
+  "title": "Absorb",
+  "topicPill": "• VOCAB POWER • ABSORB",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əbˈzɔːrb/",
+  "meaning": "To soak up liquid, energy, or information; or to fully occupy one's attention.",
+  "meaningHindi": "Sokh lena, gahrai se samajhna ya poora dhyan kheench lena",
+  "etymology": "Latin ab- (away/in) + sorbere (to suck in or drink up) → absorbere → absorb",
+  "mnemonic": "AB + SORB = like a soft sponge that pulls liquid right inside, or a mind soaking up new ideas",
+  "synonyms": ["soak", "assimilate", "digest", "engross"],
+  "antonyms": ["repel", "emit", "release", "reject"],
+  "exampleSentence": "Dry desert soil can absorb rainwater within seconds after a sudden shower.",
+  "exampleHindi": "Sookhi registani mitti achanak hui barish ke baad kuch hi second mein paani sokh leti hai.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#07111F",
+    "groundInner": "#10243D",
+    "surface": "#173152",
+    "border": "rgba(56, 189, 248, 0.2)",
+    "grid": "rgba(56, 189, 248, 0.06)",
+    "ink": "#F0F9FF",
+    "muted": "#9BC0DB",
+    "accent": "#38BDF8",
+    "accent2": "#34D399",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#38BDF8"
+  },
+  "audioPath": "vocab/A/sound/absorb.wav",
+  "syncPath": "vocab/A/sound/absorb.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABSORB",
+      "heroMode": "svg",
+      "visual": "Glowing sky-blue liquid droplets being effortlessly drawn inward into a rounded porous sponge core.",
+      "text_devanagari": "देखा है कैसे सूखा स्पंज गिरा हुआ पानी पल भर में खींच लेता है? पानी, रोशनी या ज्ञान को भीतर सोख लेना कहलाता है, एब्ज़ॉर्ब!",
+      "text_caption": "Paani, roshni ya nayi jaankari ko andar sokh lena — word hai: absorb!",
+      "callouts": [
+        { "label": "SOAK IT IN", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABSORB",
+      "heroMode": "svg",
+      "visual": "Word Card showing absorb (verb), /əbˈzɔːrb/ (ub-ZORB), with inward energy waves.",
+      "text_devanagari": "एब्ज़ॉर्ब एक वर्ब है, उच्चारण है अब-ज़ॉर्ब। मतलब तरल, गर्मी या जानकारी को भीतर सोख लेना, या किसी काम में पूरी तरह डूब जाना।",
+      "text_caption": "Absorb ek verb hai, ub-ZORB. Meaning: soak up liquid, energy, or ideas — sokh lena ya gehrai se samajhna.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əbˈzɔːrb/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABSORB",
+      "heroMode": "svg",
+      "visual": "Glowing straw sipping colorful droplets labeled AB-SORB / SIP.",
+      "text_devanagari": "इसे याद रखने की आसान ट्रिक देखो। एब्ज़ॉर्ब को जोड़ो शर्बत और सोखने से। जैसे आप स्ट्रॉ से ठंडा शर्बत अंदर खींच लेते हो, या स्पंज पानी को अपने अंदर भर लेता है, बिल्कुल उसी तरह किसी चीज़ को भीतर खींचना एब्ज़ॉर्ब है।",
+      "text_caption": "Easy trick: AB-SORB = sponge ya straw se sharbat ki tarah andar kheench lena!",
+      "callouts": [
+        { "label": "sponge action", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "take inward", "color": "cyan", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABSORB",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away/in) + sorbere (to suck up) → absorbere → absorb.",
+      "text_devanagari": "इसकी जड़ें लैटिन में हैं। ऐब यानी भीतर, और सोरबेरे यानी सोख लेना। मिलकर बना एब्सॉर्बेरे, यानी अंदर समा लेना। यही रूट सॉरबेट में भी है।",
+      "text_caption": "Latin ab- (in) + sorbere (to suck in) → absorbere → English absorb.",
+      "callouts": [
+        { "label": "ab- = inward", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "sorbere = suck in", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABSORB",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (soak, assimilate, digest, engross) vs Antonyms (repel, emit, release, reject).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, सोक, असीमिलेट, डाइजेस्ट, और एंग्रॉस, जिनका मतलब है अंदर सोखना, पचाना या गहराई से समझना। वहीं इसके उल्टे एंटोनिम्स हैं, रिपेल, एमिट, रिलीज़, और रिजेक्ट, यानी किसी चीज़ को बाहर धकेलना, छोड़ना या स्वीकार न करना।",
+      "text_caption": "Synonyms: soak, assimilate, digest, engross. Antonyms: repel, emit, release, reject.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Soak / Digest", "desc": "soak • assimilate • digest • engross" },
+        { "badge": "ANTONYMS", "title": "Repel / Release", "desc": "repel • emit • release • reject" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABSORB",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting absorb with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। ड्राई डेज़र्ट सॉइल कैन एब्ज़ॉर्ब रेनवाटर विदिन सेकंड्स आफ्टर अ सडन शावर। हिंदी में इसका मतलब है, अचानक हुई बारिश के बाद सूखी रेगिस्तानी मिट्टी कुछ ही सेकंड के अंदर सारा पानी सोख सकती है।",
+      "text_caption": "Dry desert soil can absorb rainwater within seconds after a sudden shower.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABSORB",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो क्विक रीकैप करें। एब्ज़ॉर्ब, याद रखो सूखे स्पंज से, मतलब अपने अंदर सोख लेना। अब दिमाग़ में एब्ज़ॉर्ब से एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: absorb — sokh lena ya gehrai se samajhna. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "absorb (v.)",
+        "meaning": "sokh lena • dhyan kheench lena",
+        "mnemonic": "sponge soaking up water or ideas",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "topic": "abeyance",
+  "letter": "A",
+  "title": "Abeyance",
+  "topicPill": "• VOCAB POWER • ABEYANCE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/əˈbeɪ.əns/",
+  "meaning": "A state of temporary suspension, inactivity, or being put on hold.",
+  "meaningHindi": "Sthagan, kuch samay ke liye rukna",
+  "etymology": "Old French abeance (expectation) ← a- (toward) + bayer (to gape/wait in suspense)",
+  "mnemonic": "A + BEY (bay / waiting at the bay) = kept waiting on pause before moving ahead",
+  "synonyms": ["suspension", "pause", "hiatus", "deferral"],
+  "antonyms": ["continuation", "action", "operation", "resumption"],
+  "exampleSentence": "The new highway project was kept in abeyance until the safety review ended.",
+  "exampleHindi": "Suraksha samiksha poori hone tak naya highway project sthaghit rakha gaya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0A151E",
+    "groundInner": "#132636",
+    "surface": "#193145",
+    "border": "rgba(186, 230, 253, 0.17)",
+    "grid": "rgba(186, 230, 253, 0.06)",
+    "ink": "#F0F9FF",
+    "muted": "#98B8CE",
+    "accent": "#7DD3FC",
+    "accent2": "#C4B5FD",
+    "active": "#FACC15",
+    "gold": "#FACC15",
+    "glow": "#7DD3FC"
+  },
+  "audioPath": "vocab/A/sound/abeyance.wav",
+  "syncPath": "vocab/A/sound/abeyance.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABEYANCE",
+      "heroMode": "svg",
+      "visual": "Glowing frosted pause button suspended inside ice-blue orbital rings, representing a project temporarily frozen on hold.",
+      "text_devanagari": "सोचो कोई बड़ा प्लान या ज़रूरी फ़ैसला रद्द नहीं हुआ है, बस उसे कुछ दिनों के लिए पॉज़ बटन दबाकर रोक दिया गया है। इस अस्थायी ठहराव या होल्ड पर रखे जाने की स्थिति को अंग्रेज़ी में कहते हैं, अबेयंस!",
+      "text_caption": "Plan cancel nahi hua, bas temporary pause button dabakar rok diya gaya — ise kehte hain: abeyance!",
+      "callouts": [
+        { "label": "ON PAUSE", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABEYANCE",
+      "heroMode": "svg",
+      "visual": "Word Card showing abeyance (noun), /əˈbeɪ.əns/ (uh-BAY-uhns), English and Hindi meanings.",
+      "text_devanagari": "अबेयंस एक नाउन है, और इसका सही उच्चारण है, अ-बे-अंस। इसका मतलब होता है किसी नियम, काम या फ़ैसले का कुछ समय के लिए रुक जाना या स्थगित रहना। यह अक्सर इन अबेयंस की तरह इस्तेमाल होता है, मतलब होल्ड पर रखना।",
+      "text_caption": "Abeyance ek noun hai, uh-BAY-uhns. Meaning: temporary suspension or hold — sthagan, kuch samay ke liye rukna.",
+      "callouts": [
+        { "label": "Noun (n.)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbeɪ.əns/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABEYANCE",
+      "heroMode": "svg",
+      "visual": "Split blocks A + BAY showing a calm ship anchored and waiting inside a blue harbor bay.",
+      "text_devanagari": "इसे याद रखने की आसान ट्रिक सुनो। अबेयंस में सुनाई देता है, बे यानी खाड़ी या इंतज़ार की जगह। जैसे एक जहाज़ को आगे जाने से पहले कुछ समय के लिए बे में रोककर खड़ा रखा जाता है, वैसे ही काम पॉज़ है।",
+      "text_caption": "Easy trick: sound of BAY! Jaise ship ko bay mein hold par rok kar rakha jata hai, waise hi kaam pause hai.",
+      "callouts": [
+        { "label": "held at BAY", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "temp hold", "color": "cyan", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABEYANCE",
+      "heroMode": "svg",
+      "visual": "Root flow: Old French a- (toward) + bayer (to wait/gape) → abeance → abeyance.",
+      "text_devanagari": "अब इसकी जड़ों को देखते हैं। यह पुरानी फ्रेंच के शब्द अबेयांस से आया है, जिसका मतलब था उम्मीद में इंतज़ार करना। यह अ यानी की ओर, और बायर यानी किसी चीज़ के खुलने का इंतज़ार करने से मिलकर बना है।",
+      "text_caption": "Old French abeance (expectation) ← a- (toward) + bayer (to wait) → English abeyance.",
+      "callouts": [
+        { "label": "a- = toward", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "bayer = wait", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABEYANCE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (suspension, pause, hiatus, deferral) vs Antonyms (continuation, action, operation, resumption).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, सस्पेंशन, पॉज़, हायटस, और डेफरल, यानी अस्थायी रोक या स्थगन। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, कंटीन्यूएशन, एक्शन, ऑपरेशन, और रिज़म्पशन, जिनका मतलब होता है काम का लगातार जारी रहना या फिर दोबारा शुरू हो जाना।",
+      "text_caption": "Synonyms: suspension, pause, hiatus, deferral. Antonyms: continuation, action, operation, resumption.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "On Hold", "desc": "suspension • pause • hiatus • deferral" },
+        { "badge": "ANTONYMS", "title": "Active", "desc": "continuation • action • operation • resumption" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABEYANCE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abeyance with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द न्यू हाईवे प्रोजेक्ट वाज़ केप्ट इन अबेयंस अंटिल द सेफ्टी रिव्यू एंडेड। हिंदी में इसका मतलब है, सुरक्षा समीक्षा पूरी होने तक नया हाईवे प्रोजेक्ट कुछ समय के लिए स्थगित रखा गया था।",
+      "text_caption": "The new highway project was kept in abeyance until the safety review ended. Project temporary hold par tha.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABEYANCE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। अबेयंस, याद रखो बे में इंतज़ार, मतलब किसी काम का कुछ समय के लिए रुकना या होल्ड पर होना। अब एक पल रुकिए और अपने दिमाग़ में अबेयंस से जुड़ा एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abeyance — temporary pause / hold. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abeyance (n.)",
+        "meaning": "sthagan • kuch samay ke liye rukna",
+        "mnemonic": "held at BAY = waiting on pause",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

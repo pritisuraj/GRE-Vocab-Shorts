@@ -1,0 +1,58 @@
+{
+  "topic": "abjure",
+  "audio": "abjure.wav",
+  "duration": 121.21,
+  "fps": 30,
+  "frames": 3636,
+  "generatedAt": "2026-12-29T10:36:46.689Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 308
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 17.64,
+      "duration": 17.64
+    },
+    {
+      "index": 2,
+      "start": 17.64,
+      "end": 36.18,
+      "duration": 18.54
+    },
+    {
+      "index": 3,
+      "start": 36.18,
+      "end": 51.66,
+      "duration": 15.48
+    },
+    {
+      "index": 4,
+      "start": 51.66,
+      "end": 69.64,
+      "duration": 17.98
+    },
+    {
+      "index": 5,
+      "start": 69.64,
+      "end": 89.98,
+      "duration": 20.34
+    },
+    {
+      "index": 6,
+      "start": 89.98,
+      "end": 106.45,
+      "duration": 16.47
+    },
+    {
+      "index": 7,
+      "start": 106.45,
+      "end": 121.21,
+      "duration": 14.76
+    }
+  ]
+}

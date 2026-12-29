@@ -1,0 +1,58 @@
+{
+  "topic": "abhor",
+  "audio": "abhor.wav",
+  "duration": 129.41,
+  "fps": 30,
+  "frames": 3882,
+  "generatedAt": "2026-12-29T10:35:44.278Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 293
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 19.68,
+      "duration": 19.68
+    },
+    {
+      "index": 2,
+      "start": 19.68,
+      "end": 37.06,
+      "duration": 17.38
+    },
+    {
+      "index": 3,
+      "start": 37.06,
+      "end": 54.38,
+      "duration": 17.32
+    },
+    {
+      "index": 4,
+      "start": 54.38,
+      "end": 70.1,
+      "duration": 15.72
+    },
+    {
+      "index": 5,
+      "start": 70.1,
+      "end": 94.64,
+      "duration": 24.54
+    },
+    {
+      "index": 6,
+      "start": 94.64,
+      "end": 112.68,
+      "duration": 18.04
+    },
+    {
+      "index": 7,
+      "start": 112.68,
+      "end": 129.41,
+      "duration": 16.73
+    }
+  ]
+}

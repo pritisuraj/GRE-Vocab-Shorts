@@ -1,0 +1,58 @@
+{
+  "topic": "abject",
+  "audio": "abject.wav",
+  "duration": 120.52,
+  "fps": 30,
+  "frames": 3616,
+  "generatedAt": "2026-12-29T10:36:13.235Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 276
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 13.9,
+      "duration": 13.9
+    },
+    {
+      "index": 2,
+      "start": 13.9,
+      "end": 32.18,
+      "duration": 18.28
+    },
+    {
+      "index": 3,
+      "start": 32.18,
+      "end": 47.9,
+      "duration": 15.72
+    },
+    {
+      "index": 4,
+      "start": 47.9,
+      "end": 64.56,
+      "duration": 16.66
+    },
+    {
+      "index": 5,
+      "start": 64.56,
+      "end": 89.2,
+      "duration": 24.64
+    },
+    {
+      "index": 6,
+      "start": 89.2,
+      "end": 105.96,
+      "duration": 16.76
+    },
+    {
+      "index": 7,
+      "start": 105.96,
+      "end": 120.52,
+      "duration": 14.56
+    }
+  ]
+}

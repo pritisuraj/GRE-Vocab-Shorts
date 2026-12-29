@@ -1,0 +1,133 @@
+{
+  "topic": "abject",
+  "letter": "A",
+  "title": "Abject",
+  "topicPill": "• VOCAB POWER • ABJECT",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/ˈæb.dʒekt/",
+  "meaning": "Extremely bad, miserable, hopeless, or completely lacking pride.",
+  "meaningHindi": "Ati dayaniya, behad kharab haalat",
+  "etymology": "Latin ab- (away/down) + jacere (to throw) → abicere (to cast down)",
+  "mnemonic": "AB (down) + REJECT = feeling totally rejected and thrown down into misery",
+  "synonyms": ["miserable", "wretched", "hopeless", "pitiful"],
+  "antonyms": ["proud", "noble", "dignified", "triumphant"],
+  "exampleSentence": "After months of drought, the villagers lived in abject poverty.",
+  "exampleHindi": "Mahino ke sookhe ke baad gaanv wale behad dayaniya garibi mein jee rahe the.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0E1117",
+    "groundInner": "#1A202C",
+    "surface": "#222938",
+    "border": "rgba(203, 213, 225, 0.16)",
+    "grid": "rgba(203, 213, 225, 0.06)",
+    "ink": "#F1F5F9",
+    "muted": "#94A3B8",
+    "accent": "#94A3B8",
+    "accent2": "#F59E0B",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#94A3B8"
+  },
+  "audioPath": "vocab/A/sound/abject.wav",
+  "syncPath": "vocab/A/sound/abject.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABJECT",
+      "heroMode": "svg",
+      "visual": "Heavy downward slate gauge dropping to rock bottom under gentle rain drops with ROCK BOTTOM callout.",
+      "text_devanagari": "कभी किसी की हालत इतनी ख़राब या बेबस हो जाती है कि वहाँ उम्मीद की एक किरण भी मुश्किल से दिखती है। इस बेहद दयनीय और गिरी हुई स्थिति को बयां करने के लिए अंग्रेज़ी में शब्द है, एब्जेक्ट!",
+      "text_caption": "Jab haalat behad dayaniya aur bebas ho jaye — English mein word hai: abject!",
+      "callouts": [
+        { "label": "LOWEST STATE", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABJECT",
+      "heroMode": "svg",
+      "visual": "Word Card showing abject (adjective), /ˈæb.dʒekt/ (AB-jekt), English and Hindi meanings.",
+      "text_devanagari": "एब्जेक्ट एक एडजेक्टिव है, और इसका सही उच्चारण है, ऐब-जेक्ट। इसका मतलब होता है अत्यंत ख़राब, निराशाजनक, या बिना किसी आत्मसम्मान के बहुत ही दयनीय हालत में होना। जैसे एब्जेक्ट पॉवर्टी या एब्जेक्ट फेल्योर।",
+      "text_caption": "Abject ek adjective hai, AB-jekt. Meaning: extremely miserable or hopeless — ati dayaniya haalat.",
+      "callouts": [
+        { "label": "Adjective", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/ˈæb.dʒekt/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABJECT",
+      "heroMode": "svg",
+      "visual": "Split visual connecting ABJECT with REJECT stamp falling downward.",
+      "text_devanagari": "इसे याद रखने की बढ़िया ट्रिक सुनो। एब्जेक्ट की आवाज़ बिल्कुल रिजेक्ट जैसी लगती है। सोचो किसी को बार-बार रिजेक्ट करके नीचे गिरा दिया जाए, तो उसकी हालत कैसी होगी? बेहद दुखी और दयनीय, यानी एब्जेक्ट।",
+      "text_caption": "Easy trick: ABJECT sounds like REJECT! Baar-baar reject hokar neeche gir jaana = abject.",
+      "callouts": [
+        { "label": "sounds like REJECT", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "thrown down", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABJECT",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (down/away) + jacere (to throw) → abicere → abject.",
+      "text_caption": "Latin ab- (down/away) + jacere (to throw) → abicere → abject. Same root as reject aur eject!",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा में हैं। ऐब यानी नीचे या दूर, और जैसरे यानी फेंकना। दोनों से बना एबिसेरे, जिसका मतलब था नीचे फेंक दिया गया। यही रूट रिजेक्ट और इजेक्ट जैसे रोज़मर्रा के शब्दों में भी है।",
+      "callouts": [
+        { "label": "ab- = down", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "jacere = throw", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABJECT",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (miserable, wretched, hopeless, pitiful) vs Antonyms (proud, noble, dignified, triumphant).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, मिज़रेबल, रेचेड, होपलेस, और पिटीफुल, यानी बहुत दुखी और दयनीय। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, प्राउड, नोबल, डिग्निफाइड, और ट्रायम्फेंट, जिनका मतलब होता है गर्वित, सम्मानजनक और विजेता की तरह खड़ा होना।",
+      "text_caption": "Synonyms: miserable, wretched, hopeless, pitiful. Antonyms: proud, noble, dignified, triumphant.",
+      "compareCards": [
+        { "badge": "SYNONYMS ↓", "title": "Rock Bottom", "desc": "miserable • wretched • hopeless • pitiful" },
+        { "badge": "ANTONYMS ↑", "title": "Stand Tall", "desc": "proud • noble • dignified • triumphant" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABJECT",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abject with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। आफ्टर मंथ्स ऑफ ड्राउट, द विलेजर्स लिव्ड इन एब्जेक्ट पॉवर्टी। हिंदी में इसका मतलब है, कई महीनों के सूखे के बाद गाँव के लोग बेहद दयनीय और गंभीर ग़रीबी में जी रहे थे।",
+      "text_caption": "After months of drought, the villagers lived in abject poverty. Behad dayaniya garibi mein jee rahe the.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABJECT",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एब्जेक्ट, याद रखो रिजेक्ट जैसा, मतलब बेहद दयनीय, निराश या ख़राब हालत। अब एक पल रुकिए और अपने दिमाग़ में एब्जेक्ट शब्द का इस्तेमाल करके एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abject — ati dayaniya haalat (like REJECT). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abject (adj.)",
+        "meaning": "ati dayaniya • behad kharab haalat",
+        "mnemonic": "AB + REJECT = thrown down into misery",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

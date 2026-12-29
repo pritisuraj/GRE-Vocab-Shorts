@@ -1,0 +1,133 @@
+{
+  "topic": "abhor",
+  "letter": "A",
+  "title": "Abhor",
+  "topicPill": "• VOCAB POWER • ABHOR",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əbˈhɔːr/",
+  "meaning": "To regard with deep disgust, hatred, or horror.",
+  "meaningHindi": "Ghrina karna, bahut nafrat karna",
+  "etymology": "Latin ab- (away) + horrere (to shudder, tremble with horror) → abhorrere",
+  "mnemonic": "AB (away) + HORROR = shuddering and turning away in extreme horror or disgust",
+  "synonyms": ["detest", "loathe", "despise", "hate"],
+  "antonyms": ["adore", "love", "cherish", "admire"],
+  "exampleSentence": "Most honest citizens abhor corruption because it harms the entire nation.",
+  "exampleHindi": "Zyadatar imaandar naagrik bhrashtachar se ghrina karte hain kyunki yeh poore desh ko nuksaan pahunchata hai.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#160808",
+    "groundInner": "#2B1010",
+    "surface": "#351515",
+    "border": "rgba(253, 164, 175, 0.17)",
+    "grid": "rgba(253, 164, 175, 0.06)",
+    "ink": "#FFF1F2",
+    "muted": "#CFA4AA",
+    "accent": "#F43F5E",
+    "accent2": "#FDBA74",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#F43F5E"
+  },
+  "audioPath": "vocab/A/sound/abhor.wav",
+  "syncPath": "vocab/A/sound/abhor.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABHOR",
+      "heroMode": "svg",
+      "visual": "Glowing crimson warning shield repelling jagged sparks away with a strong recoil wave.",
+      "text_devanagari": "कुछ चीज़ें ऐसी होती हैं जिन्हें हम सिर्फ़ नापसंद नहीं करते, बल्कि उनसे अंदर से गहरी नफ़रत या घृणा महसूस होती है। जैसे झूठ, क्रूरता या अन्याय। इस गहरी नफ़रत को बताने वाला दमदार शब्द है, एब्होर!",
+      "text_caption": "Jab kisi cheez se sirf napasandgi nahi, balki gehri nafrat ya ghrina ho — word hai: abhor!",
+      "callouts": [
+        { "label": "DEEP DISGUST", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABHOR",
+      "heroMode": "svg",
+      "visual": "Word Card showing abhor (verb), /əbˈhɔːr/ (uhb-HOR), English and Hindi meanings.",
+      "text_devanagari": "एब्होर एक वर्ब है, और इसका सही उच्चारण है, अब-होर। इसका मतलब होता है किसी चीज़ या व्यवहार से बहुत ज़्यादा नफ़रत करना या घृणा महसूस करना। यह हेट शब्द से भी कहीं ज़्यादा गहरा और प्रभावशाली शब्द है।",
+      "text_caption": "Abhor ek verb hai, uhb-HOR. Meaning: deep disgust or hatred — ghrina karna, bahut nafrat karna.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əbˈhɔːr/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABHOR",
+      "heroMode": "svg",
+      "visual": "Split blocks AB (away) + HOR (horror) showing a figure turning away from a shiver spark.",
+      "text_devanagari": "इसे याद रखने की सबसे आसान ट्रिक सुनो। एब्होर में साफ-साफ शब्द हॉरर छुपा है। ऐब मतलब दूर, और होर मतलब हॉरर या ख़ौफ़। जिस चीज़ को देखकर आप घबराकर या घृणा से दूर हट जाएँ, वही है एब्होर।",
+      "text_caption": "Easy trick: AB (away) + HORROR! Jise dekhkar nafrat ya khauf se door hat jayein, wohi abhor hai.",
+      "callouts": [
+        { "label": "AB = away", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "HOR = horror", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABHOR",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + horrere (to shudder) → abhorrere → abhor.",
+      "text_devanagari": "अब इसकी जड़ों को समझते हैं। यह लैटिन के ऐब यानी दूर, और हॉरेरे यानी डर या घृणा से काँप उठना से बना है। इनसे आया शब्द एब्हॉरेरे, जिसका मतलब था काँपते हुए दूर भागना। यही रूट हॉरिबल में भी है।",
+      "text_caption": "Latin ab- (away) + horrere (to shudder) → abhorrere → abhor. Same root as horror aur horrible!",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "horrere = shudder", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABHOR",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (detest, loathe, despise, hate) vs Antonyms (adore, love, cherish, admire).",
+      "text_devanagari": "इसके सिनोनिम्स यानी समान अर्थ वाले शब्द हैं, डिटेस्ट, लोद, डेस्पाइज़, और हेट। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, अडोर, लव, चेरिश, और एडमायर, जिनका मतलब होता है दिल से प्यार करना, सराहना या किसी चीज़ को संजोकर रखना।",
+      "text_caption": "Synonyms: detest, loathe, despise, hate. Antonyms: adore, love, cherish, admire.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Intense Hate", "desc": "detest • loathe • despise • hate" },
+        { "badge": "ANTONYMS", "title": "Deep Love", "desc": "adore • love • cherish • admire" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABHOR",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abhor with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। मोस्ट ऑनेस्ट सिटिज़न्स एब्होर करप्शन बिकॉज़ इट हार्म्स द एंटायर नेशन। हिंदी में इसका मतलब है, ज़्यादातर ईमानदार नागरिक भ्रष्टाचार से गहरी घृणा करते हैं क्योंकि यह पूरे देश को नुक़सान पहुँचाता है।",
+      "text_caption": "Most honest citizens abhor corruption because it harms the entire nation. Bhrashtachar se ghrina karte hain.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABHOR",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एब्होर, याद रखो ऐब प्लस हॉरर, मतलब किसी चीज़ से बहुत गहरी नफ़रत या घृणा करना। अब एक पल रुकिए और अपने दिमाग़ में एब्होर शब्द से जुड़ा एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abhor — gehri nafrat / ghrina (AB + HORROR). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abhor (v.)",
+        "meaning": "ghrina karna • bahut nafrat karna",
+        "mnemonic": "AB + HORROR = turn away in disgust",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

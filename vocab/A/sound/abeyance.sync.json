@@ -1,0 +1,58 @@
+{
+  "topic": "abeyance",
+  "audio": "abeyance.wav",
+  "duration": 126.74,
+  "fps": 30,
+  "frames": 3802,
+  "generatedAt": "2026-12-29T10:35:14.862Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 293
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 18.28,
+      "duration": 18.28
+    },
+    {
+      "index": 2,
+      "start": 18.28,
+      "end": 38.08,
+      "duration": 19.8
+    },
+    {
+      "index": 3,
+      "start": 38.08,
+      "end": 55.15,
+      "duration": 17.07
+    },
+    {
+      "index": 4,
+      "start": 55.15,
+      "end": 72.57,
+      "duration": 17.42
+    },
+    {
+      "index": 5,
+      "start": 72.57,
+      "end": 96.18,
+      "duration": 23.61
+    },
+    {
+      "index": 6,
+      "start": 96.18,
+      "end": 111.66,
+      "duration": 15.48
+    },
+    {
+      "index": 7,
+      "start": 111.66,
+      "end": 126.74,
+      "duration": 15.08
+    }
+  ]
+}

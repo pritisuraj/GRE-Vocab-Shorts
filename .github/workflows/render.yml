@@ -4,8 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       topics:
-        description: "Comma-separated topic slugs (e.g. pangaea-story,indian-monsoon)"
+        description: "Comma-separated topic slugs (e.g. abase,abash,abate) OR 'all' for all synced topics"
         required: true
+        default: "all"
         type: string
       run_audio_sync:
         description: "Run audio sync (Python + faster-whisper) before rendering"
@@ -23,23 +24,45 @@ jobs:
     outputs:
       matrix: ${{ steps.parse.outputs.matrix }}
     steps:
-      - name: Parse comma-separated topics
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Resolve topic list
         id: parse
         env:
           RAW_TOPICS: ${{ github.event.inputs.topics }}
         run: |
           node -e '
-            const raw = process.env.RAW_TOPICS || "";
-            const list = raw
-              .split(",")
-              .map(s => s.trim())
-              .filter(Boolean);
+            const fs = require("fs");
+            const path = require("path");
+            const raw = (process.env.RAW_TOPICS || "").trim();
+            let list = [];
+            if (raw.toLowerCase() === "all") {
+              const files = fs.readdirSync("topics").filter(f => f.endsWith(".json")).sort();
+              for (const f of files) {
+                const slug = path.basename(f, ".json");
+                let letter = slug[0].toUpperCase();
+                try {
+                  const data = JSON.parse(fs.readFileSync(path.join("topics", f), "utf8"));
+                  if (data.letter) letter = String(data.letter).toUpperCase();
+                } catch {}
+                const syncFile = path.join("vocab", letter, "sound", slug + ".sync.json");
+                if (fs.existsSync(syncFile)) list.push(slug);
+              }
+            } else {
+              list = [...new Set(raw.split(",").map(s => s.trim()).filter(Boolean))];
+            }
             if (!list.length) {
-              console.error("No valid topic slugs provided.");
+              console.error("No valid synced topic slugs found.");
               process.exit(1);
             }
-            console.log("Topics:", list);
-            require("fs").appendFileSync(
+            console.log(`Resolved ${list.length} topic(s):`, list.join(","));
+            fs.appendFileSync(
               process.env.GITHUB_OUTPUT,
               "matrix=" + JSON.stringify({ topic: list }) + "\n"
             );
@@ -49,8 +72,9 @@ jobs:
     name: Render ${{ matrix.topic }}
     needs: prepare
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     strategy:
+      max-parallel: 20
       fail-fast: false
       matrix: ${{ fromJson(needs.prepare.outputs.matrix) }}
 
@@ -116,7 +140,7 @@ jobs:
       - name: Upload rendered MP4 & thumbnail
         uses: actions/upload-artifact@v4
         with:
-          name: short-${{ matrix.topic }}
+          name: video-${{ matrix.topic }}
           path: artifact-${{ matrix.topic }}/*
           if-no-files-found: error
           retention-days: 14

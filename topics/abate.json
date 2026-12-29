@@ -1,0 +1,145 @@
+{
+  "topic": "abate",
+  "letter": "A",
+  "title": "Abate",
+  "topicPill": "• VOCAB POWER • ABATE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əˈbeɪt/",
+  "meaning": "To become less intense or widespread; to subside.",
+  "meaningHindi": "Kam hona, dheema padna, shaant hona",
+  "etymology": "Old French abatre (to beat down) ← Latin ad- (to) + battuere (to beat)",
+  "mnemonic": "A + BATE (beat/weight dropping gently down)",
+  "synonyms": ["subside", "diminish", "lessen", "ease"],
+  "antonyms": ["intensify", "escalate", "worsen", "surge"],
+  "exampleSentence": "The heavy monsoon rain finally began to abate after two hours.",
+  "exampleHindi": "Do ghante baad tez baarish aakhirkar dheemi padne lagi.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0B121C",
+    "groundInner": "#142334",
+    "surface": "#18293D",
+    "border": "rgba(226, 241, 255, 0.16)",
+    "grid": "rgba(226, 241, 255, 0.07)",
+    "ink": "#EEF6FF",
+    "muted": "#96B0CC",
+    "accent": "#38BDF8",
+    "accent2": "#FB923C",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#38BDF8"
+  },
+  "audioPath": "vocab/A/sound/abate.mp3",
+  "syncPath": "vocab/A/sound/abate.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABATE",
+      "heroMode": "svg",
+      "visual": "Top-centered glowing ABATE badge + central SVG storm-to-calm wave dial showing fierce amber/cyan sound and storm waves gently flattening into calm mint ripples, with a STORM CALMS DOWN callout pill.",
+      "text_devanagari": "क्या आपने कभी महसूस किया है जब तेज़ तूफ़ान या कान फोड़ने वाला शोर अचानक धीरे-धीरे शांत होने लगता है? अंग्रेज़ी में इस सुकून भरे बदलाव के लिए एक बेहद पावरफुल शब्द है, अबेट!",
+      "text_caption": "Kya aapne mehsoos kiya hai jab tez toofan ya shor dheere-dheere shaant hota hai? English mein iska ek powerful word hai: abate!",
+      "callouts": [
+        { "label": "STORM CALMS DOWN", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABATE badge + vector Word Card showing abate (verb), /əˈbeɪt/ (uh-BATE), English meaning (to become less intense or widespread / subside), and Hindi translation (kam hona, dheema padna, shaant hona) with a gentle descending intensity icon.",
+      "text_devanagari": "अबेट एक वर्ब है, और इसका सही उच्चारण है, अ-बेट। इसका मतलब है किसी तेज़ चीज़ की रफ़्तार या असर का कम होना, धीमा पड़ना, या पूरी तरह शांत होना। जैसे दर्द, गुस्सा, या तेज़ बारिश।",
+      "text_caption": "Abate ek verb hai, pronunciation uh-BATE. Meaning: to become less intense or subside, yaani kam hona, dheema padna, shaant hona.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbeɪt/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABATE badge + split vector blocks A + BATE dropping gently down alongside a storm/heatwave intensity meter falling from peak amber to calm mint.",
+      "text_devanagari": "इसे हमेशा याद रखने की आसान ट्रिक सुनो। अबेट को तोड़ो, ए प्लस बेट। सोचो एक भारी वज़न या बीट की तरह, जैसे तेज़ बारिश या गर्मी का मीटर धीरे-धीरे नीचे की तरफ़ आकर रुक रहा हो।",
+      "text_caption": "Ise yaad rakhne ki trick suno. Abate ko todo: A plus BATE. Jaise tez storm ya heatwave meter dheere-dheere neeche girkar shaant ho jaye.",
+      "callouts": [
+        { "label": "A + BATE", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "intensity drops", "color": "mint", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABATE badge + animated SVG root flow diagram: Latin ad- (to) + battuere (to beat) -> Old French abatre (to beat down) -> abate.",
+      "text_devanagari": "अब इसकी जड़ों को समझते हैं। अबेट शब्द पुरानी फ्रेंच के अबात्र से आया है, जिसका मतलब है नीचे दबाना या पीटना। और यह लैटिन के एड यानी की ओर, और बैटुएरे यानी मारना से बना है।",
+      "text_caption": "Iski roots Old French abatre (to beat down) se aati hain, jo Latin ad- (to) aur battuere (to beat) se milkar bana: abate.",
+      "callouts": [
+        { "label": "abatre = beat down", "color": "cyan", "from": [230, 680], "to": [360, 820] },
+        { "label": "ad- + battuere", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABATE badge + .compare-grid side-by-side cards: cooling/calming Synonyms card (subside, diminish, lessen, ease) vs rising/intensifying Antonyms card (intensify, escalate, worsen, surge).",
+      "text_devanagari": "इसके सिनोनिम्स यानि समान अर्थ वाले शब्द हैं, सबसाइड, डिमिनिश, लेसन, और ईज़। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, इंटेंसिफाई, एस्केलेट, वर्सन, और सर्ज, जिनका मतलब होता है किसी स्थिति का और तेज़ या गंभीर होना।",
+      "text_caption": "Synonyms: subside, diminish, lessen, ease. Aur iske exact opposite antonyms: intensify, escalate, worsen, surge, matlab aur tez hona.",
+      "compareCards": [
+        {
+          "badge": "SYNONYMS ↓",
+          "title": "Calm Down",
+          "desc": "subside • diminish • lessen • ease"
+        },
+        {
+          "badge": "ANTONYMS ↑",
+          "title": "Rise Up",
+          "desc": "intensify • escalate • worsen • surge"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABATE badge + framed sentence card ('The heavy monsoon rain finally began to abate after two hours.') + Hindi translation ('Do ghante baad tez baarish aakhirkar dheemi padne lagi.') with yellow circular loupe highlighting abate.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द हेवी मॉनसून रेन फाइनली बिगेन टू अबेट आफ्टर टू आवर्स। इसका हिंदी मतलब है, दो घंटे बाद मॉनसून की तेज़ बारिश आखिरकार धीरे-धीरे धीमी पड़ने लगी।",
+      "text_caption": "The heavy monsoon rain finally began to abate after two hours. Do ghante baad tez baarish aakhirkar dheemi padne lagi.",
+      "loupe": {
+        "enabled": true,
+        "label": "zoom karke dekho",
+        "target": [540, 820]
+      }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABATE badge + clean Quick Recap / Self-Check card showing Word (abate), Meaning (kam hona / shaant hona), Mnemonic (A + BATE = intensity drops), and mental check prompt ('Ab apne dimaag mein iska ek sentence banao'). Zero social CTAs.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। अबेट, ए प्लस बेट, मतलब किसी तेज़ चीज़ का कम होना या शांत होना। अब एक पल रुकिए और अपने दिमाग़ में अबेट से जुड़ा एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abate, A plus BATE, matlab kam hona ya shaant hona. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abate (v.)",
+        "meaning": "kam hona • dheema padna • shaant hona",
+        "mnemonic": "A + BATE = storm intensity drops",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

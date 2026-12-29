@@ -1,0 +1,58 @@
+{
+  "topic": "abase",
+  "audio": "abase.wav",
+  "duration": 97.76,
+  "fps": 30,
+  "frames": 2933,
+  "generatedAt": "2026-12-29T08:20:00.732Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 216
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 13.42,
+      "duration": 13.42
+    },
+    {
+      "index": 2,
+      "start": 13.42,
+      "end": 28.42,
+      "duration": 15
+    },
+    {
+      "index": 3,
+      "start": 28.42,
+      "end": 40.89,
+      "duration": 12.47
+    },
+    {
+      "index": 4,
+      "start": 40.89,
+      "end": 52.91,
+      "duration": 12.02
+    },
+    {
+      "index": 5,
+      "start": 52.91,
+      "end": 72.33,
+      "duration": 19.42
+    },
+    {
+      "index": 6,
+      "start": 72.33,
+      "end": 85.4,
+      "duration": 13.07
+    },
+    {
+      "index": 7,
+      "start": 85.4,
+      "end": 97.76,
+      "duration": 12.36
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "topic": "abash",
+  "letter": "A",
+  "title": "Abash",
+  "topicPill": "• VOCAB POWER • ABASH",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əˈbæʃ/",
+  "meaning": "To make someone feel embarrassed, disconcerted, or ashamed.",
+  "meaningHindi": "Sharminda karna, jhenpna, achanak sakpaka jaana",
+  "etymology": "Old French esbahir (es- 'out' + bahir 'to gape / cry out in astonishment') → English abash",
+  "mnemonic": "A + BASH = sudden loud blunder makes you blush & feel awkward",
+  "synonyms": ["embarrass", "fluster", "humiliate", "disconcert"],
+  "antonyms": ["embolden", "reassure", "comfort", "encourage"],
+  "exampleSentence": "Nothing could abash the confident young speaker during the live Q&A.",
+  "exampleHindi": "Live Q&A ke dauran koi bhi cheez us aatmvishwasi yuva speaker ko sharminda nahi kar saki.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#110E24",
+    "groundInner": "#20183D",
+    "surface": "#281F4B",
+    "border": "rgba(255, 237, 213, 0.16)",
+    "grid": "rgba(255, 237, 213, 0.07)",
+    "ink": "#FFF8F0",
+    "muted": "#B2A8D1",
+    "accent": "#FF8A5B",
+    "accent2": "#67E8F9",
+    "active": "#5EEAD4",
+    "gold": "#FACC15",
+    "glow": "#FF8A5B"
+  },
+  "audioPath": "vocab/A/sound/abash.mp3",
+  "syncPath": "vocab/A/sound/abash.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABASH",
+      "heroMode": "svg",
+      "visual": "Top-centered glowing ABASH badge (• VOCAB POWER •) + central SVG stylized blush/embarrassment thermometer and face-heat ring rising into warm amber/peach with subtle shockwave lines and a SHY / EMBARRASSED callout pill.",
+      "text_devanagari": "क्या कभी ऐसा हुआ है जब किसी छोटी सी ग़लती पर अचानक सबकी नज़रें आप पर टिक जाएं, और शर्म से आपका चेहरा लाल पड़ जाए? अंग्रेज़ी में इस एहसास का शब्द है, अबैश!",
+      "text_caption": "Kya kabhi galti par sabki nazrein aap par tik jayein aur chehra laal ho jaye? Word hai: abash!",
+      "callouts": [
+        { "label": "SHY / EMBARRASSED", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABASH",
+      "heroMode": "svg",
+      "visual": "Top-centered ABASH badge + vector Word Card showing abash (verb), pronunciation /əˈbæʃ/ (uh-BASH), English meaning (to make someone feel embarrassed, disconcerted, or ashamed), and Hindi translation (sharminda karna, jhenpna, achanak sakpaka jaana) with a subtle shrinking/hiding icon.",
+      "text_devanagari": "अबैश एक वर्ब है, और इसका उच्चारण है, अ-बैश। इसका अंग्रेज़ी मतलब है टू मेक समवन फील एम्बैरेस्ड, डिसकंसर्टेड, ऑर अशेम्ड। आसान हिंदी में कहें तो, किसी को शर्मिंदा करना, झेंप जाना, या अचानक सकपका जाना।",
+      "text_caption": "Abash ek verb hai, uh-BASH. Meaning: embarrass ya ashamed — sharminda karna, jhenpna, sakpaka jaana.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbæʃ/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABASH",
+      "heroMode": "svg",
+      "visual": "Top-centered ABASH badge + split vector blocks A + BASH colliding with shockwave sparks — imagining a sudden loud 'bash' (collision/blunder) in front of everyone that instantly makes you feel awkward and embarrassed (a-bash).",
+      "text_devanagari": "इसे हमेशा याद रखने की एक ज़बरदस्त ट्रिक सुनो। अबैश को दो हिस्सों में तोड़ो, ए प्लस बैश। सोचो सबके सामने अचानक एक ज़ोरदार बैश यानी गड़बड़ या टक्कर हो जाए, और आप तुरंत झेंपकर शर्मिंदा हो जाओ!",
+      "text_caption": "Trick suno: Abash ko todo, A + BASH. Sabke saamne ek bash blunder aur aap turant sharminda!",
+      "callouts": [
+        { "label": "A + BASH", "color": "coral", "from": [250, 560], "to": [420, 720] },
+        { "label": "blunder blush", "color": "gold", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABASH",
+      "heroMode": "svg",
+      "visual": "Top-centered ABASH badge + animated SVG root flow diagram: Old French esbahir (es- 'out' + bahir 'to gape / cry out in astonishment') → English abash (to stun with embarrassment).",
+      "text_devanagari": "अब इसकी जड़ों को समझते हैं। यह शब्द पुरानी फ्रेंच के एस्बाहिर से आया है, जहाँ एस का मतलब है बाहर, और बाहिर का मतलब है हैरानी से मुंह खुला रह जाना। यही बना अबैश।",
+      "text_caption": "Old French esbahir: es- (out) + bahir (to gape) se bana English word abash — stun with embarrassment.",
+      "callouts": [
+        { "label": "es- = out", "color": "cyan", "from": [230, 680], "to": [360, 820] },
+        { "label": "bahir = to gape", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABASH",
+      "heroMode": "svg",
+      "visual": "Top-centered ABASH badge + side-by-side .compare-grid cards: Synonyms (blush/downward tone: embarrass, fluster, humiliate, disconcert) vs Antonyms (confident/upward tone: embolden, reassure, comfort, encourage).",
+      "text_devanagari": "इसके सिनोनिम्स यानी समान अर्थ वाले शब्द हैं, एम्बैरेस, फ्लस्टर, ह्यूमिलिएट, और डिसकंसर्ट। वहीं इसके उल्टे एंटोनिम्स हैं, एम्बोल्डन, रिअश्योर, कम्फर्ट, और एनकरेज, यानी किसी का हौसला बढ़ाना और उसे फिर से सहज महसूस कराना।",
+      "text_caption": "Synonyms: embarrass, fluster, humiliate, disconcert. Antonyms: embolden, reassure, comfort, encourage.",
+      "compareCards": [
+        {
+          "badge": "SYNONYMS ↓",
+          "title": "Blush / Fluster",
+          "desc": "embarrass • fluster • humiliate • disconcert"
+        },
+        {
+          "badge": "ANTONYMS ↑",
+          "title": "Build Confidence",
+          "desc": "embolden • reassure • comfort • encourage"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABASH",
+      "heroMode": "svg",
+      "visual": "Top-centered ABASH badge + framed sentence card with glowing abash highlight + circular yellow loupe pointing to abash: 'Nothing could abash the confident young speaker during the live Q&A.' + Hindi translation.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। नथिंग कुड अबैश द कॉन्फिडेंट यंग स्पीकर ड्यूरिंग द लाइव क्यू एंड ए। यानी लाइव क्यू एंड ए के दौरान कोई भी चीज़ उस आत्मविश्वासी युवा स्पीकर को शर्मिंदा नहीं कर सकी।",
+      "text_caption": "Nothing could abash the confident young speaker during the live Q&A. Koi bhi unhe sharminda nahi kar saka.",
+      "loupe": {
+        "enabled": true,
+        "label": "zoom karke dekho",
+        "target": [540, 820]
+      }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABASH",
+      "heroMode": "svg",
+      "visual": "Top-centered ABASH badge + clean Quick Recap / Self-Check card (abash + meaning + A + BASH hook + 'Ab apne dimaag mein iska ek sentence banao'). Zero social CTAs.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। अबैश, ए प्लस बैश, मतलब शर्मिंदा करना या सकपका जाना। अब एक पल रुकिए, और अपने दिमाग़ में अबैश का इस्तेमाल करके एक छोटा सा वाक्य खुद बनाइए।",
+      "text_caption": "Quick recap: abash, A + BASH, matlab sharminda karna. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abash (v.)",
+        "meaning": "sharminda karna • jhenpna • sakpaka jaana",
+        "mnemonic": "A + BASH = blunder causes blush",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

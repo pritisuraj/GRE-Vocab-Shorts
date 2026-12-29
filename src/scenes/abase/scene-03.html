@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>abase — Mnemonic</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="3" data-duration="12.47" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#FACC15" stroke-width="1.4" stroke-dasharray="10 16" opacity="0.34" />
+        <circle cx="540" cy="740" r="590" stroke="#F43F5E" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.3" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="abase-topbar">
+      <div class="abase-hero-badge">
+        <div class="abase-eyebrow">• VOCAB POWER •</div>
+        <div class="abase-word">ABASE</div>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="scene-card">
+        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 780" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:780px;">
+          <defs>
+            <linearGradient id="blockA" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#2DD4BF" />
+              <stop offset="100%" stop-color="#0F766E" />
+            </linearGradient>
+            <linearGradient id="blockBase" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F43F5E" />
+              <stop offset="100%" stop-color="#9F1239" />
+            </linearGradient>
+          </defs>
+
+          <!-- Top label -->
+          <text x="440" y="76" text-anchor="middle" fill="#FACC15" font-size="30" font-weight="800" letter-spacing="4">MEMORY HOOK</text>
+
+          <!-- Split Vector Blocks: A + BASE -->
+          <g id="split-blocks">
+            <rect x="136" y="130" width="190" height="150" rx="34" fill="url(#blockA)" stroke="#99F6E4" stroke-width="4" />
+            <text x="231" y="226" text-anchor="middle" fill="#0B0612" font-size="88" font-weight="900">A</text>
+
+            <text x="382" y="228" text-anchor="middle" fill="#FACC15" font-size="68" font-weight="900">+</text>
+
+            <g id="falling-base">
+              <rect x="438" y="130" width="306" height="150" rx="34" fill="url(#blockBase)" stroke="#FDA4AF" stroke-width="4" />
+              <text x="591" y="224" text-anchor="middle" fill="#FFFFFF" font-size="78" font-weight="900" letter-spacing="4">BASE</text>
+            </g>
+          </g>
+
+          <!-- Downward slam arrows -->
+          <g id="slam-arrows" fill="#FB7185">
+            <path d="M578 308 L604 308 L604 378 L628 378 L591 426 L554 378 L578 378 Z" />
+          </g>
+
+          <!-- Office Boss vs Employee Rank-Drop Metaphor -->
+          <g id="office-scene">
+            <!-- High desk / Boss podium (left) -->
+            <rect x="116" y="424" width="210" height="186" rx="20" fill="rgba(45,212,191,0.12)" stroke="#2DD4BF" stroke-width="3" />
+            <circle cx="221" cy="364" r="34" fill="#2DD4BF" />
+            <path d="M180 424 C180 398 262 398 262 424 Z" fill="#0D9488" />
+            <text x="221" y="502" text-anchor="middle" fill="#99F6E4" font-size="28" font-weight="800">BOSS</text>
+            <text x="221" y="540" text-anchor="middle" fill="#AEA2C9" font-size="22" font-weight="700">HIGH RANK</text>
+
+            <!-- Curved drop arrow from Boss to Employee at floor -->
+            <path d="M332 456 Q442 440 500 546" stroke="#F43F5E" stroke-width="6" stroke-dasharray="12 10" stroke-linecap="round" />
+            <polygon points="512,566 476,548 506,530" fill="#F43F5E" />
+
+            <!-- Employee pushed down to concrete BASE line (right) -->
+            <g id="emp-figure">
+              <circle cx="591" cy="518" r="30" fill="#FB7185" />
+              <path d="M548 594 C548 558 634 558 634 594 Z" fill="#E11D48" />
+            </g>
+
+            <!-- Heavy Concrete Floor Line -->
+            <rect x="74" y="610" width="732" height="32" rx="12" fill="#3B2A4D" stroke="#F43F5E" stroke-width="3" />
+            <line x1="94" y1="626" x2="786" y2="626" stroke="#F7F3FF" stroke-opacity="0.22" stroke-width="3" stroke-dasharray="18 14" />
+            <text x="591" y="688" text-anchor="middle" fill="#FDA4AF" font-size="30" font-weight="900" letter-spacing="3">FLOOR • BASE LEVEL</text>
+          </g>
+        </svg>
+
+        <div id="co-trick" class="callout-pill gold" style="bottom: 24px; left: 50%; transform: translateX(-50%);">
+          drop someone to base level
+        </div>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Trick suno: Abase ko todo, A plus BASE. Socho boss ne employee ko floor base level tak gira diya!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("abase-scene-03", 12.47, function (tl, ctx) {
+      tl.from("#split-blocks", { scale: 0.8, opacity: 0, duration: 0.55, ease: "back.out(1.6)", transformOrigin: "440px 205px" }, 0.15);
+      tl.fromTo("#falling-base", { y: -38 }, { y: 0, duration: 0.75, ease: "bounce.out" }, 0.75);
+      tl.from("#slam-arrows", { opacity: 0, y: -26, duration: 0.45, ease: "power2.out" }, 1.1);
+      tl.from("#office-scene", { opacity: 0, y: 24, duration: 0.55, ease: "power2.out" }, 1.3);
+      tl.fromTo("#emp-figure", { y: -70 }, { y: 0, duration: 0.85, ease: "bounce.out" }, 1.7);
+      tl.from("#co-trick", { opacity: 0, scale: 0.85, duration: 0.45, ease: "back.out(1.6)" }, 2.1);
+      ctx.ambient.float(tl, "#slam-arrows", 12.47, 10, 2.0);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

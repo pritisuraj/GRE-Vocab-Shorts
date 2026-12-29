@@ -1,0 +1,145 @@
+{
+  "topic": "abase",
+  "letter": "A",
+  "title": "Abase",
+  "topicPill": "• VOCAB POWER • ABASE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əˈbeɪs/",
+  "meaning": "To humiliate, degrade, or lower in dignity.",
+  "meaningHindi": "Khud ko ya kisi aur ko neecha dikhana, beizzat karna",
+  "etymology": "Latin ad- (to / toward) + bassus (low / humble)",
+  "mnemonic": "A + BASE = drop someone to base level",
+  "synonyms": ["humiliate", "degrade", "demean", "belittle"],
+  "antonyms": ["elevate", "dignify", "exalt", "uplift"],
+  "exampleSentence": "He refused to abase himself by begging for a job.",
+  "exampleHindi": "Usne naukri ke liye bheekh maangkar khud ko neecha girane se mana kar diya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0F0A16",
+    "groundInner": "#1E132B",
+    "surface": "#271836",
+    "border": "rgba(244, 238, 255, 0.16)",
+    "grid": "rgba(244, 238, 255, 0.08)",
+    "ink": "#F7F3FF",
+    "muted": "#AEA2C9",
+    "accent": "#F43F5E",
+    "accent2": "#2DD4BF",
+    "active": "#2DD4BF",
+    "gold": "#FACC15",
+    "glow": "#F43F5E"
+  },
+  "audioPath": "vocab/A/sound/abase.mp3",
+  "syncPath": "vocab/A/sound/abase.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABASE",
+      "heroMode": "svg",
+      "visual": "Top-centered glowing ABASE badge (• VOCAB POWER •) + central SVG cracked, plunging Confidence Meter dial dipping from green (High) down to red (0%) with downward arrows and a CONFIDENCE DROPS callout pill.",
+      "text_devanagari": "क्या एक मिनट की भरी महफ़िल में बेइज्ज़ती, आपका सारा आत्मविश्वास तोड़ सकती है? अंग्रेज़ी में इस कड़वे एहसास के लिए एक बहुत ही पावरफुल शब्द है, अबेस!",
+      "text_caption": "Kya ek minute ki beizzati aapka confidence tod sakti hai? English mein iska powerful word hai: abase!",
+      "callouts": [
+        { "label": "CONFIDENCE DROPS", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABASE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABASE badge + vector Word Card showing abase (verb), pronunciation /əˈbeɪs/ (uh-BAYSS), English meaning (to humiliate, degrade, or lower in dignity), and Hindi translation (khud ko ya kisi aur ko neecha dikhana, beizzat karna) with a downward rank-drop icon.",
+      "text_devanagari": "अबेस एक वर्ब है, उच्चारण है, अ-बेस। इसका मतलब है टू ह्यूमिलिएट, डिग्रेड, और लोअर इन डिग्निटी। यानी खुद को या किसी और को नीचा दिखाना, या बेइज्ज़त करना।",
+      "text_caption": "Abase ek verb hai, uh-BAYSS. Meaning: humiliate, degrade, yaani khud ko ya kisi aur ko neecha dikhana.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbeɪs/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABASE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABASE badge + split vector blocks A + BASE dropping to a concrete floor line (office boss/employee rank-drop metaphor — drop someone to base level).",
+      "text_devanagari": "इसे हमेशा याद रखने की मज़ेदार ट्रिक सुनो। अबेस को तोड़ो, ए प्लस बेस। सोचो ऑफ़िस मीटिंग में बॉस ने एम्प्लॉयी को ज़मीन के बेस लेवल तक नीचे गिरा दिया, बस यही है अबेस!",
+      "text_caption": "Trick suno: Abase ko todo, A plus BASE. Socho boss ne employee ko floor base level tak gira diya!",
+      "callouts": [
+        { "label": "A + BASE", "color": "coral", "from": [250, 560], "to": [420, 720] },
+        { "label": "base level drop", "color": "gold", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABASE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABASE badge + animated SVG root flow diagram: Latin ad- (to / toward) + bassus (low / humble) -> abase (to bring down low).",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा से आती हैं। एड का मतलब होता है की ओर, और बैसस का मतलब है नीचा। दोनों मिलकर बने अबेस, यानी किसी को नीचे खींच लाना।",
+      "text_caption": "Latin roots: ad- (toward) + bassus (low) milkar bana abase, yaani to bring down low.",
+      "callouts": [
+        { "label": "ad- = toward", "color": "cyan", "from": [230, 680], "to": [360, 820] },
+        { "label": "bassus = low", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABASE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABASE badge + side-by-side .compare-grid cards: Synonyms downward/red (humiliate, degrade, demean, belittle) vs Antonyms upward/green (elevate, dignify, exalt, uplift).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, ह्यूमिलिएट, डिग्रेड, डिमीन, और बेलिटल, जो स्तर नीचे गिराते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, एलिवेट, डिग्निफाई, एग्ज़ॉल्ट, और अपलिफ़्ट, यानी इज्ज़त बढ़ाना और ऊपर उठाना।",
+      "text_caption": "Synonyms: humiliate, degrade, demean, belittle. Antonyms: elevate, dignify, exalt, uplift.",
+      "compareCards": [
+        {
+          "badge": "SYNONYMS ↓",
+          "title": "Bring Down",
+          "desc": "humiliate • degrade • demean • belittle"
+        },
+        {
+          "badge": "ANTONYMS ↑",
+          "title": "Lift Up",
+          "desc": "elevate • dignify • exalt • uplift"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABASE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABASE badge + framed sentence card with glowing abase highlight + circular yellow loupe pointing to abase: 'He refused to abase himself by begging for a job.' + Hindi translation.",
+      "text_devanagari": "असली वाक्य देखो। ही रिफ्यूज़्ड टू अबेस हिमसेल्फ बाय बेगिंग फॉर अ जॉब। इसका हिंदी मतलब है, उसने नौकरी के लिए भीख मांगकर खुद को नीचा गिराने से मना कर दिया।",
+      "text_caption": "He refused to abase himself by begging for a job. Usne naukri ke liye khud ko girane se mana kar diya.",
+      "loupe": {
+        "enabled": true,
+        "label": "zoom karke dekho",
+        "target": [540, 820]
+      }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABASE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABASE badge + clean Quick Recap / Self-Check card (abase + meaning + A + BASE hook + 'Ab apne dimaag mein iska ek sentence banao'). Zero social CTAs.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। अबेस, ए प्लस बेस, मतलब नीचा दिखाना या बेइज्ज़त करना। अब एक पल रुकिए, और अपने दिमाग़ में इसका एक छोटा सा वाक्य खुद बनाइए।",
+      "text_caption": "Quick recap: abase, A plus BASE, matlab neecha dikhana. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abase (v.)",
+        "meaning": "neecha dikhana • beizzat karna",
+        "mnemonic": "A + BASE = drop to base level",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "topic": "abet",
+  "audio": "abet.wav",
+  "duration": 114.45,
+  "fps": 30,
+  "frames": 3434,
+  "generatedAt": "2026-12-29T10:34:41.834Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 310
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 15,
+      "duration": 15
+    },
+    {
+      "index": 2,
+      "start": 15,
+      "end": 32.57,
+      "duration": 17.57
+    },
+    {
+      "index": 3,
+      "start": 32.57,
+      "end": 47.96,
+      "duration": 15.39
+    },
+    {
+      "index": 4,
+      "start": 47.96,
+      "end": 63.5,
+      "duration": 15.54
+    },
+    {
+      "index": 5,
+      "start": 63.5,
+      "end": 84.22,
+      "duration": 20.72
+    },
+    {
+      "index": 6,
+      "start": 84.22,
+      "end": 99.6,
+      "duration": 15.38
+    },
+    {
+      "index": 7,
+      "start": 99.6,
+      "end": 114.45,
+      "duration": 14.85
+    }
+  ]
+}

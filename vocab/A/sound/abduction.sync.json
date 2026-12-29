@@ -1,0 +1,58 @@
+{
+  "topic": "abduction",
+  "audio": "abduction.wav",
+  "duration": 125.21,
+  "fps": 30,
+  "frames": 3756,
+  "generatedAt": "2026-12-29T10:33:42.596Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 286
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 16.3,
+      "duration": 16.3
+    },
+    {
+      "index": 2,
+      "start": 16.3,
+      "end": 32.81,
+      "duration": 16.51
+    },
+    {
+      "index": 3,
+      "start": 32.81,
+      "end": 49.23,
+      "duration": 16.42
+    },
+    {
+      "index": 4,
+      "start": 49.23,
+      "end": 67.69,
+      "duration": 18.46
+    },
+    {
+      "index": 5,
+      "start": 67.69,
+      "end": 91.37,
+      "duration": 23.68
+    },
+    {
+      "index": 6,
+      "start": 91.37,
+      "end": 108.41,
+      "duration": 17.04
+    },
+    {
+      "index": 7,
+      "start": 108.41,
+      "end": 125.21,
+      "duration": 16.8
+    }
+  ]
+}

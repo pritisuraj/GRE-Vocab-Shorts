@@ -1,0 +1,133 @@
+{
+  "topic": "abdicate",
+  "letter": "A",
+  "title": "Abdicate",
+  "topicPill": "• VOCAB POWER • ABDICATE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/ˈæb.dɪ.keɪt/",
+  "meaning": "To give up a throne, high office, power, or responsibility formally.",
+  "meaningHindi": "Satta ya pad tyagna, zimmedari chhod dena",
+  "etymology": "Latin ab- (away) + dicare (to declare, proclaim) → abdicare (to renounce)",
+  "mnemonic": "AB (away) + DICTATE (rule) = stop dictating and step away from the throne",
+  "synonyms": ["resign", "relinquish", "renounce", "surrender"],
+  "antonyms": ["claim", "assume", "retain", "seize"],
+  "exampleSentence": "The aging king decided to abdicate the throne so his daughter could lead.",
+  "exampleHindi": "Buzurg raja ne singhasan tyagne ka faisla kiya taaki unki beti netritva kar sake.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#1A0A12",
+    "groundInner": "#2C1220",
+    "surface": "#351727",
+    "border": "rgba(253, 230, 138, 0.16)",
+    "grid": "rgba(253, 230, 138, 0.06)",
+    "ink": "#FFF7ED",
+    "muted": "#C9A5B5",
+    "accent": "#F59E0B",
+    "accent2": "#F472B6",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#F59E0B"
+  },
+  "audioPath": "vocab/A/sound/abdicate.wav",
+  "syncPath": "vocab/A/sound/abdicate.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABDICATE",
+      "heroMode": "svg",
+      "visual": "Top-centered glowing ABDICATE badge + golden crown being gently lifted off a velvet throne and placed onto a cushion, with a CROWN GIVEN UP callout pill.",
+      "text_devanagari": "क्या आपने कभी ऐसी कहानी सुनी है जहाँ एक ताकतवर राजा अपनी मर्ज़ी से सिंहासन और ताज छोड़ देता है? अपनी सत्ता, पद, या बड़ी ज़िम्मेदारी को खुद त्याग देने के लिए अंग्रेज़ी में एक बेहद शाही शब्द है, एब्डिकेट!",
+      "text_caption": "Kya aapne suna hai jab ek raja apni marzi se singhasan chhod deta hai? Ise English mein kehte hain: abdicate!",
+      "callouts": [
+        { "label": "CROWN GIVEN UP", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABDICATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABDICATE badge + Word Card with crown-down icon, pronunciation /ˈæb.dɪ.keɪt/ (AB-di-kayt), VERB pill, English meaning and Hindi translation.",
+      "text_devanagari": "एब्डिकेट एक वर्ब है, और इसका सही उच्चारण है, ऐब-डि-केट। इसका मतलब होता है औपचारिक रूप से किसी सिंहासन, ऊँचे पद, शक्ति या बड़ी ज़िम्मेदारी को त्याग देना। आसान हिंदी में कहें तो, सत्ता छोड़ना या पद से खुद हटना।",
+      "text_caption": "Abdicate ek verb hai, AB-di-kayt. Meaning: formally give up power or a throne — satta ya pad tyagna.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "gold", "from": [220, 620], "to": [360, 730] },
+        { "label": "/ˈæb.dɪ.keɪt/", "color": "coral", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABDICATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABDICATE badge + split blocks AB (away) + DICTATE (rule) separating from a glowing throne.",
+      "text_devanagari": "इसे हमेशा याद रखने की मज़ेदार ट्रिक सुनो। एब्डिकेट को दो हिस्सों में तोड़ो, ऐब यानी दूर, और डिकेट यानी डिक्टेट या हुक्म चलाना। तो जो व्यक्ति हुक्म चलाना छोड़कर दूर हट जाए, उसने अपनी गद्दी एब्डिकेट कर दी।",
+      "text_caption": "Easy trick: AB (away) + DICTATE (rule). Hukm chalana chhodkar door hat jaana hi abdicate hai!",
+      "callouts": [
+        { "label": "AB = away", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "stop dictating", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABDICATE",
+      "heroMode": "svg",
+      "visual": "Root flow diagram: Latin ab- (away) + dicare (to declare) → abdicare (to renounce) → abdicate.",
+      "text_devanagari": "अब इस शब्द की असली जड़ देखते हैं। यह लैटिन के दो शब्दों से बना है, ऐब जिसका मतलब है दूर, और डिकारे जिसका मतलब है घोषणा करना। मिलाकर बना एब्डिकारे, यानी सबके सामने पद छोड़ने की घोषणा करना, और इसी से आया एब्डिकेट।",
+      "text_caption": "Latin ab- (away) + dicare (to declare) → abdicare → English abdicate. Khule aam pad tyagne ki ghoshna!",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "dicare = declare", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABDICATE",
+      "heroMode": "svg",
+      "visual": "Side-by-side compare cards: Synonyms (resign, relinquish, renounce, surrender) vs Antonyms (claim, assume, retain, seize).",
+      "text_devanagari": "इसके सिनोनिम्स यानी समान अर्थ वाले शब्द हैं, रिज़ाइन, रेलिंक्विश, रिनाउंस, और सरेंडर। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, क्लेम, अस्यूम, रिटेन, और सीज़, जिनका मतलब होता है सत्ता या पद को अपनाना, संभालकर रखना या फिर हासिल कर लेना।",
+      "text_caption": "Synonyms: resign, relinquish, renounce, surrender. Antonyms: claim, assume, retain, seize.",
+      "compareCards": [
+        { "badge": "SYNONYMS ↓", "title": "Give Up", "desc": "resign • relinquish • renounce • surrender" },
+        { "badge": "ANTONYMS ↑", "title": "Hold On", "desc": "claim • assume • retain • seize" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABDICATE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abdicate with circular yellow loupe pointing to it.",
+      "text_devanagari": "अब इसे एक असली वाक्य में समझो। द एजिंग किंग डिसाइडेड टू एब्डिकेट द थ्रोन सो हिज़ डॉटर कुड लीड। हिंदी में इसका मतलब है, बुज़ुर्ग राजा ने सिंहासन त्यागने का फैसला किया ताकि उनकी बेटी आगे चलकर राज्य का नेतृत्व कर सके।",
+      "text_caption": "The aging king decided to abdicate the throne so his daughter could lead. Raja ne singhasan tyagne ka faisla kiya.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABDICATE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card with word, meaning, memory hook, and mental check prompt.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एब्डिकेट, यानी ऐब प्लस डिक्टेट, मतलब सत्ता, पद या ज़िम्मेदारी को अपनी मर्ज़ी से त्याग देना। अब एक पल रुकिए, और अपने दिमाग़ में एब्डिकेट से जुड़ा एक आसान सा वाक्य बनाइए।",
+      "text_caption": "Quick recap: abdicate — satta ya pad tyagna (AB + DICTATE). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abdicate (v.)",
+        "meaning": "satta ya pad tyagna • zimmedari chhodna",
+        "mnemonic": "AB + DICTATE = step away from the throne",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

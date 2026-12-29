@@ -1,0 +1,58 @@
+{
+  "topic": "abdicate",
+  "audio": "abdicate.wav",
+  "duration": 129.74,
+  "fps": 30,
+  "frames": 3892,
+  "generatedAt": "2026-12-29T10:33:08.610Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 292
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 12.41,
+      "duration": 12.41
+    },
+    {
+      "index": 2,
+      "start": 12.41,
+      "end": 38,
+      "duration": 25.59
+    },
+    {
+      "index": 3,
+      "start": 38,
+      "end": 55.1,
+      "duration": 17.1
+    },
+    {
+      "index": 4,
+      "start": 55.1,
+      "end": 75.24,
+      "duration": 20.14
+    },
+    {
+      "index": 5,
+      "start": 75.24,
+      "end": 96.34,
+      "duration": 21.1
+    },
+    {
+      "index": 6,
+      "start": 96.34,
+      "end": 114.18,
+      "duration": 17.84
+    },
+    {
+      "index": 7,
+      "start": 114.18,
+      "end": 129.74,
+      "duration": 15.56
+    }
+  ]
+}

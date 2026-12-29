@@ -1,0 +1,133 @@
+{
+  "topic": "abduction",
+  "letter": "A",
+  "title": "Abduction",
+  "topicPill": "• VOCAB POWER • ABDUCTION",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/æbˈdʌk.ʃən/",
+  "meaning": "The action of forcibly taking someone away against their will.",
+  "meaningHindi": "Apaharan, zabardasti utha le jaana",
+  "etymology": "Latin ab- (away) + ducere (to lead) → abducere (to lead away) → abduction",
+  "mnemonic": "AB (away) + DUCT (lead/carry like a duct pipe) = leading someone away forcefully",
+  "synonyms": ["kidnapping", "seizure", "capture", "snatching"],
+  "antonyms": ["release", "rescue", "liberation", "freedom"],
+  "exampleSentence": "The quick police search prevented the abduction from becoming a tragedy.",
+  "exampleHindi": "Tez police talaashi ne us apaharan ko ek bade haadse mein badalne se rok liya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#14090D",
+    "groundInner": "#261119",
+    "surface": "#301620",
+    "border": "rgba(254, 202, 202, 0.16)",
+    "grid": "rgba(254, 202, 202, 0.06)",
+    "ink": "#FEF2F2",
+    "muted": "#C8A1AA",
+    "accent": "#EF4444",
+    "accent2": "#38BDF8",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#EF4444"
+  },
+  "audioPath": "vocab/A/sound/abduction.wav",
+  "syncPath": "vocab/A/sound/abduction.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABDUCTION",
+      "heroMode": "svg",
+      "visual": "Top-centered glowing ABDUCTION badge + glowing spotlight beam lifting a small silhouette away with alert rings and TAKEN AWAY callout.",
+      "text_devanagari": "अख़बारों और क्राइम न्यूज़ में आपने कई बार किसी इंसान के ज़बरदस्ती गायब होने की ख़बर पढ़ी होगी। लेकिन क्या आप जानते हैं कि अपहरण के लिए किडनैपिंग के अलावा कौन सा सटीक अंग्रेज़ी शब्द इस्तेमाल होता है? एब्डक्शन!",
+      "text_caption": "Kidnapping ke alawa apaharan ke liye ek aur accurate English word hota hai: abduction!",
+      "callouts": [
+        { "label": "TAKEN AWAY", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABDUCTION",
+      "heroMode": "svg",
+      "visual": "Word Card showing abduction (noun), /æbˈdʌk.ʃən/ (ab-DUK-shun), English and Hindi meanings.",
+      "text_devanagari": "एब्डक्शन एक नाउन है, और इसका सही उच्चारण है, ऐब-डक-शन। इसका मतलब होता है किसी व्यक्ति को उसकी मर्ज़ी के ख़िलाफ़, ज़बरदस्ती या धोखे से उठाकर ले जाना। सरल हिंदी में इसका सीधा सा मतलब है, अपहरण करना।",
+      "text_caption": "Abduction ek noun hai, ab-DUK-shun. Meaning: forcibly taking someone away — apaharan.",
+      "callouts": [
+        { "label": "Noun (n.)", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/æbˈdʌk.ʃən/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABDUCTION",
+      "heroMode": "svg",
+      "visual": "Split blocks AB (away) + DUCT (lead/channel) showing an arrow pulling away.",
+      "text_devanagari": "इसे याद रखने की आसान ट्रिक सुनो। एब्डक्शन में दो शब्द हैं, ऐब मतलब दूर, और डक्ट जिसका मतलब है किसी रास्ते से ले जाना, जैसे पाइप या डक्ट। किसी को ज़बरदस्ती दूर ले जाना ही एब्डक्शन कहलाता है।",
+      "text_caption": "Easy trick: AB (away) + DUCT (lead). Kisi ko zabardasti door le jaana hi abduction hai!",
+      "callouts": [
+        { "label": "AB = away", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "DUCT = lead", "color": "cyan", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABDUCTION",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + ducere (to lead) → abducere → abduction.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा से जुड़ी हैं। ऐब यानी दूर, और डुसेरे यानी नेतृत्व करना या साथ ले जाना। इनसे बना एब्डुसेरे, जिसका मतलब था किसी को दूर खींच ले जाना। यही रूट कंडक्ट और प्रोड्यूस जैसे शब्दों में भी है।",
+      "text_caption": "Latin ab- (away) + ducere (to lead) → abducere → abduction. Same root as conduct aur produce!",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "ducere = to lead", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABDUCTION",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (kidnapping, seizure, capture, snatching) vs Antonyms (release, rescue, liberation, freedom).",
+      "text_devanagari": "इसके सिनोनिम्स यानी समान अर्थ वाले शब्द हैं, किडनैपिंग, सीज़र, कैप्चर, और स्नैचिंग। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, रिलीज़, रेस्क्यू, लिबरेशन, और फ्रीडम, जिनका मतलब होता है आज़ाद करना, बचाना या सही सलामत रिहा कर देना।",
+      "text_caption": "Synonyms: kidnapping, seizure, capture, snatching. Antonyms: release, rescue, liberation, freedom.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Seize Away", "desc": "kidnapping • seizure • capture • snatching" },
+        { "badge": "ANTONYMS", "title": "Set Free", "desc": "release • rescue • liberation • freedom" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABDUCTION",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abduction with circular yellow loupe.",
+      "text_devanagari": "इसे एक असली वाक्य में देखो। द क्विक पुलिस सर्च प्रिवेंटेड द एब्डक्शन फ्रॉम बिकमिंग अ ट्रैजेडी। इसका हिंदी मतलब है, पुलिस की तेज़ तलाशी ने उस अपहरण की घटना को एक बड़े हादसे में बदलने से समय रहते रोक लिया।",
+      "text_caption": "The quick police search prevented the abduction from becoming a tragedy. Police ne apaharan ko rok liya.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABDUCTION",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एब्डक्शन, यानी ऐब प्लस डक्ट, मतलब किसी को ज़बरदस्ती दूर ले जाना या अपहरण करना। अब एक पल रुकिए और अपने दिमाग़ में एब्डक्शन शब्द का इस्तेमाल करके एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abduction — apaharan (AB + DUCT). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abduction (n.)",
+        "meaning": "apaharan • zabardasti utha le jaana",
+        "mnemonic": "AB + DUCT = lead someone away",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

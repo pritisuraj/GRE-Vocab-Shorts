@@ -1,0 +1,133 @@
+{
+  "topic": "abet",
+  "letter": "A",
+  "title": "Abet",
+  "topicPill": "• VOCAB POWER • ABET",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əˈbet/",
+  "meaning": "To encourage, help, or support someone in doing something wrong.",
+  "meaningHindi": "Galat kaam mein saath dena, uksana",
+  "etymology": "Old French abeter (to bait, urge on) ← a- (to) + beter (to hound/bait)",
+  "mnemonic": "A + BET = encouraging someone to take a risky bet or break a rule",
+  "synonyms": ["assist", "encourage", "incite", "back"],
+  "antonyms": ["hinder", "deter", "discourage", "prevent"],
+  "exampleSentence": "He was charged for helping to abet the secret plan from behind the scenes.",
+  "exampleHindi": "Parde ke peeche se us galat yojana mein madad karne ke liye un par aarop laga.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#18100A",
+    "groundInner": "#2B1C11",
+    "surface": "#352315",
+    "border": "rgba(253, 186, 116, 0.17)",
+    "grid": "rgba(253, 186, 116, 0.06)",
+    "ink": "#FFF7ED",
+    "muted": "#C9B09A",
+    "accent": "#FB923C",
+    "accent2": "#FACC15",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#FB923C"
+  },
+  "audioPath": "vocab/A/sound/abet.wav",
+  "syncPath": "vocab/A/sound/abet.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABET",
+      "heroMode": "svg",
+      "visual": "Two silhouettes passing a glowing warning spark / gear behind a dashed screen, labeled HELPING WRONGDOING.",
+      "text_devanagari": "मान लो कोई दोस्त खुद तो नियम नहीं तोड़ रहा, लेकिन नियम तोड़ने वाले की चुपचाप मदद कर रहा है या उसे उकसा रहा है। अंग्रेज़ी में किसी ग़लत काम में साथ देने के लिए एक छोटा लेकिन तेज़ शब्द है, अबेट!",
+      "text_caption": "Khud galti nahi, par galat kaam mein kisi ka saath dena ya uksana — word hai: abet!",
+      "callouts": [
+        { "label": "HELPING A WRONG", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABET",
+      "heroMode": "svg",
+      "visual": "Word Card showing abet (verb), /əˈbet/ (uh-BET), English and Hindi meanings.",
+      "text_devanagari": "अबेट एक वर्ब है, और इसका सही उच्चारण है, अ-बेट। इसका मतलब है किसी ग़लत या गैर-कानूनी काम को करने में किसी की मदद करना, साथ देना, या उसे बढ़ावा देना। सरल हिंदी में, किसी को उकसाना या गलत काम में सहयोग देना।",
+      "text_caption": "Abet ek verb hai, uh-BET. Meaning: help or encourage wrongdoing — galat kaam mein saath dena, uksana.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbet/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABET",
+      "heroMode": "svg",
+      "visual": "Split blocks A + BET showing two hands pushing a dice/chip forward.",
+      "text_devanagari": "इसे याद रखने की आसान ट्रिक देखो। अबेट को पढ़ो, अ बेट यानी एक शर्त लगाना। जैसे कोई किसी को ग़लत और जोखिम भरी शर्त लगाने के लिए पीछे से उकसा रहा हो और कह रहा हो, कर दे, मैं तेरे साथ हूँ।",
+      "text_caption": "Easy trick: A + BET! Kisi ko galat ya risky bet lagane ke liye uksana hi abet hai!",
+      "callouts": [
+        { "label": "A + BET", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "urge forward", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABET",
+      "heroMode": "svg",
+      "visual": "Root flow: Old French a- (to) + beter (to bait/urge) → abeter → abet.",
+      "text_devanagari": "इसकी जड़ पुरानी फ्रेंच भाषा के शब्द अबेटर से आती है। यह दो हिस्सों से बना है, अ यानी की ओर, और बेटर यानी शिकार के लिए उकसाना या भड़काना। वहीं से अंग्रेज़ी में आया शब्द अबेट, यानी गलत काम में साथ देना।",
+      "text_caption": "Old French abeter (to bait / urge on) → a- + beter → English abet.",
+      "callouts": [
+        { "label": "a- = to", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "beter = urge on", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABET",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (assist, encourage, incite, back) vs Antonyms (hinder, deter, discourage, prevent).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, असिस्ट, एनकरेज, इनसाइट, और बैक, यानी किसी का साथ देना या उकसाना। वहीं इसके उल्टे एंटोनिम्स हैं, हिंडर, डेटर, डिस्क्रेज, और प्रिवेंट, जिनका मतलब होता है रोकना, बाधा डालना या किसी को ग़लत काम से बचाना।",
+      "text_caption": "Synonyms: assist, encourage, incite, back. Antonyms: hinder, deter, discourage, prevent.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Push On", "desc": "assist • encourage • incite • back" },
+        { "badge": "ANTONYMS", "title": "Stop / Block", "desc": "hinder • deter • discourage • prevent" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABET",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abet with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। ही वाज़ चार्ज्ड फॉर हेल्पिंग टू अबेट द सीक्रेट प्लान फ्रॉम बिहाइंड द सीन्स। हिंदी में इसका मतलब है, पर्दे के पीछे से उस ग़लत योजना में मदद करने के लिए उस पर आरोप लगाया गया।",
+      "text_caption": "He was charged for helping to abet the secret plan from behind the scenes. Galat kaam mein madad ki.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABET",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। अबेट, याद रखो अ प्लस बेट, मतलब किसी ग़लत काम में मदद करना या उकसाना। अब एक पल रुकिए और अपने दिमाग़ में अबेट शब्द का इस्तेमाल करके एक छोटा सा वाक्य बनाइए।",
+      "text_caption": "Quick recap: abet — galat kaam mein saath dena (A + BET). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abet (v.)",
+        "meaning": "galat kaam mein saath dena • uksana",
+        "mnemonic": "A + BET = urge someone to break a rule",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

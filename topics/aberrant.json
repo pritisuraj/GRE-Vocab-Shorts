@@ -1,0 +1,133 @@
+{
+  "topic": "aberrant",
+  "letter": "A",
+  "title": "Aberrant",
+  "topicPill": "• VOCAB POWER • ABERRANT",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/əˈber.ənt/",
+  "meaning": "Departing from an accepted standard; unusual or abnormal.",
+  "meaningHindi": "Asamanya, raaste se bhatka hua",
+  "etymology": "Latin ab- (away) + errare (to wander, stray) → aberrare → aberrant",
+  "mnemonic": "AB (away) + ERR (error/stray) = making an error by wandering off the normal path",
+  "synonyms": ["abnormal", "deviant", "unusual", "anomalous"],
+  "antonyms": ["normal", "typical", "standard", "ordinary"],
+  "exampleSentence": "The scientist noticed an aberrant signal hidden inside the normal data.",
+  "exampleHindi": "Vaigyanik ne aam data ke beech chhupa hua ek asamanya signal dekha.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#100B22",
+    "groundInner": "#1D143D",
+    "surface": "#261B4F",
+    "border": "rgba(196, 181, 253, 0.17)",
+    "grid": "rgba(196, 181, 253, 0.06)",
+    "ink": "#F5F3FF",
+    "muted": "#ABA2CC",
+    "accent": "#A78BFA",
+    "accent2": "#2DD4BF",
+    "active": "#FACC15",
+    "gold": "#FACC15",
+    "glow": "#A78BFA"
+  },
+  "audioPath": "vocab/A/sound/aberrant.wav",
+  "syncPath": "vocab/A/sound/aberrant.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABERRANT",
+      "heroMode": "svg",
+      "visual": "A neat line of glowing teal dots following a straight path while one bright violet dot suddenly curves far away off-track.",
+      "text_devanagari": "सोचो एक सीधी लाइन में सभी तारे एक ही दिशा में चल रहे हैं, लेकिन अचानक एक अकेला तारा अपना रास्ता छोड़कर बिल्कुल अलग दिशा में मुड़ जाता है। ऐसे असामान्य या भटके हुए व्यवहार को अंग्रेज़ी में कहते हैं, एबेरंट!",
+      "text_caption": "Jab sab seedhi line mein hon aur koi ek alag raaste par chala jaye — use kehte hain: aberrant!",
+      "callouts": [
+        { "label": "OFF THE PATH", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABERRANT",
+      "heroMode": "svg",
+      "visual": "Word Card showing aberrant (adjective), /əˈber.ənt/ (uh-BER-uhnt), English and Hindi meanings.",
+      "text_caption": "Aberrant ek adjective hai, uh-BER-uhnt. Meaning: departing from normal standards — asamanya, bhatka hua.",
+      "text_devanagari": "एबेरंट एक एडजेक्टिव है, और इसका सही उच्चारण है, अ-बेर-अंट। इसका मतलब होता है जो सामान्य नियम, स्तर या सही रास्ते से अलग हो। आसान हिंदी में कहें तो, असामान्य, अनोखा या फिर अपने रास्ते से भटका हुआ।",
+      "callouts": [
+        { "label": "Adjective", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈber.ənt/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABERRANT",
+      "heroMode": "svg",
+      "visual": "Split blocks AB + ERR showing a wandering compass needle pointing away from true north.",
+      "text_devanagari": "इसे याद रखने की बड़ी स्मार्ट ट्रिक है। एबेरंट में छुपा है शब्द एरर, यानी गलती। ऐब मतलब दूर, और एर मतलब भटकना या गलती करना। तो जो चीज़ सही रास्ते से भटककर अलग दिशा में चली जाए, वही एबेरंट है।",
+      "text_caption": "Easy trick: AB (away) + ERR (error/stray). Sahi raaste se bhatakkar alag ho jaana hi aberrant hai!",
+      "callouts": [
+        { "label": "AB = away", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "ERR = stray", "color": "mint", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABERRANT",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + errare (to wander) → aberrare → aberrant.",
+      "text_devanagari": "अब इसकी भाषा की जड़ों को देखो। यह लैटिन के ऐब यानी दूर, और एरारे यानी भटकना या घूमना से मिलकर बना है। इससे आया शब्द एबेरेरे, और अंग्रेज़ी में बन गया एबेरंट। यही रूट एरर और एराटिक शब्दों में भी मिलता है।",
+      "text_caption": "Latin ab- (away) + errare (to wander) → aberrare → aberrant. Same root as error aur erratic!",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "errare = wander", "color": "mint", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABERRANT",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (abnormal, deviant, unusual, anomalous) vs Antonyms (normal, typical, standard, ordinary).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, एबनॉर्मल, डेविएंट, अनयूज़ुअल, और एनोमलस, यानी जो सामान्य से अलग हो। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, नॉर्मल, टिपिकल, स्टैंडर्ड, और ऑर्डिनरी, जिनका मतलब होता है बिल्कुल साधारण, नियमित और उम्मीद के मुताबिक।",
+      "text_caption": "Synonyms: abnormal, deviant, unusual, anomalous. Antonyms: normal, typical, standard, ordinary.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Off-Standard", "desc": "abnormal • deviant • unusual • anomalous" },
+        { "badge": "ANTONYMS", "title": "On-Track", "desc": "normal • typical • standard • ordinary" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABERRANT",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting aberrant with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द साइंटिस्ट नोटिस्ड एन एबेरंट सिग्नल हिडन इनसाइड द नॉर्मल डेटा। हिंदी में इसका मतलब है, वैज्ञानिक ने सामान्य डेटा के बीच छुपा हुआ एक असामान्य और अलग तरह का सिग्नल नोटिस किया।",
+      "text_caption": "The scientist noticed an aberrant signal hidden inside the normal data. Ek asamanya signal dekha.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABERRANT",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एबेरंट, याद रखो ऐब प्लस एर, मतलब जो सामान्य रास्ते से भटक गया हो या असामान्य हो। अब एक पल रुकिए और अपने दिमाग़ में एबेरंट से जुड़ा एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: aberrant — asamanya / bhatka hua (AB + ERR). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "aberrant (adj.)",
+        "meaning": "asamanya • raaste se bhatka hua",
+        "mnemonic": "AB + ERR = wander off the path",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

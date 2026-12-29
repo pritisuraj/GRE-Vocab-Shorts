@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>abate — Word & Meaning</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="2" data-duration="14.98" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="10 16" opacity="0.38" />
+        <circle cx="540" cy="740" r="590" stroke="#34D399" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="abate-topbar">
+      <div class="abate-hero-badge">
+        <div class="abate-eyebrow">• VOCAB POWER •</div>
+        <div class="abate-word">ABATE</div>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="scene-card" id="def-card" style="padding: 52px 54px; gap: 30px; justify-content: flex-start;">
+        <svg id="def-icon" viewBox="0 0 760 220" width="760" height="220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="14" width="720" height="192" rx="34" fill="#101D2D" stroke="rgba(56,189,248,0.45)" stroke-width="2.5" />
+          <!-- Descending intensity bars icon -->
+          <g id="desc-bars" transform="translate(66, 56)">
+            <rect x="0" y="10" width="18" height="98" rx="9" fill="#FB923C" />
+            <rect x="28" y="34" width="18" height="74" rx="9" fill="#FBBF24" />
+            <rect x="56" y="58" width="18" height="50" rx="9" fill="#38BDF8" />
+            <rect x="84" y="78" width="18" height="30" rx="9" fill="#34D399" />
+            <path d="M12 2 L106 62 M94 62 L108 64 L104 49" stroke="#EEF6FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.82" />
+          </g>
+          <!-- Center word + IPA -->
+          <text x="218" y="96" fill="#EEF6FF" font-size="68" font-weight="900" letter-spacing="2">abate</text>
+          <text x="218" y="150" fill="#38BDF8" font-size="34" font-weight="700" font-family="Consolas, monospace">/əˈbeɪt/  •  uh-BATE</text>
+          <!-- Part of speech pill -->
+          <rect x="576" y="54" width="136" height="58" rx="29" fill="rgba(56,189,248,0.18)" stroke="#38BDF8" stroke-width="2.5" />
+          <text x="644" y="92" text-anchor="middle" fill="#E0F2FE" font-size="28" font-weight="800" letter-spacing="1.5">VERB</text>
+          <!-- Sound bars -->
+          <g id="sound-bars" transform="translate(592, 134)" fill="#34D399">
+            <rect x="0" y="10" width="8" height="20" rx="4" />
+            <rect x="16" y="2" width="8" height="36" rx="4" />
+            <rect x="32" y="8" width="8" height="24" rx="4" />
+            <rect x="48" y="0" width="8" height="40" rx="4" />
+            <rect x="64" y="12" width="8" height="16" rx="4" />
+            <rect x="80" y="6" width="8" height="28" rx="4" />
+          </g>
+        </svg>
+
+        <!-- English Meaning Box -->
+        <div id="en-box" style="width:100%; padding: 34px 40px; border-radius: 34px; background: rgba(11,18,28,0.78); border: 2px solid rgba(56,189,248,0.42);">
+          <div style="font-size:24px; font-weight:800; letter-spacing:0.22em; color:#38BDF8; text-transform:uppercase; margin-bottom:14px;">ENGLISH MEANING</div>
+          <div style="font-size:44px; line-height:1.28; font-weight:800; color:#EEF6FF;">
+            To become <span style="color:#34D399;">less intense</span> or widespread; to <span style="color:#38BDF8;">subside</span>.
+          </div>
+        </div>
+
+        <!-- Hindi Meaning Box -->
+        <div id="hi-box" style="width:100%; padding: 34px 40px; border-radius: 34px; background: rgba(52,211,153,0.12); border: 2px solid rgba(52,211,153,0.52);">
+          <div style="font-size:24px; font-weight:800; letter-spacing:0.22em; color:#FACC15; text-transform:uppercase; margin-bottom:14px;">HINDI TRANSLATION</div>
+          <div style="font-size:42px; line-height:1.3; font-weight:800; color:#D1FAE5;">
+            kam hona, dheema padna, shaant hona
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Abate ek verb hai, pronunciation uh-BATE. Meaning: to become less intense or subside, yaani kam hona, dheema padna, shaant hona."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("abate-scene-02", 14.98, function (tl, ctx) {
+      tl.from("#def-card", { scale: 0.92, opacity: 0, duration: 0.55, ease: "power2.out" }, 0.1);
+      tl.from("#def-icon", { y: -20, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.35);
+      tl.from("#en-box", { x: -30, opacity: 0, duration: 0.55, ease: "power2.out" }, 1.0);
+      tl.from("#hi-box", { x: 30, opacity: 0, duration: 0.55, ease: "power2.out" }, 2.2);
+      ctx.ambient.pulse(tl, "#desc-bars", 14.98, 0.94, 2.6);
+      ctx.ambient.pulse(tl, "#sound-bars", 14.98, 1.08, 1.8);
+      ctx.ambient.pulse(tl, ".abate-hero-badge", 14.98, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

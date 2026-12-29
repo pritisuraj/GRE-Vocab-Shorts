@@ -1,0 +1,58 @@
+{
+  "topic": "abate",
+  "audio": "abate.wav",
+  "duration": 108.79,
+  "fps": 30,
+  "frames": 3264,
+  "generatedAt": "2026-12-29T09:41:36.970Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 264
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 14.54,
+      "duration": 14.54
+    },
+    {
+      "index": 2,
+      "start": 14.54,
+      "end": 29.52,
+      "duration": 14.98
+    },
+    {
+      "index": 3,
+      "start": 29.52,
+      "end": 44.13,
+      "duration": 14.61
+    },
+    {
+      "index": 4,
+      "start": 44.13,
+      "end": 58.115,
+      "duration": 13.985
+    },
+    {
+      "index": 5,
+      "start": 58.115,
+      "end": 78.535,
+      "duration": 20.42
+    },
+    {
+      "index": 6,
+      "start": 78.535,
+      "end": 95.42,
+      "duration": 16.885
+    },
+    {
+      "index": 7,
+      "start": 95.42,
+      "end": 108.79,
+      "duration": 13.37
+    }
+  ]
+}

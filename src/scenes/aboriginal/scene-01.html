@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>aboriginal — Hook</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="1" data-duration="NaN" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#F97316" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
+        <circle cx="540" cy="740" r="590" stroke="#4ADE80" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="w-topbar">
+      <div class="w-hero-badge">
+        <div class="w-eyebrow">• VOCAB POWER •</div>
+        <div class="w-word">ABORIGINAL</div>
+      </div>
+    </div>
+
+    
+    <div class="hero-stage">
+      <div class="scene-card">
+        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+          
+    <defs>
+      <radialGradient id="aura" cx="50%" cy="44%" r="48%"><stop offset="0%" stop-color="#F97316" stop-opacity="0.36"/><stop offset="100%" stop-color="#1A0E09" stop-opacity="0"/></radialGradient>
+    </defs>
+    <circle id="hero-aura" cx="440" cy="320" r="285" fill="url(#aura)"/>
+    <g id="earth-rings" fill="none" stroke-dasharray="12 12">
+      <circle cx="440" cy="336" r="210" stroke="#F97316" stroke-width="4" stroke-opacity="0.6"/>
+      <circle cx="440" cy="336" r="158" stroke="#FACC15" stroke-width="3.5" stroke-opacity="0.55"/>
+    </g>
+    <circle cx="440" cy="336" r="106" fill="#F97316" opacity="0.9"/>
+    <path d="M440 434 L440 248 M440 318 C402 292 372 292 356 312 C384 328 414 330 440 318 M440 356 C478 330 508 330 524 350 C496 366 466 368 440 356" stroke="#1A0E09" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <line x1="440" y1="546" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
+    <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+        </svg>
+        <div id="co-main" class="callout-pill gold" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
+          FIRST NATIVES
+        </div>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Jo log kisi dharti par sabse pehle din se rehte aaye hon — unke liye word hai: aboriginal!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("aboriginal-scene-01", NaN, function (tl, ctx) {
+      
+      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
+      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.6);
+      ctx.ambient.pulse(tl, "#hero-aura", NaN, 1.09, 3.0);
+  
+      ctx.ambient.pulse(tl, ".w-hero-badge", NaN, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

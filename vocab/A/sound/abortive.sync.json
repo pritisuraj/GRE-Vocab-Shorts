@@ -1,0 +1,58 @@
+{
+  "topic": "abortive",
+  "audio": "abortive.wav",
+  "duration": 112.94,
+  "fps": 30,
+  "frames": 3388,
+  "generatedAt": "2026-12-29T10:40:15.180Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 287
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 14.17,
+      "duration": 14.17
+    },
+    {
+      "index": 2,
+      "start": 14.17,
+      "end": 32.56,
+      "duration": 18.39
+    },
+    {
+      "index": 3,
+      "start": 32.56,
+      "end": 47.32,
+      "duration": 14.76
+    },
+    {
+      "index": 4,
+      "start": 47.32,
+      "end": 64.74,
+      "duration": 17.42
+    },
+    {
+      "index": 5,
+      "start": 64.74,
+      "end": 84.22,
+      "duration": 19.48
+    },
+    {
+      "index": 6,
+      "start": 84.22,
+      "end": 99.26,
+      "duration": 15.04
+    },
+    {
+      "index": 7,
+      "start": 99.26,
+      "end": 112.94,
+      "duration": 13.68
+    }
+  ]
+}

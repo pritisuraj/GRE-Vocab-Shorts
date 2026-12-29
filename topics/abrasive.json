@@ -1,0 +1,133 @@
+{
+  "topic": "abrasive",
+  "letter": "A",
+  "title": "Abrasive",
+  "topicPill": "• VOCAB POWER • ABRASIVE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/əˈbreɪ.sɪv/",
+  "meaning": "Rough and able to rub away surfaces; or harsh and irritating in manner.",
+  "meaningHindi": "Khurdura, chubhne wala ya kadwa vyavahar",
+  "etymology": "Latin ab- (away) + radere (to scrape) → abras- + -ive → abrasive",
+  "mnemonic": "ABRADE (scrape) + -IVE = a rough surface OR rough personality that rubs people the wrong way",
+  "synonyms": ["harsh", "rough", "caustic", "grating"],
+  "antonyms": ["gentle", "smooth", "soothing", "polite"],
+  "exampleSentence": "His abrasive tone made teammates hesitate to share fresh ideas during meetings.",
+  "exampleHindi": "Unke kadwe aur chubhne wale lehze ki wajah se teammates meeting mein naye ideas dene se hichkichate the.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#130F0C",
+    "groundInner": "#261C15",
+    "surface": "#30231A",
+    "border": "rgba(251, 146, 60, 0.17)",
+    "grid": "rgba(251, 146, 60, 0.06)",
+    "ink": "#FFF7ED",
+    "muted": "#C9AD99",
+    "accent": "#FB923C",
+    "accent2": "#F43F5E",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#FB923C"
+  },
+  "audioPath": "vocab/A/sound/abrasive.wav",
+  "syncPath": "vocab/A/sound/abrasive.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABRASIVE",
+      "heroMode": "svg",
+      "visual": "Jagged glowing copper zigzag wave sparking against a smooth line, representing both rough texture and harsh tone.",
+      "text_devanagari": "कुछ लोगों की बातें सैंडपेपर की तरह चुभने वाली और कड़वी होती हैं, जैसे सुनते ही मन खराब हो जाए। किसी खुरदुरी चीज़ या ऐसे ही रूखे और चुभने वाले व्यवहार को कहते हैं, एब्रेसिव!",
+      "text_caption": "Sandpaper jaisi khurduri cheez ya chubhne wala kadwa vyavahar — word hai: abrasive!",
+      "callouts": [
+        { "label": "ROUGH & HARSH", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABRASIVE",
+      "heroMode": "svg",
+      "visual": "Word Card showing abrasive (adjective), /əˈbreɪ.sɪv/ (uh-BRAY-siv), English and Hindi meanings.",
+      "text_devanagari": "एब्रेसिव एक एडजेक्टिव है, और इसका सही उच्चारण है, अ-ब्रे-सिव। इसके दो मतलब हैं, पहला कोई खुरदुरी चीज़ जो सतह को घिस दे, और दूसरा ऐसा कड़वा या रूखा स्वभाव जो दूसरों को बुरा लगे और चुभे।",
+      "text_caption": "Abrasive ek adjective hai, uh-BRAY-siv. Meaning: rough surface OR harsh irritating tone — khurdura, chubhne wala.",
+      "callouts": [
+        { "label": "Adjective", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbreɪ.sɪv/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABRASIVE",
+      "heroMode": "svg",
+      "visual": "Split connection showing ABRADE (scrape) + -IVE leading to both sandpaper and harsh speech bubble.",
+      "text_devanagari": "इसे याद रखने की सबसे स्मार्ट ट्रिक सुनो। एब्रेसिव ठीक पिछले शब्द एब्रेड से ही बना है। जैसे एब्रेड का मतलब घिसना या रगड़ना है, वैसे ही जो व्यवहार आपके मूड को रगड़कर खराब कर दे, वो एब्रेसिव है।",
+      "text_caption": "Easy trick: ABRASIVE comes from ABRADE (scrape)! Jo vyavahar mood ko ragad kar kharab kare = abrasive.",
+      "callouts": [
+        { "label": "from ABRADE", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "rubs wrong way", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABRASIVE",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + radere (to scrape) → abras- + -ive → abrasive.",
+      "text_devanagari": "इसकी जड़ भी वही लैटिन जोड़ी है, ऐब यानी दूर, और राडेरे यानी खरोंचना। इससे बना एब्रास, और अंग्रेज़ी में जुड़ गया इव, यानी रगड़ने या चुभने वाला। वही रूट इरेज़ और रेज़र में भी दिखता है।",
+      "text_caption": "Latin ab- (away) + radere (to scrape) → abras- + -ive → English abrasive.",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "radere = scrape", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABRASIVE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (harsh, rough, caustic, grating) vs Antonyms (gentle, smooth, soothing, polite).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, हार्श, रफ, कॉस्टिक, और ग्रेटिंग, यानी कड़वा, रूखा और खुरदुरा। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, जेंटल, स्मूद, सूदिंग, और पोलाइट, जिनका मतलब होता है बहुत नरम, शांत, विनम्र और सुकून देने वाला।",
+      "text_caption": "Synonyms: harsh, rough, caustic, grating. Antonyms: gentle, smooth, soothing, polite.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Harsh / Rough", "desc": "harsh • rough • caustic • grating" },
+        { "badge": "ANTONYMS", "title": "Gentle / Smooth", "desc": "gentle • smooth • soothing • polite" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABRASIVE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abrasive with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। हिज़ एब्रेसिव टोन मेड टीममेट्स हेज़िटेट टू शेयर फ्रेश आइडियाज़ ड्यूरिंग मीटिंग्स। हिंदी में इसका मतलब है, उनके कड़वे और चुभने वाले लहज़े की वजह से टीममेट्स मीटिंग में नए आइडियाज़ देने से हिचकिचाते थे।",
+      "text_caption": "His abrasive tone made teammates hesitate to share fresh ideas during meetings. Kadwe lehze se hichkichate the.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABRASIVE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एब्रेसिव, याद रखो एब्रेड से, मतलब खुरदुरा, चुभने वाला या कड़वा व्यवहार। अब एक पल रुकिए और अपने दिमाग़ में एब्रेसिव शब्द का इस्तेमाल करके एक आसान सा वाक्य बनाइए।",
+      "text_caption": "Quick recap: abrasive — khurdura / kadwa lehza (from ABRADE). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abrasive (adj.)",
+        "meaning": "khurdura • chubhne wala vyavahar",
+        "mnemonic": "from ABRADE = rubs people the wrong way",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

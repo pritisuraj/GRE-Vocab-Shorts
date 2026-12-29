@@ -1,0 +1,58 @@
+{
+  "topic": "abrasive",
+  "audio": "abrasive.wav",
+  "duration": 119.79,
+  "fps": 30,
+  "frames": 3594,
+  "generatedAt": "2026-12-29T10:41:32.546Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 275
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 14.64,
+      "duration": 14.64
+    },
+    {
+      "index": 2,
+      "start": 14.64,
+      "end": 32.38,
+      "duration": 17.74
+    },
+    {
+      "index": 3,
+      "start": 32.38,
+      "end": 46.815,
+      "duration": 14.435
+    },
+    {
+      "index": 4,
+      "start": 46.815,
+      "end": 62.465,
+      "duration": 15.65
+    },
+    {
+      "index": 5,
+      "start": 62.465,
+      "end": 86.96,
+      "duration": 24.495
+    },
+    {
+      "index": 6,
+      "start": 86.96,
+      "end": 104.18,
+      "duration": 17.22
+    },
+    {
+      "index": 7,
+      "start": 104.18,
+      "end": 119.79,
+      "duration": 15.61
+    }
+  ]
+}

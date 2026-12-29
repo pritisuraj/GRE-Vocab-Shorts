@@ -1,0 +1,58 @@
+{
+  "topic": "aboriginal",
+  "audio": "aboriginal.wav",
+  "duration": 123.85,
+  "fps": 30,
+  "frames": 3716,
+  "generatedAt": "2026-12-29T10:39:31.853Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 282
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 17.46,
+      "duration": 17.46
+    },
+    {
+      "index": 2,
+      "start": 17.46,
+      "end": 34.42,
+      "duration": 16.96
+    },
+    {
+      "index": 3,
+      "start": 34.42,
+      "end": 52.74,
+      "duration": 18.32
+    },
+    {
+      "index": 4,
+      "start": 52.74,
+      "end": 69.6,
+      "duration": 16.86
+    },
+    {
+      "index": 5,
+      "start": 69.6,
+      "end": 89.17,
+      "duration": 19.57
+    },
+    {
+      "index": 6,
+      "start": 89.17,
+      "end": 107.55,
+      "duration": 18.38
+    },
+    {
+      "index": 7,
+      "start": 107.55,
+      "end": 123.85,
+      "duration": 16.3
+    }
+  ]
+}

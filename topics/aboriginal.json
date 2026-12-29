@@ -1,0 +1,133 @@
+{
+  "topic": "aboriginal",
+  "letter": "A",
+  "title": "Aboriginal",
+  "topicPill": "• VOCAB POWER • ABORIGINAL",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/ˌæb.əˈrɪdʒ.ɪ.nəl/",
+  "meaning": "Inhabiting or existing in a land from the earliest times; native or indigenous.",
+  "meaningHindi": "Mool niwasi, pracheen aur asli",
+  "etymology": "Latin ab- (from) + origine (the beginning) → ab origine (from the very start)",
+  "mnemonic": "AB (from) + ORIGINAL = the original people who lived in a land from the beginning",
+  "synonyms": ["indigenous", "native", "original", "first"],
+  "antonyms": ["foreign", "immigrant", "imported", "non-native"],
+  "exampleSentence": "The museum displays beautiful aboriginal art passed down for thousands of years.",
+  "exampleHindi": "Museum mein hazaron saalon se chali aa rahi khoobsurat mool niwasi kala rakhi hai.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#1A0E09",
+    "groundInner": "#2E1A11",
+    "surface": "#382116",
+    "border": "rgba(253, 186, 116, 0.17)",
+    "grid": "rgba(253, 186, 116, 0.06)",
+    "ink": "#FFF7ED",
+    "muted": "#C9AD9B",
+    "accent": "#F97316",
+    "accent2": "#4ADE80",
+    "active": "#FACC15",
+    "gold": "#FACC15",
+    "glow": "#F97316"
+  },
+  "audioPath": "vocab/A/sound/aboriginal.wav",
+  "syncPath": "vocab/A/sound/aboriginal.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABORIGINAL",
+      "heroMode": "svg",
+      "visual": "Glowing ochre sun rising behind ancient concentric earth circles and green leaves, symbolizing earliest native roots.",
+      "text_devanagari": "जो लोग किसी धरती पर सबसे पहले दिन से रहते आए हों, जिनकी संस्कृति और परंपराएँ हज़ारों साल पुरानी हों, उन्हें अंग्रेज़ी में क्या कहते हैं? ऐसे मूल निवासियों के लिए एकदम सटीक शब्द है, एबोरिजिनल!",
+      "text_caption": "Jo log kisi dharti par sabse pehle din se rehte aaye hon — unke liye word hai: aboriginal!",
+      "callouts": [
+        { "label": "FIRST NATIVES", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABORIGINAL",
+      "heroMode": "svg",
+      "visual": "Word Card showing aboriginal (adjective), /ˌæb.əˈrɪdʒ.ɪ.nəl/ (ab-uh-RIJ-i-nul), English and Hindi meanings.",
+      "text_devanagari": "एबोरिजिनल एक एडजेक्टिव है, और इसका सही उच्चारण है, ऐब-अ-रिज-इ-नल। इसका मतलब होता है जो किसी जगह पर सबसे शुरुआती समय से मौजूद हो या वहाँ का मूल निवासी हो। यह नाउन की तरह भी इस्तेमाल होता है।",
+      "text_caption": "Aboriginal ek adjective hai, ab-uh-RIJ-i-nul. Meaning: native from earliest times — mool niwasi.",
+      "callouts": [
+        { "label": "Adjective", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/ˌæb.əˈrɪdʒ.ɪ.nəl/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABORIGINAL",
+      "heroMode": "svg",
+      "visual": "Split blocks AB (from) + ORIGINAL pointing to a glowing root tree.",
+      "text_devanagari": "इसे याद रखने की दुनिया की सबसे आसान ट्रिक देखो। एबोरिजिनल में पूरा का पूरा शब्द ओरिजिनल छुपा हुआ है। ऐब यानी से, और ओरिजिनल यानी असली या शुरुआत से। जो किसी धरती के ओरिजिनल लोग हों, वही एबोरिजिनल हैं।",
+      "text_caption": "Easy trick: AB (from) + ORIGINAL! Kisi dharti ke original log hi aboriginal hote hain.",
+      "callouts": [
+        { "label": "AB = from", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "ORIGINAL", "color": "mint", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABORIGINAL",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (from) + origine (beginning) → ab origine → aboriginal.",
+      "text_devanagari": "इसकी जड़ें लैटिन के वाक्यांश ऐब ओरिजिन से आती हैं। ऐब यानी से, और ओरिजिन यानी शुरुआत या जन्म। मतलब बिल्कुल शुरुआत से। यही ओरिजिन रूट ओरिजिनल और ओरिजिनेट जैसे शब्दों में भी दिखाई देता है।",
+      "text_caption": "Latin ab origine (from the beginning) → English aboriginal. Same root as original!",
+      "callouts": [
+        { "label": "ab- = from", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "origine = start", "color": "mint", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABORIGINAL",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (indigenous, native, original, first) vs Antonyms (foreign, immigrant, imported, non-native).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, इंडिजिनस, नेटिव, ओरिजिनल, और फर्स्ट, यानी मूल और स्थानीय। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, फॉरेन, इमिग्रेंट, इम्पोर्टेड, और नॉन-नेटिव, जिनका मतलब होता है बाहर से आया हुआ या विदेशी।",
+      "text_caption": "Synonyms: indigenous, native, original, first. Antonyms: foreign, immigrant, imported, non-native.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Native Roots", "desc": "indigenous • native • original • first" },
+        { "badge": "ANTONYMS", "title": "From Abroad", "desc": "foreign • immigrant • imported • non-native" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABORIGINAL",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting aboriginal with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द म्यूज़ियम डिस्प्लेज़ ब्यूटीफुल एबोरिजिनल आर्ट पास्ड डाउन फॉर थाउजेंड्स ऑफ इयर्स। हिंदी में इसका मतलब है, संग्रहालय में हज़ारों सालों से पीढ़ी-दर-पीढ़ी चली आ रही सुंदर मूल निवासी कला प्रदर्शित है।",
+      "text_caption": "The museum displays beautiful aboriginal art passed down for thousands of years. Mool niwasi kala.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABORIGINAL",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एबोरिजिनल, याद रखो ऐब प्लस ओरिजिनल, मतलब किसी जगह के सबसे पुराने मूल निवासी या परंपराएँ। अब एक पल रुकिए और अपने दिमाग़ में एबोरिजिनल से जुड़ा एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: aboriginal — mool niwasi (AB + ORIGINAL). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "aboriginal (adj.)",
+        "meaning": "mool niwasi • pracheen aur asli",
+        "mnemonic": "AB + ORIGINAL = there from the start",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

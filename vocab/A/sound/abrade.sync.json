@@ -1,0 +1,58 @@
+{
+  "topic": "abrade",
+  "audio": "abrade.wav",
+  "duration": 109.2,
+  "fps": 30,
+  "frames": 3276,
+  "generatedAt": "2026-12-29T10:41:05.262Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 311
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 12.42,
+      "duration": 12.42
+    },
+    {
+      "index": 2,
+      "start": 12.42,
+      "end": 27.32,
+      "duration": 14.9
+    },
+    {
+      "index": 3,
+      "start": 27.32,
+      "end": 40.34,
+      "duration": 13.02
+    },
+    {
+      "index": 4,
+      "start": 40.34,
+      "end": 55.82,
+      "duration": 15.48
+    },
+    {
+      "index": 5,
+      "start": 55.82,
+      "end": 76.68,
+      "duration": 20.86
+    },
+    {
+      "index": 6,
+      "start": 76.68,
+      "end": 94.4,
+      "duration": 17.72
+    },
+    {
+      "index": 7,
+      "start": 94.4,
+      "end": 109.2,
+      "duration": 14.8
+    }
+  ]
+}

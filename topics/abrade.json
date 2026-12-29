@@ -1,0 +1,133 @@
+{
+  "topic": "abrade",
+  "letter": "A",
+  "title": "Abrade",
+  "topicPill": "• VOCAB POWER • ABRADE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əˈbreɪd/",
+  "meaning": "To scrape, rub, or wear away a surface by friction.",
+  "meaningHindi": "Ghis kar chhilna, ragad kar kam karna",
+  "etymology": "Latin ab- (away) + radere (to scrape) → abradere (to scrape off) → abrade",
+  "mnemonic": "A + BLADE / RUB = like a rough stone or blade scraping a surface smooth",
+  "synonyms": ["scrape", "scour", "chafe", "erode"],
+  "antonyms": ["smooth", "polish", "soothe", "coat"],
+  "exampleSentence": "Strong desert winds slowly abrade the soft sandstone rocks over time.",
+  "exampleHindi": "Tez registani hawayein samay ke saath naram chattanon ko ghis kar kam kar deti hain.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#16120C",
+    "groundInner": "#292014",
+    "surface": "#33281A",
+    "border": "rgba(253, 230, 138, 0.16)",
+    "grid": "rgba(253, 230, 138, 0.06)",
+    "ink": "#FFFBEB",
+    "muted": "#C9B89B",
+    "accent": "#D97706",
+    "accent2": "#38BDF8",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#D97706"
+  },
+  "audioPath": "vocab/A/sound/abrade.wav",
+  "syncPath": "vocab/A/sound/abrade.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABRADE",
+      "heroMode": "svg",
+      "visual": "Sandpaper block rubbing across a glowing amber rock surface, sending tiny friction dust particles floating away.",
+      "text_devanagari": "क्या आपने कभी सैंडपेपर से लकड़ी रगड़ी है, या देखा है कि तेज़ हवा और रेत कैसे चट्टानों को धीरे-धीरे घिस देती हैं? रगड़कर छीलने या घिसकर कम करने की इस क्रिया को कहते हैं, एब्रेड!",
+      "text_caption": "Ragadkar chheelna ya ghis kar kam kar dena — English mein word hai: abrade!",
+      "callouts": [
+        { "label": "WORN BY FRICTION", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABRADE",
+      "heroMode": "svg",
+      "visual": "Word Card showing abrade (verb), /əˈbreɪd/ (uh-BRAYD), English and Hindi meanings.",
+      "text_devanagari": "एब्रेड एक वर्ब है, और इसका सही उच्चारण है, अ-ब्रेड। इसका मतलब होता है लगातार रगड़ या घर्षण से किसी सतह को छीलना, खरोंचना या घिसकर ख़त्म करना। आसान हिंदी में, घिसना या रगड़कर परत उतार देना।",
+      "text_caption": "Abrade ek verb hai, uh-BRAYD. Meaning: scrape or wear away by friction — ghis kar chhilna.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "gold", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbreɪd/", "color": "cyan", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABRADE",
+      "heroMode": "svg",
+      "visual": "Split visual showing A + BLADE scraping tiny sparks off a wooden/rock block.",
+      "text_devanagari": "इसे याद रखने की बढ़िया ट्रिक देखो। एब्रेड की आवाज़ बिल्कुल ब्लेड जैसी लगती है। जैसे एक तेज़ ब्लेड या खुरदरा पत्थर किसी सतह की ऊपरी परत को छीलकर घिस देता है, बस वही एब्रेड करना है।",
+      "text_caption": "Easy trick: ABRADE sounds like A BLADE! Blade ya rough stone se ghis kar chhilna = abrade.",
+      "callouts": [
+        { "label": "sounds like BLADE", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "scrape off", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABRADE",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + radere (to scrape) → abradere → abrade.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा से जुड़ी हैं। ऐब यानी दूर, और राडेरे यानी खरोंचना या छीलना। मिलाकर बना एब्राडेरे, जिसका मतलब था घिसकर अलग कर देना। यही रूट इरेज़ और रेज़र जैसे जाने-पहचाने शब्दों में भी है।",
+      "text_caption": "Latin ab- (away) + radere (to scrape) → abradere → abrade. Same root as erase aur razor!",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "radere = scrape", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABRADE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (scrape, scour, chafe, erode) vs Antonyms (smooth, polish, soothe, coat).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, स्क्रैप, स्काउर, चेफ, और इरोड, यानी रगड़कर घिसना। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, स्मूद, पॉलिश, सूद, और कोट, जिनका मतलब होता है सतह को चिकना बनाना, चमकाना या सुरक्षित परत चढ़ाना।",
+      "text_caption": "Synonyms: scrape, scour, chafe, erode. Antonyms: smooth, polish, soothe, coat.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Scrape / Erode", "desc": "scrape • scour • chafe • erode" },
+        { "badge": "ANTONYMS", "title": "Smooth / Coat", "desc": "smooth • polish • soothe • coat" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABRADE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abrade with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। स्ट्रॉन्ग डेज़र्ट विंड्स स्लोली एब्रेड द सॉफ्ट सैंडस्टोन रॉक्स ओवर टाइम। हिंदी में इसका मतलब है, तेज़ रेगिस्तानी हवाएँ समय के साथ नरम बलुआ पत्थर की चट्टानों को धीरे-धीरे घिसकर कम कर देती हैं।",
+      "text_caption": "Strong desert winds slowly abrade the soft sandstone rocks over time. Hawayein chattanon ko ghis deti hain.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABRADE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एब्रेड, याद रखो ब्लेड जैसी रगड़, मतलब घर्षण से किसी चीज़ को घिसना या छीलना। अब एक पल रुकिए और अपने दिमाग़ में एब्रेड शब्द से जुड़ा एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abrade — ghis kar chhilna (like BLADE). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abrade (v.)",
+        "meaning": "ghis kar chhilna • ragad kar kam karna",
+        "mnemonic": "A + BLADE = scrape away by friction",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

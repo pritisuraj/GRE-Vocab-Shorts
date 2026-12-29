@@ -1,0 +1,133 @@
+{
+  "topic": "abortive",
+  "letter": "A",
+  "title": "Abortive",
+  "topicPill": "• VOCAB POWER • ABORTIVE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/əˈbɔːr.tɪv/",
+  "meaning": "Failing to produce the intended result; unsuccessful or cut short.",
+  "meaningHindi": "Asafal, adhoora reh jaane wala",
+  "etymology": "Latin ab- (away/amiss) + oriri (to rise, be born) → abortivus (failing to develop)",
+  "mnemonic": "ABORT + IVE = like clicking an ABORT button before a mission finishes",
+  "synonyms": ["failed", "unsuccessful", "futile", "fruitless"],
+  "antonyms": ["successful", "effective", "productive", "fruitful"],
+  "exampleSentence": "After an abortive attempt to cross the river, the team built a safer bridge.",
+  "exampleHindi": "Nadi paar karne ki asafal koshish ke baad team ne ek surakshit pul banaya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#190C0B",
+    "groundInner": "#2D1614",
+    "surface": "#381D1A",
+    "border": "rgba(251, 191, 36, 0.16)",
+    "grid": "rgba(251, 191, 36, 0.06)",
+    "ink": "#FFFBEB",
+    "muted": "#C9B0A6",
+    "accent": "#F59E0B",
+    "accent2": "#9CA3AF",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#F59E0B"
+  },
+  "audioPath": "vocab/A/sound/abortive.wav",
+  "syncPath": "vocab/A/sound/abortive.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABORTIVE",
+      "heroMode": "svg",
+      "visual": "Rocket trajectory / progress bar stalling at 40% with an amber ABORT badge lighting up.",
+      "text_devanagari": "आपने बहुत मेहनत से कोई मिशन या प्लान शुरू किया, लेकिन आधे रास्ते में ही वो नाकाम होकर रुक गया। किसी ऐसे प्रयास के लिए जो अपना नतीजा न दे पाए, अंग्रेज़ी में शब्द है, एबॉर्टिव!",
+      "text_caption": "Badi mehnat se shuru kiya par aadhe raaste mein fail ho gaya — word hai: abortive!",
+      "callouts": [
+        { "label": "STOPPED SHORT", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABORTIVE",
+      "heroMode": "svg",
+      "visual": "Word Card showing abortive (adjective), /əˈbɔːr.tɪv/ (uh-BOR-tiv), English and Hindi meanings.",
+      "text_devanagari": "एबॉर्टिव एक एडजेक्टिव है, और इसका सही उच्चारण है, अ-बोर-टिव। इसका मतलब होता है जो कोशिश अपने मक़सद तक न पहुँच सके, यानी पूरी तरह असफल या निष्फल हो जाए। आसान हिंदी में, अधूरा या नाकाम प्रयास।",
+      "text_caption": "Abortive ek adjective hai, uh-BOR-tiv. Meaning: failing to produce a result — asafal, nishfal.",
+      "callouts": [
+        { "label": "Adjective", "color": "gold", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbɔːr.tɪv/", "color": "coral", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABORTIVE",
+      "heroMode": "svg",
+      "visual": "Split blocks ABORT + IVE with a mission control ABORT button icon.",
+      "text_devanagari": "इसे याद रखने की सीधी-सादी ट्रिक सुनो। एबॉर्टिव में साफ दिखता है शब्द एबॉर्ट, जैसे कंप्यूटर या रॉकेट मिशन में एबॉर्ट बटन दबाकर बीच में ही रोक देना। तो जो कोशिश बीच में ही बंद हो जाए, वो एबॉर्टिव है।",
+      "text_caption": "Easy trick: ABORT button! Mission ko beech mein hi abort karke rok dena = abortive.",
+      "callouts": [
+        { "label": "ABORT button", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "incomplete", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABORTIVE",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away/wrongly) + oriri (to arise) → abortivus → abortive.",
+      "text_devanagari": "इसकी जड़ें लैटिन के दो शब्दों में हैं। ऐब यानी दूर या ग़लत दिशा में, और ओरिरी यानी उठना या पैदा होना। मिलाकर बना एबॉर्टिवस, जिसका मतलब था जो चीज़ ठीक से आगे न बढ़ सके और अधूरी रह जाए।",
+      "text_caption": "Latin ab- (amiss) + oriri (to arise) → abortivus → English abortive.",
+      "callouts": [
+        { "label": "ab- = amiss", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "oriri = arise", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABORTIVE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (failed, unsuccessful, futile, fruitless) vs Antonyms (successful, effective, productive, fruitful).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, फेल्ड, अनसक्सेसफुल, फ्यूटाइल, और फ्रूटलेस, यानी बेकार या असफल। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, सक्सेसफुल, इफेक्टिव, प्रोडक्टिव, और फ्रूटफुल, जिनका मतलब होता है कामयाब, असरदार और बढ़िया नतीजा देने वाला।",
+      "text_caption": "Synonyms: failed, unsuccessful, futile, fruitless. Antonyms: successful, effective, productive, fruitful.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Unsuccessful", "desc": "failed • unsuccessful • futile • fruitless" },
+        { "badge": "ANTONYMS", "title": "Effective", "desc": "successful • effective • productive • fruitful" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABORTIVE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abortive with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। आफ्टर एन एबॉर्टिव अटेम्प्ट टू क्रॉस द रिवर, द टीम बिल्ट अ सेफर ब्रिज। हिंदी में इसका मतलब है, नदी पार करने की एक असफल कोशिश के बाद टीम ने एक ज़्यादा सुरक्षित पुल बनाया।",
+      "text_caption": "After an abortive attempt to cross the river, the team built a safer bridge. Asafal koshish ke baad pul banaya.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABORTIVE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एबॉर्टिव, याद रखो एबॉर्ट बटन, मतलब ऐसी कोशिश जो अधूरी रह जाए या असफल हो जाए। अब एक पल रुकिए और अपने दिमाग़ में एबॉर्टिव शब्द से जुड़ा एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abortive — asafal / adhoora (ABORT button). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abortive (adj.)",
+        "meaning": "asafal • adhoora reh jaane wala",
+        "mnemonic": "ABORT button = cut short before success",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

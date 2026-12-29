@@ -24,6 +24,26 @@ Live tracker for all vocabulary words in `D:\GRE-Vocab-Shorts\`.
 | abortive | A | ✅ `topics/abortive.json` | ✅ `vocab/A/sound/abortive.wav` | ✅ `vocab/A/sound/abortive.sync.json` | ✅ 7 scenes (`src/scenes/abortive/`) | ✅ `7a8553f` |
 | abrade | A | ✅ `topics/abrade.json` | ✅ `vocab/A/sound/abrade.wav` | ✅ `vocab/A/sound/abrade.sync.json` | ✅ 7 scenes (`src/scenes/abrade/`) | ✅ `7a8553f` |
 | abrasive | A | ✅ `topics/abrasive.json` | ✅ `vocab/A/sound/abrasive.wav` | ✅ `vocab/A/sound/abrasive.sync.json` | ✅ 7 scenes (`src/scenes/abrasive/`) | ✅ `7a8553f` |
+| abridge | A | ✅ `topics/abridge.json` | ✅ `vocab/A/sound/abridge.wav` | ✅ `vocab/A/sound/abridge.sync.json` | ✅ 7 scenes (`src/scenes/abridge/`) | ✅ `312eb7c` |
+| abrogate | A | ✅ `topics/abrogate.json` | ✅ `vocab/A/sound/abrogate.wav` | ✅ `vocab/A/sound/abrogate.sync.json` | ✅ 7 scenes (`src/scenes/abrogate/`) | ✅ `312eb7c` |
+| abscond | A | ✅ `topics/abscond.json` | ✅ `vocab/A/sound/abscond.wav` | ✅ `vocab/A/sound/abscond.sync.json` | ✅ 7 scenes (`src/scenes/abscond/`) | ✅ `312eb7c` |
+| absolute | A | ✅ `topics/absolute.json` | ✅ `vocab/A/sound/absolute.wav` | ✅ `vocab/A/sound/absolute.sync.json` | ✅ 7 scenes (`src/scenes/absolute/`) | ✅ `312eb7c` |
+| absolve | A | ✅ `topics/absolve.json` | ✅ `vocab/A/sound/absolve.wav` | ✅ `vocab/A/sound/absolve.sync.json` | ✅ 7 scenes (`src/scenes/absolve/`) | ✅ `312eb7c` |
+| absorb | A | ✅ `topics/absorb.json` | ✅ `vocab/A/sound/absorb.wav` | ✅ `vocab/A/sound/absorb.sync.json` | ✅ 7 scenes (`src/scenes/absorb/`) | ✅ `312eb7c` |
+| abstain | A | ✅ `topics/abstain.json` | ✅ `vocab/A/sound/abstain.wav` | ✅ `vocab/A/sound/abstain.sync.json` | ✅ 7 scenes (`src/scenes/abstain/`) | ✅ `312eb7c` |
+| abstemious | A | ✅ `topics/abstemious.json` | ✅ `vocab/A/sound/abstemious.wav` | ✅ `vocab/A/sound/abstemious.sync.json` | ✅ 7 scenes (`src/scenes/abstemious/`) | ✅ `312eb7c` |
+| abstinence | A | ✅ `topics/abstinence.json` | ✅ `vocab/A/sound/abstinence.wav` | ✅ `vocab/A/sound/abstinence.sync.json` | ✅ 7 scenes (`src/scenes/abstinence/`) | ✅ `312eb7c` |
+| abstract | A | ✅ `topics/abstract.json` | ✅ `vocab/A/sound/abstract.wav` | ✅ `vocab/A/sound/abstract.sync.json` | ✅ 7 scenes (`src/scenes/abstract/`) | ✅ `312eb7c` |
+| abstruse | A | ✅ `topics/abstruse.json` | ✅ `vocab/A/sound/abstruse.wav` | ✅ `vocab/A/sound/abstruse.sync.json` | ✅ 7 scenes (`src/scenes/abstruse/`) | ✅ `312eb7c` |
+| abundant | A | ✅ `topics/abundant.json` | ✅ `vocab/A/sound/abundant.wav` | ✅ `vocab/A/sound/abundant.sync.json` | ✅ 7 scenes (`src/scenes/abundant/`) | ✅ `312eb7c` |
+| abusive | A | ✅ `topics/abusive.json` | ✅ `vocab/A/sound/abusive.wav` | ✅ `vocab/A/sound/abusive.sync.json` | ✅ 7 scenes (`src/scenes/abusive/`) | ✅ `312eb7c` |
+| abut | A | ✅ `topics/abut.json` | ✅ `vocab/A/sound/abut.wav` | ✅ `vocab/A/sound/abut.sync.json` | ✅ 7 scenes (`src/scenes/abut/`) | ✅ `312eb7c` |
+| abysmal | A | ✅ `topics/abysmal.json` | ✅ `vocab/A/sound/abysmal.wav` | ✅ `vocab/A/sound/abysmal.sync.json` | ✅ 7 scenes (`src/scenes/abysmal/`) | ✅ `312eb7c` |
+| abyss | A | ✅ `topics/abyss.json` | ✅ `vocab/A/sound/abyss.wav` | ✅ `vocab/A/sound/abyss.sync.json` | ✅ 7 scenes (`src/scenes/abyss/`) | ✅ `312eb7c` |
+| academic | A | ✅ `topics/academic.json` | ✅ `vocab/A/sound/academic.wav` | ✅ `vocab/A/sound/academic.sync.json` | ✅ 7 scenes (`src/scenes/academic/`) | ✅ `312eb7c` |
+| accede | A | ✅ `topics/accede.json` | ✅ `vocab/A/sound/accede.wav` | ✅ `vocab/A/sound/accede.sync.json` | ✅ 7 scenes (`src/scenes/accede/`) | ✅ `312eb7c` |
+| accelerate | A | ✅ `topics/accelerate.json` | ✅ `vocab/A/sound/accelerate.wav` | ✅ `vocab/A/sound/accelerate.sync.json` | ✅ 7 scenes (`src/scenes/accelerate/`) | ✅ `312eb7c` |
+| accentuate | A | ✅ `topics/accentuate.json` | ✅ `vocab/A/sound/accentuate.wav` | ✅ `vocab/A/sound/accentuate.sync.json` | ✅ 7 scenes (`src/scenes/accentuate/`) | ✅ `312eb7c` |
 
 ## Locked Batch Rules
 - Keep all rules from `style-guide.md`: zero `"GRE"` mention, zero social CTAs, minimum 90s (~210–250 Devanagari words), SVG-only (`heroMode: "svg"`), top-centered `• VOCAB POWER •` / glowing word badge, zero scene counters, audio in `vocab/<LETTER>/sound/`.

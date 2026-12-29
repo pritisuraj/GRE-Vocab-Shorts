@@ -1,0 +1,58 @@
+{
+  "topic": "abash",
+  "audio": "abash.wav",
+  "duration": 113.21,
+  "fps": 30,
+  "frames": 3396,
+  "generatedAt": "2026-12-29T08:36:16.004Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 260
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 12.79,
+      "duration": 12.79
+    },
+    {
+      "index": 2,
+      "start": 12.79,
+      "end": 31.86,
+      "duration": 19.07
+    },
+    {
+      "index": 3,
+      "start": 31.86,
+      "end": 47.52,
+      "duration": 15.66
+    },
+    {
+      "index": 4,
+      "start": 47.52,
+      "end": 61.69,
+      "duration": 14.17
+    },
+    {
+      "index": 5,
+      "start": 61.69,
+      "end": 82.86,
+      "duration": 21.17
+    },
+    {
+      "index": 6,
+      "start": 82.86,
+      "end": 98,
+      "duration": 15.14
+    },
+    {
+      "index": 7,
+      "start": 98,
+      "end": 113.21,
+      "duration": 15.21
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>abash — Hook</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="1" data-duration="12.79" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#FF8A5B" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.44" />
+        <circle cx="540" cy="740" r="390" stroke="#FFF8F0" stroke-width="1.1" opacity="0.18" />
+        <circle cx="540" cy="740" r="590" stroke="#67E8F9" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.3" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="abash-topbar">
+      <div class="abash-hero-badge">
+        <div class="abash-eyebrow">• VOCAB POWER •</div>
+        <div class="abash-word">ABASH</div>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="scene-card">
+        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+          <defs>
+            <radialGradient id="blushAura" cx="44%" cy="46%" r="42%">
+              <stop offset="0%" stop-color="#FF8A5B" stop-opacity="0.44" />
+              <stop offset="48%" stop-color="#FBBF24" stop-opacity="0.18" />
+              <stop offset="100%" stop-color="#110E24" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="cheekGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FF7A59" stop-opacity="0.95" />
+              <stop offset="65%" stop-color="#F59E0B" stop-opacity="0.5" />
+              <stop offset="100%" stop-color="#FF8A5B" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="ringGrad" x1="180" y1="500" x2="540" y2="140" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#67E8F9" />
+              <stop offset="42%" stop-color="#FBBF24" />
+              <stop offset="100%" stop-color="#FF6B4A" />
+            </linearGradient>
+            <linearGradient id="mercuryGrad" x1="0" y1="324" x2="0" y2="54" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#5EEAD4" />
+              <stop offset="35%" stop-color="#FBBF24" />
+              <stop offset="100%" stop-color="#FF6B4A" />
+            </linearGradient>
+          </defs>
+
+          <circle id="blush-aura" cx="378" cy="346" r="280" fill="url(#blushAura)" />
+
+          <!-- Outer dashed heat shockwave rings -->
+          <g id="shock-rings">
+            <circle cx="378" cy="346" r="228" stroke="#67E8F9" stroke-opacity="0.3" stroke-width="2.5" stroke-dasharray="10 14" />
+            <circle cx="378" cy="346" r="192" stroke="#FBBF24" stroke-opacity="0.38" stroke-width="3" stroke-dasharray="14 10" />
+          </g>
+
+          <!-- Rising heat arc -->
+          <circle cx="378" cy="346" r="168" stroke="rgba(255,248,240,0.12)" stroke-width="18" />
+          <path id="heat-arc" d="M242 446 A168 168 0 1 1 536 286" stroke="url(#ringGrad)" stroke-width="18" stroke-linecap="round" fill="none" />
+
+          <!-- Stylized embarrassed face -->
+          <g id="blush-face">
+            <circle cx="378" cy="346" r="128" fill="#20183D" stroke="#FED7AA" stroke-width="5" />
+            <ellipse class="cheek-glow" cx="310" cy="370" rx="38" ry="26" fill="url(#cheekGlow)" />
+            <ellipse class="cheek-glow" cx="446" cy="370" rx="38" ry="26" fill="url(#cheekGlow)" />
+            <g stroke="#FFF8F0" stroke-opacity="0.58" stroke-width="3.5" stroke-linecap="round">
+              <line x1="292" y1="376" x2="302" y2="362" />
+              <line x1="308" y1="376" x2="318" y2="362" />
+              <line x1="324" y1="376" x2="334" y2="362" />
+              <line x1="428" y1="376" x2="438" y2="362" />
+              <line x1="444" y1="376" x2="454" y2="362" />
+              <line x1="460" y1="376" x2="470" y2="362" />
+            </g>
+            <path d="M306 294 Q326 284 344 300" stroke="#FED7AA" stroke-width="5" stroke-linecap="round" fill="none" />
+            <path d="M450 294 Q430 284 412 300" stroke="#FED7AA" stroke-width="5" stroke-linecap="round" fill="none" />
+            <circle cx="328" cy="332" r="12" fill="#FFF8F0" />
+            <circle cx="332" cy="334" r="6" fill="#110E24" />
+            <circle cx="428" cy="332" r="12" fill="#FFF8F0" />
+            <circle cx="432" cy="334" r="6" fill="#110E24" />
+            <path d="M346 412 Q362 400 378 412 T410 412" stroke="#FED7AA" stroke-width="6" stroke-linecap="round" fill="none" />
+          </g>
+
+          <!-- Cool cyan sweat drop -->
+          <path id="sweat-drop" d="M474 256 C462 282 458 296 474 304 C490 296 486 282 474 256 Z" fill="#67E8F9" stroke="#CFFAFE" stroke-width="2.5" />
+
+          <!-- Heatburst shockwave rays -->
+          <g id="heat-burst" stroke="#FF8A5B" stroke-width="6" stroke-linecap="round">
+            <line x1="216" y1="206" x2="184" y2="174" />
+            <line x1="176" y1="272" x2="136" y2="260" />
+            <line x1="540" y1="200" x2="572" y2="168" />
+            <line x1="378" y1="148" x2="378" y2="106" />
+          </g>
+          <g id="heat-waves" stroke="#FBBF24" stroke-width="4.5" stroke-linecap="round" fill="none" opacity="0.88">
+            <path d="M292 160 Q282 144 294 128" />
+            <path d="M458 160 Q468 144 456 128" />
+          </g>
+
+          <!-- Right-side Embarrassment Thermometer -->
+          <g transform="translate(656, 138)">
+            <rect x="20" y="0" width="56" height="330" rx="28" fill="#181230" stroke="#FED7AA" stroke-opacity="0.72" stroke-width="4.5" />
+            <circle cx="48" cy="348" r="54" fill="#181230" stroke="#FED7AA" stroke-opacity="0.72" stroke-width="4.5" />
+            <rect id="mercury-fill" x="33" y="54" width="30" height="270" rx="15" fill="url(#mercuryGrad)" style="transform-origin: 48px 324px;" />
+            <circle cx="48" cy="348" r="38" fill="#5EEAD4" />
+            <circle cx="48" cy="348" r="24" fill="#FBBF24" opacity="0.48" />
+            <line x1="38" y1="30" x2="38" y2="150" stroke="#FFF8F0" stroke-opacity="0.32" stroke-width="5" stroke-linecap="round" />
+            <g stroke="#B2A8D1" stroke-width="3.5" stroke-linecap="round">
+              <line x1="88" y1="68" x2="112" y2="68" stroke="#FF8A5B" />
+              <line x1="88" y1="128" x2="106" y2="128" />
+              <line x1="88" y1="188" x2="112" y2="188" stroke="#FBBF24" />
+              <line x1="88" y1="248" x2="106" y2="248" />
+            </g>
+            <text x="122" y="77" fill="#FF8A5B" font-size="26" font-weight="900">HOT</text>
+            <text x="122" y="197" fill="#FBBF24" font-size="24" font-weight="800">BLUSH</text>
+            <text x="48" y="446" text-anchor="middle" fill="#67E8F9" font-size="24" font-weight="800" letter-spacing="1.5">FACE HEAT</text>
+          </g>
+
+          <!-- Cyan spectator eyes ("everyone stares") -->
+          <g id="stare-eyes" opacity="0.82" stroke="#67E8F9" stroke-width="3.5" fill="#181230">
+            <path d="M98 418 Q128 390 158 418 Q128 446 98 418 Z" />
+            <circle cx="128" cy="418" r="8" fill="#67E8F9" />
+            <path d="M116 506 Q142 482 168 506 Q142 530 116 506 Z" />
+            <circle cx="142" cy="506" r="7" fill="#67E8F9" />
+          </g>
+
+          <!-- Leader line down to callout pill -->
+          <line id="leader-down" x1="440" y1="518" x2="440" y2="634" stroke="#FF8A5B" stroke-width="4" stroke-dasharray="10 10" />
+          <circle cx="440" cy="634" r="7" fill="#FACC15" />
+        </svg>
+
+        <div id="co-shy" class="callout-pill coral" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
+          SHY / EMBARRASSED
+        </div>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Kya kabhi galti par sabki nazrein aap par tik jayein aur chehra laal ho jaye? Word hai: abash!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("abash-scene-01", 12.79, function (tl, ctx) {
+      tl.from(".abash-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
+      tl.from("#blush-face", { scale: 0.85, opacity: 0, duration: 0.6, ease: "back.out(1.6)", transformOrigin: "378px 346px" }, 0.25);
+      tl.from("#stare-eyes", { x: -24, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.7);
+      tl.from("#mercury-fill", { scaleY: 0.12, duration: 2.2, ease: "power2.out", transformOrigin: "48px 324px" }, 0.6);
+      tl.from("#heat-burst", { scale: 0.7, opacity: 0, duration: 0.45, ease: "back.out(1.8)", transformOrigin: "378px 300px" }, 1.5);
+      tl.from("#co-shy", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.7);
+      ctx.ambient.pulse(tl, ".cheek-glow", 12.79, 1.18, 2.0);
+      ctx.ambient.float(tl, "#sweat-drop", 12.79, 10, 2.4);
+      ctx.ambient.float(tl, "#heat-waves", 12.79, -10, 2.2);
+      ctx.ambient.rotate(tl, "#shock-rings", 12.79, 28);
+      ctx.ambient.pulse(tl, "#blush-aura", 12.79, 1.09, 3.0);
+      ctx.ambient.pulse(tl, ".abash-hero-badge", 12.79, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

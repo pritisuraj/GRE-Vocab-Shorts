@@ -1,0 +1,145 @@
+{
+  "topic": "abbreviate",
+  "letter": "A",
+  "title": "Abbreviate",
+  "topicPill": "• VOCAB POWER • ABBREVIATE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əˈbriː.vi.eɪt/",
+  "meaning": "To shorten a word, phrase, or text while keeping its meaning.",
+  "meaningHindi": "Chhota karna, sankshep mein likhna",
+  "etymology": "Latin ad- (to) + brevis (short, like brief / brevity) → abbreviare → English abbreviate (to make short)",
+  "mnemonic": "A + BRIEF (Brev) = making a long word or speech brief is to abbreviate it",
+  "synonyms": ["shorten", "condense", "truncate", "abridge"],
+  "antonyms": ["expand", "lengthen", "extend", "elongate"],
+  "exampleSentence": "We often abbreviate 'Information Technology' to 'IT' in daily notes.",
+  "exampleHindi": "Hum rozana ke notes mein aksar 'Information Technology' ko chhota karke 'IT' likhte hain.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#081410",
+    "groundInner": "#102820",
+    "surface": "#153329",
+    "border": "rgba(216, 250, 232, 0.16)",
+    "grid": "rgba(216, 250, 232, 0.07)",
+    "ink": "#F2FFF8",
+    "muted": "#8FB8A5",
+    "accent": "#4ADE80",
+    "accent2": "#FBBF24",
+    "active": "#A3E635",
+    "gold": "#FACC15",
+    "glow": "#4ADE80"
+  },
+  "audioPath": "vocab/A/sound/abbreviate.mp3",
+  "syncPath": "vocab/A/sound/abbreviate.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABBREVIATE",
+      "heroMode": "svg",
+      "visual": "Top-centered glowing ABBREVIATE badge + central SVG showing a long glowing word bar (INFORMATION / DOCTOR) being crisply snipped and compressed by animated vector scissors into a short badge (INFO / DR.) with a SHORTENED callout pill.",
+      "text_devanagari": "क्या आपने कभी सोचा है कि हम पूरा डॉक्टर लिखने के बजाय डीआर डॉट, मिस्टर के लिए एमआर डॉट, या ईटीसी डॉट क्यों लिखते हैं? अंग्रेज़ी में इस स्मार्ट तरीके को कहते हैं, एब्रीविएट!",
+      "text_caption": "Hum Doctor ko Dr., Mister ko Mr., ya etc. kyun likhte hain? English mein ise kehte hain: abbreviate!",
+      "callouts": [
+        { "label": "SHORTENED", "color": "mint", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABBREVIATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABBREVIATE badge + vector Word Card showing abbreviate (verb), pronunciation /əˈbriː.vi.eɪt/ (uh-BREE-vee-ayt), English meaning (to shorten a word, phrase, or text while keeping its meaning), and Hindi translation (chhota karna, sankshep mein likhna) with a compression-arrow icon.",
+      "text_devanagari": "एब्रीविएट एक वर्ब है, सही उच्चारण है अ-ब्री-वी-एट। इसका मतलब है किसी लंबे शब्द, वाक्य या टेक्स्ट को छोटा करना, लेकिन उसका असली अर्थ बनाए रखना। आसान हिंदी में कहें तो, संक्षेप में लिखना।",
+      "text_caption": "Abbreviate ek verb hai, uh-BREE-vee-ayt. Meaning: shorten without losing meaning — chhota karna, sankshep mein likhna.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "mint", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbriː.vi.eɪt/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABBREVIATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABBREVIATE badge + split vector blocks A + BRIEF (Brev) compressing a long glowing speech bar down into a crisp compact pill.",
+      "text_devanagari": "इसे याद रखने की आसान ट्रिक सुनो। एब्रीविएट में एक शब्द छुपा है, ब्रीफ़! ब्रीफ़ का मतलब होता है छोटा। किसी भी लंबी बात या शब्द को ब्रीफ़ बना देना ही एब्रीविएट करना है।",
+      "text_caption": "Easy trick: Abbreviate sounds like BRIEF (short). Kisi lambe word ko brief banana hi abbreviate hai!",
+      "callouts": [
+        { "label": "A + BRIEF", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "Brev = short", "color": "mint", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABBREVIATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABBREVIATE badge + animated SVG root flow diagram: Latin ad- (to) + brevis (short, like brief / brevity) → abbreviare → English abbreviate (to make short).",
+      "text_devanagari": "अब इसकी जड़ों को समझते हैं। यह लैटिन के एड यानी की ओर, और ब्रेविस यानी छोटा, से बना है। इससे आया एब्रीवियारे, और फिर अंग्रेज़ी शब्द एब्रीविएट। यही रूट ब्रीफ़ और ब्रेविटी में भी है।",
+      "text_caption": "Latin ad- (to) + brevis (short) → abbreviare → English abbreviate. Same root as brief aur brevity!",
+      "callouts": [
+        { "label": "ad- = to", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "brevis = short", "color": "mint", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABBREVIATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABBREVIATE badge + side-by-side .compare-grid cards: Synonyms (compressing/shortening tone: shorten, condense, truncate, abridge) vs Antonyms (expanding/lengthening tone: expand, lengthen, extend, elongate).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, शॉर्टन, कंडेन्स, ट्रंकेट, और एब्रिज, जिनका मतलब है छोटा करना। वहीं इसके उल्टे एंटोनिम्स हैं, एक्सपैंड, लेंथन, एक्सटेंड, और एलॉन्गेट, यानी किसी चीज़ को फैलाना या लंबा करना।",
+      "text_caption": "Synonyms: shorten, condense, truncate, abridge. Antonyms: expand, lengthen, extend, elongate.",
+      "compareCards": [
+        {
+          "badge": "SYNONYMS →←",
+          "title": "Compress / Shorten",
+          "desc": "shorten • condense • truncate • abridge"
+        },
+        {
+          "badge": "ANTONYMS ←→",
+          "title": "Expand / Lengthen",
+          "desc": "expand • lengthen • extend • elongate"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABBREVIATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABBREVIATE badge + framed sentence card with glowing abbreviate highlight + circular yellow loupe pointing to abbreviate: \"We often abbreviate 'Information Technology' to 'IT' in daily notes.\" + Hindi translation.",
+      "text_devanagari": "इसे एक असली वाक्य में देखो। वी ऑफ़न एब्रीविएट इन्फॉर्मेशन टेक्नोलॉजी टू आईटी इन डेली नोट्स। यानी हम रोज़ाना के नोट्स में अक्सर इन्फॉर्मेशन टेक्नोलॉजी को छोटा करके आईटी लिखते हैं।",
+      "text_caption": "We often abbreviate 'Information Technology' to 'IT' in daily notes. Aksar chhota karke 'IT' likhte hain.",
+      "loupe": {
+        "enabled": true,
+        "label": "zoom karke dekho",
+        "target": [540, 820]
+      }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABBREVIATE",
+      "heroMode": "svg",
+      "visual": "Top-centered ABBREVIATE badge + clean Quick Recap / Self-Check card (abbreviate + meaning + BRIEF hook + 'Ab apne dimaag mein iska ek sentence banao'). Zero social CTAs.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एब्रीविएट, याद रखो ब्रीफ़, मतलब किसी लंबे शब्द को छोटा करके संक्षेप में लिखना। अब एक पल रुकिए, और अपने दिमाग़ में इसका एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abbreviate, yaad rakho BRIEF — chhota karna. Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abbreviate (v.)",
+        "meaning": "chhota karna • sankshep mein likhna",
+        "mnemonic": "A + BRIEF (Brev) = make it short",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>abbreviate — Mnemonic</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="3" data-duration="13.32" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#FACC15" stroke-width="1.4" stroke-dasharray="10 16" opacity="0.34" />
+        <circle cx="540" cy="740" r="590" stroke="#4ADE80" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.3" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="abbrev-topbar">
+      <div class="abbrev-hero-badge">
+        <div class="abbrev-eyebrow">• VOCAB POWER •</div>
+        <div class="abbrev-word">ABBREVIATE</div>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="scene-card">
+        <svg viewBox="0 0 880 760" width="880" height="760" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="440" y="66" text-anchor="middle" fill="#FACC15" font-size="28" font-weight="800" letter-spacing="4">• MEMORY TRICK •</text>
+
+          <!-- Split word blocks: A + BRIEF (Brev) -->
+          <g id="block-a" transform="translate(106, 120)">
+            <rect width="170" height="148" rx="30" fill="#102820" stroke="#FACC15" stroke-width="4" />
+            <text x="85" y="96" text-anchor="middle" fill="#FEF08A" font-size="78" font-weight="900">A</text>
+          </g>
+
+          <g id="plus-sign" transform="translate(306, 168)">
+            <text x="26" y="44" text-anchor="middle" fill="#4ADE80" font-size="68" font-weight="900">+</text>
+          </g>
+
+          <g id="block-brief" transform="translate(384, 120)">
+            <rect width="388" height="148" rx="30" fill="rgba(74,222,128,0.16)" stroke="#4ADE80" stroke-width="4" />
+            <text x="194" y="88" text-anchor="middle" fill="#DCFCE7" font-size="70" font-weight="900" letter-spacing="4">BRIEF</text>
+            <text x="194" y="128" text-anchor="middle" fill="#8FB8A5" font-size="24" font-weight="700">(sounds like “brev” = short)</text>
+          </g>
+
+          <!-- Speech bar compressing box -->
+          <g transform="translate(110, 326)">
+            <rect x="0" y="0" width="660" height="310" rx="36" fill="#0B1D17" stroke="rgba(74,222,128,0.4)" stroke-width="3" />
+            <text x="330" y="48" text-anchor="middle" fill="#CBE8DA" font-size="26" font-weight="800" letter-spacing="2">LONG WORD / SPEECH → COMPACT PILL</text>
+
+            <!-- Long bar track -->
+            <rect x="74" y="102" width="512" height="58" rx="29" fill="#081410" stroke="rgba(216,250,232,0.2)" stroke-width="2.5" />
+            <!-- Compressing fill -->
+            <rect id="compress-bar" x="82" y="110" width="496" height="42" rx="21" fill="#4ADE80" style="transform-origin: 330px 131px;" />
+
+            <!-- Arrows inward -->
+            <g id="inward-arrows" transform="translate(330, 224)">
+              <path d="M-190 0 L-120 0 M-138 -14 L-118 0 L-138 14" stroke="#FACC15" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+              <text x="0" y="10" text-anchor="middle" fill="#DCFCE7" font-size="32" font-weight="900">BRIEF = SHORT</text>
+              <path d="M190 0 L120 0 M138 -14 L118 0 L138 14" stroke="#FACC15" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+            </g>
+          </g>
+        </svg>
+
+        <div id="co-hook" class="callout-pill mint" style="bottom: 44px; left: 50%; transform: translateX(-50%);">
+          Brev = short
+        </div>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Easy trick: Abbreviate sounds like BRIEF (short). Kisi lambe word ko brief banana hi abbreviate hai!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("abbreviate-scene-03", 13.32, function (tl, ctx) {
+      tl.from("#block-a", { x: -40, opacity: 0, duration: 0.5, ease: "back.out(1.6)" }, 0.3);
+      tl.from("#plus-sign", { scale: 0, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 0.65);
+      tl.from("#block-brief", { x: 40, opacity: 0, duration: 0.5, ease: "back.out(1.6)" }, 0.85);
+      tl.fromTo("#compress-bar", { scaleX: 1 }, { scaleX: 0.3, duration: 4.0, ease: "power2.inOut" }, 1.5);
+      tl.from("#co-hook", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 2.1);
+      ctx.ambient.pulse(tl, "#inward-arrows", 13.32, 1.04, 2.2);
+      ctx.ambient.pulse(tl, "#block-brief", 13.32, 1.03, 3.0);
+      ctx.ambient.pulse(tl, ".abbrev-hero-badge", 13.32, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

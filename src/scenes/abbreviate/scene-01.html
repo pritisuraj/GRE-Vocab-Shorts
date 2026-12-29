@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>abbreviate — Hook</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="1" data-duration="14.23" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#4ADE80" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.44" />
+        <circle cx="540" cy="740" r="390" stroke="#F2FFF8" stroke-width="1.1" opacity="0.16" />
+        <circle cx="540" cy="740" r="590" stroke="#FBBF24" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="abbrev-topbar">
+      <div class="abbrev-hero-badge">
+        <div class="abbrev-eyebrow">• VOCAB POWER •</div>
+        <div class="abbrev-word">ABBREVIATE</div>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="scene-card">
+        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+          <defs>
+            <radialGradient id="mintAura" cx="50%" cy="46%" r="46%">
+              <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.34" />
+              <stop offset="55%" stop-color="#FBBF24" stop-opacity="0.1" />
+              <stop offset="100%" stop-color="#081410" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#1D4538" />
+              <stop offset="100%" stop-color="#153329" />
+            </linearGradient>
+          </defs>
+
+          <circle id="mint-aura" cx="440" cy="340" r="290" fill="url(#mintAura)" />
+
+          <!-- Long word bar (before) -->
+          <g id="long-bar" transform="translate(90, 128)">
+            <rect width="700" height="122" rx="28" fill="url(#barGrad)" stroke="rgba(251,191,36,0.6)" stroke-width="3.5" />
+            <text x="350" y="76" text-anchor="middle" fill="#FEF3C7" font-size="52" font-weight="900" letter-spacing="8">DOCTOR</text>
+            <!-- Dashed snip line -->
+            <line x1="274" y1="-16" x2="274" y2="138" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 8" />
+          </g>
+
+          <!-- Animated Vector Scissors -->
+          <g id="scissors" transform="translate(364, 240)">
+            <path d="M-24 -20 L26 24" stroke="#FACC15" stroke-width="7" stroke-linecap="round" />
+            <path d="M-24 24 L26 -20" stroke="#FACC15" stroke-width="7" stroke-linecap="round" />
+            <circle cx="0" cy="2" r="6" fill="#081410" stroke="#FACC15" stroke-width="3" />
+            <circle cx="-38" cy="-30" r="14" stroke="#4ADE80" stroke-width="5" fill="none" />
+            <circle cx="-38" cy="34" r="14" stroke="#4ADE80" stroke-width="5" fill="none" />
+          </g>
+
+          <!-- Compression arrow down -->
+          <g id="comp-arrows" transform="translate(440, 290)">
+            <line x1="0" y1="0" x2="0" y2="66" stroke="#4ADE80" stroke-width="5" stroke-dasharray="8 8" />
+            <path d="M-16 50 L0 70 L16 50" stroke="#4ADE80" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+          </g>
+
+          <!-- Shortened crisp badges -->
+          <g id="short-badges" transform="translate(106, 388)">
+            <g id="badge-dr">
+              <rect x="0" y="0" width="204" height="128" rx="30" fill="rgba(74,222,128,0.18)" stroke="#4ADE80" stroke-width="4" />
+              <text x="102" y="76" text-anchor="middle" fill="#F2FFF8" font-size="60" font-weight="900">Dr.</text>
+              <text x="102" y="108" text-anchor="middle" fill="#8FB8A5" font-size="22" font-weight="700">Doctor</text>
+            </g>
+            <g id="badge-mr" transform="translate(232, 0)">
+              <rect x="0" y="0" width="204" height="128" rx="30" fill="rgba(74,222,128,0.18)" stroke="#A3E635" stroke-width="4" />
+              <text x="102" y="76" text-anchor="middle" fill="#F2FFF8" font-size="60" font-weight="900">Mr.</text>
+              <text x="102" y="108" text-anchor="middle" fill="#8FB8A5" font-size="22" font-weight="700">Mister</text>
+            </g>
+            <g id="badge-etc" transform="translate(464, 0)">
+              <rect x="0" y="0" width="204" height="128" rx="30" fill="rgba(251,191,36,0.16)" stroke="#FBBF24" stroke-width="4" />
+              <text x="102" y="76" text-anchor="middle" fill="#FEF3C7" font-size="56" font-weight="900">etc.</text>
+              <text x="102" y="108" text-anchor="middle" fill="#8FB8A5" font-size="22" font-weight="700">Et cetera</text>
+            </g>
+          </g>
+
+          <!-- Leader line down to callout -->
+          <line x1="440" y1="538" x2="440" y2="634" stroke="#4ADE80" stroke-width="4" stroke-dasharray="10 10" />
+          <circle cx="440" cy="634" r="7" fill="#FACC15" />
+        </svg>
+
+        <div id="co-short" class="callout-pill mint" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
+          SHORTENED
+        </div>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Hum Doctor ko Dr., Mister ko Mr., ya etc. kyun likhte hain? English mein ise kehte hain: abbreviate!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("abbreviate-scene-01", 14.23, function (tl, ctx) {
+      tl.from(".abbrev-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
+      tl.from("#long-bar", { scaleX: 0.6, opacity: 0, duration: 0.55, ease: "power2.out", transformOrigin: "center center" }, 0.3);
+      tl.from("#scissors", { x: -40, opacity: 0, duration: 0.45, ease: "back.out(1.8)" }, 0.85);
+      tl.from("#badge-dr", { y: 30, opacity: 0, duration: 0.45, ease: "back.out(1.6)" }, 1.25);
+      tl.from("#badge-mr", { y: 30, opacity: 0, duration: 0.45, ease: "back.out(1.6)" }, 1.55);
+      tl.from("#badge-etc", { y: 30, opacity: 0, duration: 0.45, ease: "back.out(1.6)" }, 1.85);
+      tl.from("#co-short", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 2.15);
+      ctx.ambient.pulse(tl, "#mint-aura", 14.23, 1.09, 3.0);
+      ctx.ambient.rotate(tl, "#scissors", 14.23, 10);
+      ctx.ambient.float(tl, "#short-badges", 14.23, -6, 3.2);
+      ctx.ambient.pulse(tl, ".abbrev-hero-badge", 14.23, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

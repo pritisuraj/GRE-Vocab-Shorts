@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>abbreviate — Quick Recap & Self-Check</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="7" data-duration="13.33" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#4ADE80" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.38" />
+        <circle cx="540" cy="740" r="590" stroke="#FACC15" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.3" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="abbrev-topbar">
+      <div class="abbrev-hero-badge">
+        <div class="abbrev-eyebrow">• VOCAB POWER •</div>
+        <div class="abbrev-word">ABBREVIATE</div>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="recap-card" id="recap-card">
+        <div class="recap-badge">✓ QUICK RECAP</div>
+        <div class="recap-word">abbreviate <span>(v.)</span></div>
+
+        <div id="rc-meaning" class="recap-row">
+          <div class="recap-row-label">MEANING</div>
+          <div class="recap-row-value">chhota karna • sankshep mein likhna</div>
+        </div>
+
+        <div id="rc-hook" class="recap-row" style="border-color: rgba(74,222,128,0.46);">
+          <div class="recap-row-label" style="color:#4ADE80;">MEMORY HOOK</div>
+          <div class="recap-row-value">A + BRIEF (Brev) = make it short</div>
+        </div>
+
+        <div id="rc-prompt" class="recap-prompt">
+          Ab apne dimaag mein iska ek sentence banao
+        </div>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Quick recap: abbreviate, yaad rakho BRIEF — chhota karna. Ab apne dimaag mein iska ek sentence banao."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("abbreviate-scene-07", 13.33, function (tl, ctx) {
+      tl.from("#recap-card", { scale: 0.9, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
+      tl.from("#rc-meaning", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 1.0);
+      tl.from("#rc-prompt", { scale: 0.85, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.5);
+      ctx.ambient.pulse(tl, "#rc-prompt", 13.33, 1.035, 2.8);
+      ctx.ambient.pulse(tl, ".abbrev-hero-badge", 13.33, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

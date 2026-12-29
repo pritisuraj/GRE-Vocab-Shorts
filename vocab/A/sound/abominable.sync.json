@@ -1,0 +1,58 @@
+{
+  "topic": "abominable",
+  "audio": "abominable.wav",
+  "duration": 117.34,
+  "fps": 30,
+  "frames": 3520,
+  "generatedAt": "2026-12-29T10:38:58.239Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 287
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 16.42,
+      "duration": 16.42
+    },
+    {
+      "index": 2,
+      "start": 16.42,
+      "end": 33.32,
+      "duration": 16.9
+    },
+    {
+      "index": 3,
+      "start": 33.32,
+      "end": 49.02,
+      "duration": 15.7
+    },
+    {
+      "index": 4,
+      "start": 49.02,
+      "end": 65.32,
+      "duration": 16.3
+    },
+    {
+      "index": 5,
+      "start": 65.32,
+      "end": 87.04,
+      "duration": 21.72
+    },
+    {
+      "index": 6,
+      "start": 87.04,
+      "end": 102.28,
+      "duration": 15.24
+    },
+    {
+      "index": 7,
+      "start": 102.28,
+      "end": 117.34,
+      "duration": 15.06
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "topic": "ablution",
+  "audio": "ablution.wav",
+  "duration": 118.57,
+  "fps": 30,
+  "frames": 3557,
+  "generatedAt": "2026-12-29T10:37:14.520Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 276
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 16.51,
+      "duration": 16.51
+    },
+    {
+      "index": 2,
+      "start": 16.51,
+      "end": 35.945,
+      "duration": 19.435
+    },
+    {
+      "index": 3,
+      "start": 35.945,
+      "end": 50.765,
+      "duration": 14.82
+    },
+    {
+      "index": 4,
+      "start": 50.765,
+      "end": 67.34,
+      "duration": 16.575
+    },
+    {
+      "index": 5,
+      "start": 67.34,
+      "end": 88.23,
+      "duration": 20.89
+    },
+    {
+      "index": 6,
+      "start": 88.23,
+      "end": 104.21,
+      "duration": 15.98
+    },
+    {
+      "index": 7,
+      "start": 104.21,
+      "end": 118.57,
+      "duration": 14.36
+    }
+  ]
+}

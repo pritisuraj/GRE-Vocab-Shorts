@@ -1,0 +1,58 @@
+{
+  "topic": "abnegation",
+  "audio": "abnegation.wav",
+  "duration": 128.63,
+  "fps": 30,
+  "frames": 3859,
+  "generatedAt": "2026-12-29T10:37:57.438Z",
+  "alignment": {
+    "method": "whisper-text",
+    "model": "base",
+    "language": "hi",
+    "words": 289
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "start": 0,
+      "end": 15.9,
+      "duration": 15.9
+    },
+    {
+      "index": 2,
+      "start": 15.9,
+      "end": 33.96,
+      "duration": 18.06
+    },
+    {
+      "index": 3,
+      "start": 33.96,
+      "end": 50.32,
+      "duration": 16.36
+    },
+    {
+      "index": 4,
+      "start": 50.32,
+      "end": 68.48,
+      "duration": 18.16
+    },
+    {
+      "index": 5,
+      "start": 68.48,
+      "end": 93.16,
+      "duration": 24.68
+    },
+    {
+      "index": 6,
+      "start": 93.16,
+      "end": 111.12,
+      "duration": 17.96
+    },
+    {
+      "index": 7,
+      "start": 111.12,
+      "end": 128.63,
+      "duration": 17.51
+    }
+  ]
+}

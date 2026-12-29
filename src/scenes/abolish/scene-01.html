@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>abolish — Hook</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="1" data-duration="NaN" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g class="rings-spin">
+        <circle cx="540" cy="740" r="460" stroke="#FB7185" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
+        <circle cx="540" cy="740" r="590" stroke="#A3E635" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
+      </g>
+    </svg>
+    <div class="vignette"></div>
+
+    <div class="w-topbar">
+      <div class="w-hero-badge">
+        <div class="w-eyebrow">• VOCAB POWER •</div>
+        <div class="w-word">ABOLISH</div>
+      </div>
+    </div>
+
+    
+    <div class="hero-stage">
+      <div class="scene-card">
+        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+          
+    <defs>
+      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#FB7185" stop-opacity="0.34"/><stop offset="100%" stop-color="#120B0E" stop-opacity="0"/></radialGradient>
+    </defs>
+    <circle id="hero-aura" cx="440" cy="340" r="285" fill="url(#aura)"/>
+    <g transform="translate(216, 130)">
+      <rect x="0" y="0" width="448" height="388" rx="34" fill="#2F1A23" stroke="#C8A3AC" stroke-opacity="0.45" stroke-width="4"/>
+      <line x1="68" y1="92" x2="380" y2="92" stroke="#C8A3AC" stroke-opacity="0.38" stroke-width="9" stroke-linecap="round"/>
+      <line x1="68" y1="158" x2="340" y2="158" stroke="#C8A3AC" stroke-opacity="0.38" stroke-width="9" stroke-linecap="round"/>
+      <line x1="68" y1="224" x2="366" y2="224" stroke="#C8A3AC" stroke-opacity="0.38" stroke-width="9" stroke-linecap="round"/>
+      <g id="stamp-ended" transform="translate(224, 240) rotate(-14)">
+        <rect x="-152" y="-48" width="304" height="96" rx="22" fill="#120B0E" stroke="#FB7185" stroke-width="8"/>
+        <text x="0" y="18" text-anchor="middle" fill="#FB7185" font-size="52" font-weight="900" letter-spacing="6">ENDED</text>
+      </g>
+    </g>
+    <line x1="440" y1="538" x2="440" y2="634" stroke="#FB7185" stroke-width="4" stroke-dasharray="10 10"/>
+    <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+        </svg>
+        <div id="co-main" class="callout-pill coral" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
+          ENDED FOR GOOD
+        </div>
+      </div>
+    </div>
+
+    <div class="caption-zone full-width">
+      <div class="caption-v2" data-caption="Kisi purane kanoon ya pratha ko jadh se khatam kar dena — English mein word hai: abolish!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("abolish-scene-01", NaN, function (tl, ctx) {
+      
+      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
+      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.6);
+      ctx.ambient.pulse(tl, "#hero-aura", NaN, 1.09, 3.0);
+  
+      ctx.ambient.pulse(tl, ".w-hero-badge", NaN, 1.025, 3.6);
+    }, { heroMode: "svg" });
+  </script>
+</body>
+</html>

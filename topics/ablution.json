@@ -1,0 +1,133 @@
+{
+  "topic": "ablution",
+  "letter": "A",
+  "title": "Ablution",
+  "topicPill": "• VOCAB POWER • ABLUTION",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/əˈbluː.ʃən/",
+  "meaning": "The act of washing oneself, often as part of a religious ritual.",
+  "meaningHindi": "Pavitra snan, haath-muh dhona (dharmik shuddhi)",
+  "etymology": "Latin ab- (away) + luere (to wash) → abluere (to wash away) → ablution",
+  "mnemonic": "AB (away) + LOTION (liquid/wash) = using water or lotion to wash yourself clean",
+  "synonyms": ["washing", "cleansing", "purification", "bathing"],
+  "antonyms": ["pollution", "staining", "soiling", "defilement"],
+  "exampleSentence": "Before entering the quiet temple, pilgrims performed their morning ablution.",
+  "exampleHindi": "Shaant mandir mein pravesh karne se pehle teerth yatriyon ne subah ka pavitra snan kiya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#06181A",
+    "groundInner": "#0E2F33",
+    "surface": "#133B40",
+    "border": "rgba(165, 243, 252, 0.17)",
+    "grid": "rgba(165, 243, 252, 0.06)",
+    "ink": "#ECFEFF",
+    "muted": "#8FC0C7",
+    "accent": "#22D3EE",
+    "accent2": "#6EE7B7",
+    "active": "#FACC15",
+    "gold": "#FACC15",
+    "glow": "#22D3EE"
+  },
+  "audioPath": "vocab/A/sound/ablution.wav",
+  "syncPath": "vocab/A/sound/ablution.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABLUTION",
+      "heroMode": "svg",
+      "visual": "Glowing aqua water droplet rippling outward inside concentric seafoam rings, symbolizing ritual cleansing.",
+      "text_devanagari": "सुबह उठकर प्रार्थना से पहले हाथ-मुँह धोना या पवित्र स्नान करना हमारी संस्कृति का एक बहुत सुंदर हिस्सा है। धार्मिक शुद्धि के लिए खुद को धोने या साफ़ करने की इस क्रिया को अंग्रेज़ी में कहते हैं, एब्लूशन!",
+      "text_caption": "Prarthna se pehle haath-muh dhona ya pavitra snan karna — English mein word hai: ablution!",
+      "callouts": [
+        { "label": "RITUAL WASH", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABLUTION",
+      "heroMode": "svg",
+      "visual": "Word Card showing ablution (noun), /əˈbluː.ʃən/ (uh-BLOO-shun), English and Hindi meanings.",
+      "text_devanagari": "एब्लूशन एक नाउन है, और इसका सही उच्चारण है, अ-ब्लू-शन। इसका मतलब होता है खुद को या शरीर के किसी हिस्से को पानी से साफ़ करना, ख़ासतौर पर धार्मिक शुद्धि या पूजा से पहले। आसान हिंदी में, पवित्र स्नान या शुद्धि स्नान।",
+      "text_caption": "Ablution ek noun hai, uh-BLOO-shun. Meaning: ritual washing or cleansing — pavitra snan, shuddhi.",
+      "callouts": [
+        { "label": "Noun (n.)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbluː.ʃən/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABLUTION",
+      "heroMode": "svg",
+      "visual": "Split blocks AB (away) + LUTION (sounds like lotion/wash) with sparkling water waves.",
+      "text_devanagari": "इसे याद रखने की सबसे मज़ेदार ट्रिक देखो। एब्लूशन सुनने में बिल्कुल लोशन जैसा लगता है। सोचो आप पानी और लोशन लगाकर खुद की सारी गंदगी को दूर धो रहे हो। बस, वही साफ़-सफ़ाई एब्लूशन है।",
+      "text_caption": "Easy trick: ABLUTION sounds like LOTION! Paani aur lotion se khud ko saaf karna = ablution.",
+      "callouts": [
+        { "label": "sounds like LOTION", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "wash clean", "color": "mint", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABLUTION",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + luere (to wash) → abluere → ablution.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा में हैं। ऐब यानी दूर, और लुएरे यानी पानी से धोना। दोनों को मिलाकर बना एब्लुएरे, जिसका मतलब था धोकर साफ़ कर देना। इसी से अंग्रेज़ी में आया सुंदर शब्द एब्लूशन।",
+      "text_caption": "Latin ab- (away) + luere (to wash) → abluere → English ablution.",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "luere = wash", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABLUTION",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (washing, cleansing, purification, bathing) vs Antonyms (pollution, staining, soiling, defilement).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, वॉशिंग, क्लींजिंग, प्यूरिफिकेशन, और बेदिंग, यानी धोना और शुद्ध करना। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, पॉल्यूशन, स्टेनिंग, सॉइलिंग, और डिफाइलमेंट, जिनका मतलब होता है किसी साफ़ चीज़ को गंदा या अशुद्ध कर देना।",
+      "text_caption": "Synonyms: washing, cleansing, purification, bathing. Antonyms: pollution, staining, soiling, defilement.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Clean & Pure", "desc": "washing • cleansing • purification • bathing" },
+        { "badge": "ANTONYMS", "title": "Make Dirty", "desc": "pollution • staining • soiling • defilement" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABLUTION",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting ablution with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। बिफोर एंटरिंग द क्वाइट टेम्पल, पिलग्रिम्स परफॉर्म्ड देयर मॉर्निंग एब्लूशन। हिंदी में इसका मतलब है, शांत मंदिर में प्रवेश करने से पहले तीर्थयात्रियों ने सुबह का अपना पवित्र स्नान पूरा किया।",
+      "text_caption": "Before entering the quiet temple, pilgrims performed their morning ablution. Subah ka pavitra snan kiya.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABLUTION",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एब्लूशन, याद रखो लोशन जैसा, मतलब पानी से खुद को धोना या धार्मिक पवित्र स्नान करना। अब एक पल रुकिए और अपने दिमाग़ में एब्लूशन शब्द से जुड़ा एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: ablution — pavitra snan / cleansing (like LOTION). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "ablution (n.)",
+        "meaning": "pavitra snan • dharmik shuddhi",
+        "mnemonic": "AB + LOTION = wash yourself clean",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

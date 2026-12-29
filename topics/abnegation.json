@@ -1,0 +1,133 @@
+{
+  "topic": "abnegation",
+  "letter": "A",
+  "title": "Abnegation",
+  "topicPill": "• VOCAB POWER • ABNEGATION",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/ˌæb.nɪˈɡeɪ.ʃən/",
+  "meaning": "The act of renouncing, rejecting, or giving up something desired or valued.",
+  "meaningHindi": "Atma-tyag, apni ichchha ya sukh ka tyag",
+  "etymology": "Latin ab- (away) + negare (to deny) → abnegare (to deny oneself) → abnegation",
+  "mnemonic": "AB (away) + NEGATIVE (say NO) = saying NO to your own desires for a higher purpose",
+  "synonyms": ["renunciation", "self-denial", "sacrifice", "rejection"],
+  "antonyms": ["indulgence", "acceptance", "gratification", "greed"],
+  "exampleSentence": "True abnegation means putting the comfort of others ahead of your own wishes.",
+  "exampleHindi": "Saccha atma-tyag matlab apni ichchhaon se pehle doosron ki suvidha ka khayal rakhna.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#150C1F",
+    "groundInner": "#261638",
+    "surface": "#301D47",
+    "border": "rgba(240, 171, 252, 0.16)",
+    "grid": "rgba(240, 171, 252, 0.06)",
+    "ink": "#FDF4FF",
+    "muted": "#C4A6CF",
+    "accent": "#E879F9",
+    "accent2": "#93C5FD",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#E879F9"
+  },
+  "audioPath": "vocab/A/sound/abnegation.wav",
+  "syncPath": "vocab/A/sound/abnegation.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABNEGATION",
+      "heroMode": "svg",
+      "visual": "Glowing orchid emblem stepping away from luxury icons (crown/gift) toward a calm lantern of self-sacrifice.",
+      "text_devanagari": "सोचो कोई इंसान अपनी खुद की ख़ुशी, आराम और पसंदीदा चीज़ों को किसी बड़े मक़सद या दूसरों की भलाई के लिए छोड़ दे। इस गहरे आत्म-त्याग को बताने के लिए अंग्रेज़ी में एक बेहद ख़ास शब्द है, एब्नेगेशन!",
+      "text_caption": "Doosron ki bhalai ke liye apni khushi aur sukh tyag dena — word hai: abnegation!",
+      "callouts": [
+        { "label": "SELF-DENIAL", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABNEGATION",
+      "heroMode": "svg",
+      "visual": "Word Card showing abnegation (noun), /ˌæb.nɪˈɡeɪ.ʃən/ (ab-ni-GAY-shun), English and Hindi meanings.",
+      "text_devanagari": "एब्नेगेशन एक नाउन है, और इसका सही उच्चारण है, ऐब-नि-गेशन। इसका मतलब होता है अपनी किसी इच्छा, अधिकार या आराम को खुद से मना कर देना और त्याग देना। सरल हिंदी में, आत्म-त्याग या खुद पर संयम रखना।",
+      "text_caption": "Abnegation ek noun hai, ab-ni-GAY-shun. Meaning: renouncing or self-denial — atma-tyag.",
+      "callouts": [
+        { "label": "Noun (n.)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/ˌæb.nɪˈɡeɪ.ʃən/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABNEGATION",
+      "heroMode": "svg",
+      "visual": "Split blocks AB (away) + NEG (negative / say NO) pushing away a glowing temptation.",
+      "text_devanagari": "इसे याद रखने की आसान ट्रिक देखो। एब्नेगेशन में बीच में छुपा है शब्द नेग, जिससे नेगेटिव या नकारना याद आता है। ऐब मतलब दूर, और नेगेटिव मतलब ना कहना। तो अपनी इच्छाओं को खुद ना कहना ही एब्नेगेशन है।",
+      "text_caption": "Easy trick: AB (away) + NEG (negative / NO)! Apni ichchhaon ko khud NO kehna = abnegation.",
+      "callouts": [
+        { "label": "AB = away", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "NEG = say NO", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABNEGATION",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + negare (to deny) → abnegare → abnegation.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा के दो शब्दों में हैं। ऐब यानी दूर, और नेगारे यानी इनकार करना। दोनों से बना एब्नेगारे, जिसका मतलब था खुद को किसी चीज़ से वंचित रखना। यही रूट नेगेटिव और नेगलेक्ट जैसे शब्दों में भी है।",
+      "text_caption": "Latin ab- (away) + negare (to deny) → abnegare → abnegation. Same root as negative!",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "negare = deny", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABNEGATION",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (renunciation, self-denial, sacrifice, rejection) vs Antonyms (indulgence, acceptance, gratification, greed).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, रिनाउन्सिएशन, सेल्फ-डिनायल, सैक्रिफाइस, और रिजेक्शन, यानी त्याग और बलिदान। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, इंडल्जेंस, एक्सेप्टेंस, ग्रैटिफिकेशन, और ग्रीड, जिनका मतलब होता है हर इच्छा को पूरा करना या लालच में डूब जाना।",
+      "text_caption": "Synonyms: renunciation, self-denial, sacrifice, rejection. Antonyms: indulgence, acceptance, gratification, greed.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Self-Sacrifice", "desc": "renunciation • self-denial • sacrifice • rejection" },
+        { "badge": "ANTONYMS", "title": "Indulgence", "desc": "indulgence • acceptance • gratification • greed" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABNEGATION",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abnegation with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। ट्रू एब्नेगेशन मीन्स पुटिंग द कम्फर्ट ऑफ अदर्स अहेड ऑफ योर ओन विशेस। हिंदी में इसका मतलब है, सच्चा आत्म-त्याग वह है जब आप अपनी ख़्वाहिशों से पहले दूसरों की सुविधा का ध्यान रखते हैं।",
+      "text_caption": "True abnegation means putting the comfort of others ahead of your own wishes. Saccha atma-tyag.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABNEGATION",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एब्नेगेशन, याद रखो ऐब प्लस नेगेटिव, मतलब अपनी इच्छाओं को खुद ना कहना या आत्म-त्याग करना। अब एक पल रुकिए और अपने दिमाग़ में एब्नेगेशन से जुड़ा एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abnegation — atma-tyag / self-denial (AB + NEG). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abnegation (n.)",
+        "meaning": "atma-tyag • apni ichchha ka tyag",
+        "mnemonic": "AB + NEG = say NO to own desires",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

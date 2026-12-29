@@ -1,0 +1,133 @@
+{
+  "topic": "abolish",
+  "letter": "A",
+  "title": "Abolish",
+  "topicPill": "• VOCAB POWER • ABOLISH",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əˈbɒl.ɪʃ/",
+  "meaning": "To formally put an end to a system, law, practice, or institution.",
+  "meaningHindi": "Samaapt karna, jadh se khatam karna",
+  "etymology": "Latin abolere (to destroy, wipe out) ← ab- (away) + olere (to grow) → French abolir → abolish",
+  "mnemonic": "A + POLISH (wipe clean) = polishing away an outdated law completely until nothing remains",
+  "synonyms": ["end", "eliminate", "repeal", "eradicate"],
+  "antonyms": ["establish", "create", "preserve", "retain"],
+  "exampleSentence": "The new policy aims to abolish unnecessary paperwork across all city offices.",
+  "exampleHindi": "Nayi neeti ka maksad sabhi shehri offices mein bekar kagzi kaam ko khatam karna hai.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#120B0E",
+    "groundInner": "#24141B",
+    "surface": "#2F1A23",
+    "border": "rgba(251, 113, 133, 0.17)",
+    "grid": "rgba(251, 113, 133, 0.06)",
+    "ink": "#FFF1F2",
+    "muted": "#C8A3AC",
+    "accent": "#FB7185",
+    "accent2": "#A3E635",
+    "active": "#FACC15",
+    "gold": "#FACC15",
+    "glow": "#FB7185"
+  },
+  "audioPath": "vocab/A/sound/abolish.wav",
+  "syncPath": "vocab/A/sound/abolish.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABOLISH",
+      "heroMode": "svg",
+      "visual": "An outdated rulebook / scroll being firmly stamped ENDED with coral X sparks clearing into a clean slate.",
+      "text_devanagari": "सोचो समाज में कोई बहुत पुराना और ग़लत नियम चला आ रहा है, और आखिरकार सरकार उसे जड़ से हमेशा के लिए ख़त्म कर देती है। किसी कानून या प्रथा को पूरी तरह समाप्त करने के लिए अंग्रेज़ी शब्द है, एबॉलिश!",
+      "text_caption": "Kisi purane kanoon ya pratha ko jadh se khatam kar dena — English mein word hai: abolish!",
+      "callouts": [
+        { "label": "ENDED FOR GOOD", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABOLISH",
+      "heroMode": "svg",
+      "visual": "Word Card showing abolish (verb), /əˈbɒl.ɪʃ/ (uh-BOL-ish), English and Hindi meanings.",
+      "text_devanagari": "एबॉलिश एक वर्ब है, और इसका सही उच्चारण है, अ-बॉल-इश। इसका मतलब होता है किसी व्यवस्था, कानून, नियम या पुरानी प्रथा को औपचारिक रूप से पूरी तरह समाप्त कर देना। सरल हिंदी में, किसी चीज़ को जड़ से मिटा देना या ख़त्म करना।",
+      "text_caption": "Abolish ek verb hai, uh-BOL-ish. Meaning: formally end a law or system — samaapt karna.",
+      "callouts": [
+        { "label": "Verb (v.)", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbɒl.ɪʃ/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABOLISH",
+      "heroMode": "svg",
+      "visual": "Split visual linking ABOLISH with POLISH wiping an old mark completely off a board.",
+      "text_devanagari": "इसे याद रखने की आसान ट्रिक देखो। एबॉलिश सुनने में बिल्कुल पॉलिश जैसा लगता है। सोचो आप एक पुरानी ग़लत लाइन को इतना पॉलिश करके मिटा देते हो कि उसका नामोनिशान तक नहीं बचता। बस, वही एबॉलिश करना है।",
+      "text_caption": "Easy trick: ABOLISH sounds like POLISH! Purane niyam ko polish karke bilkul mita dena = abolish.",
+      "callouts": [
+        { "label": "like POLISH", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "wipe away", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABOLISH",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin abolere (to destroy/stop growing) → French abolir → abolish.",
+      "text_devanagari": "इसकी जड़ें लैटिन शब्द एबोलेरे से आती हैं, जिसका मतलब था किसी चीज़ को बढ़ने से रोकना या मिटा देना। यह फ्रेंच के एबोलिर से होता हुआ अंग्रेज़ी में एबॉलिश बन गया। यही भाव हमें अबॉलिशन शब्द में भी मिलता है।",
+      "text_caption": "Latin abolere (to destroy / wipe out) → French abolir → English abolish.",
+      "callouts": [
+        { "label": "abolere = wipe out", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "French abolir", "color": "mint", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABOLISH",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (end, eliminate, repeal, eradicate) vs Antonyms (establish, create, preserve, retain).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, एंड, एलिमिनेट, रिपील, और इरैडिकेट, यानी ख़त्म कर देना। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, एस्टैब्लिश, क्रिएट, प्रिज़र्व, और रिटेन, जिनका मतलब होता है किसी नियम या व्यवस्था को बनाना, स्थापित करना और संभालकर रखना।",
+      "text_caption": "Synonyms: end, eliminate, repeal, eradicate. Antonyms: establish, create, preserve, retain.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Wipe Out", "desc": "end • eliminate • repeal • eradicate" },
+        { "badge": "ANTONYMS", "title": "Keep Alive", "desc": "establish • create • preserve • retain" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABOLISH",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abolish with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द न्यू पॉलिसी एम्स टू एबॉलिश अननेसेसरी पेपरवर्क अक्रॉस ऑल सिटी ऑफिसेज़। हिंदी में इसका मतलब है, नई नीति का मक़सद शहर के सभी दफ़्तरों में बेकार के कागज़ी काम को पूरी तरह ख़त्म करना है।",
+      "text_caption": "The new policy aims to abolish unnecessary paperwork across all city offices. Bekar paperwork khatam karna.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABOLISH",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एबॉलिश, याद रखो पॉलिश की तरह मिटाना, मतलब किसी कानून या प्रथा को जड़ से समाप्त करना। अब एक पल रुकिए और अपने दिमाग़ में एबॉलिश शब्द से जुड़ा एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abolish — jadh se khatam karna (like POLISH). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abolish (v.)",
+        "meaning": "samaapt karna • jadh se khatam karna",
+        "mnemonic": "A + POLISH = wipe out completely",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

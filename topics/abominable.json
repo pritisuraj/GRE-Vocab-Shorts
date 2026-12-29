@@ -1,0 +1,133 @@
+{
+  "topic": "abominable",
+  "letter": "A",
+  "title": "Abominable",
+  "topicPill": "• VOCAB POWER • ABOMINABLE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/əˈbɒm.ɪ.nə.bəl/",
+  "meaning": "Causing moral revulsion; extremely bad, awful, or unpleasant.",
+  "meaningHindi": "Ghrinit, behad bura ya khaufnaak",
+  "etymology": "Latin ab- (away) + omen (a sign/prophecy) → abominari (to turn away from a bad omen)",
+  "mnemonic": "AB (away) + OMEN = something like a terrible omen that makes you run away",
+  "synonyms": ["detestable", "horrible", "awful", "loathsome"],
+  "antonyms": ["delightful", "admirable", "pleasant", "wonderful"],
+  "exampleSentence": "The hikers turned back early because of the abominable winter storm.",
+  "exampleHindi": "Behad kharab aur bhayanak sardi ke toofan ki wajah se hikers jaldi wapas laut aaye.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#091418",
+    "groundInner": "#12272F",
+    "surface": "#18333D",
+    "border": "rgba(103, 232, 249, 0.16)",
+    "grid": "rgba(103, 232, 249, 0.06)",
+    "ink": "#ECFEFF",
+    "muted": "#8FBAC4",
+    "accent": "#67E8F9",
+    "accent2": "#F87171",
+    "active": "#FACC15",
+    "gold": "#FACC15",
+    "glow": "#67E8F9"
+  },
+  "audioPath": "vocab/A/sound/abominable.wav",
+  "syncPath": "vocab/A/sound/abominable.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ABOMINABLE",
+      "heroMode": "svg",
+      "visual": "Jagged icy storm peaks with a glowing frost warning triangle and red hazard pulse.",
+      "text_devanagari": "आपने कई बार कहानियों में बर्फीले पहाड़ों के बारे में सुना होगा, जहाँ का मौसम इतना ख़राब और डरावना होता है कि लोग डर जाएँ। किसी बेहद बुरी, घटिया या भयानक चीज़ के लिए अंग्रेज़ी शब्द है, एबोमिनेबल!",
+      "text_caption": "Behad buri, ghatiya ya bhayanak cheez ke liye English mein ek powerful word hai: abominable!",
+      "callouts": [
+        { "label": "EXTREMELY AWFUL", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ABOMINABLE",
+      "heroMode": "svg",
+      "visual": "Word Card showing abominable (adjective), /əˈbɒm.ɪ.nə.bəl/ (uh-BOM-in-uh-bul), English and Hindi meanings.",
+      "text_devanagari": "एबोमिनेबल एक एडजेक्टिव है, और इसका सही उच्चारण है, अ-बॉम-इ-न-बल। इसका मतलब होता है अत्यंत बुरा, घृणित या सहन न करने लायक़। यह बहुत ख़राब मौसम, बर्ताव या किसी घटिया काम दोनों के लिए इस्तेमाल होता है।",
+      "text_caption": "Abominable ek adjective hai, uh-BOM-in-uh-bul. Meaning: extremely bad or detestable — ghrinit, behad bura.",
+      "callouts": [
+        { "label": "Adjective", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈbɒm.ɪ.nə.bəl/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ABOMINABLE",
+      "heroMode": "svg",
+      "visual": "Split blocks AB (away) + OMEN (bad sign) with a glowing frost-alert icon.",
+      "text_devanagari": "इसे याद रखने की बड़ी आसान ट्रिक है। एबोमिनेबल में बीच में छुपा है शब्द ओमेन, यानी अपशकुन या बुरा संकेत। ऐब मतलब दूर। तो जिस बुरे संकेत को देखकर आप दूर भागना चाहो, वही है एबोमिनेबल।",
+      "text_caption": "Easy trick: AB (away) + OMEN (bad sign)! Bura sanket dekhkar door bhagna = abominable.",
+      "callouts": [
+        { "label": "AB = away", "color": "gold", "from": [250, 560], "to": [420, 720] },
+        { "label": "OMEN = bad sign", "color": "coral", "from": [820, 920], "to": [630, 1020] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ABOMINABLE",
+      "heroMode": "svg",
+      "visual": "Root flow: Latin ab- (away) + omen (sign) → abominari → abominable.",
+      "text_devanagari": "इसकी जड़ें भी सीधे लैटिन से जुड़ी हैं। ऐब यानी दूर, और ओमेन यानी भविष्य का संकेत। मिलाकर बना एबोमिनारी, जिसका मतलब था किसी अशुभ संकेत को नकारना और उससे दूर रहना। वहीं से आया अंग्रेज़ी शब्द एबोमिनेबल।",
+      "text_caption": "Latin ab- (away) + omen (sign) → abominari → English abominable.",
+      "callouts": [
+        { "label": "ab- = away", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "omen = sign", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ABOMINABLE",
+      "heroMode": "svg",
+      "visual": "Compare cards: Synonyms (detestable, horrible, awful, loathsome) vs Antonyms (delightful, admirable, pleasant, wonderful).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, डिटेस्टेबल, हॉरिबल, ऑफल, और लोदसम, यानी बेहद बुरा और नापसंद। वहीं इसके बिल्कुल उल्टे एंटोनिम्स हैं, डिलाइटफुल, एडमायरेबल, प्लेज़ेंट, और वंडरफुल, जिनका मतलब होता है बहुत अच्छा, सुखद और तारीफ़ के काबिल।",
+      "text_caption": "Synonyms: detestable, horrible, awful, loathsome. Antonyms: delightful, admirable, pleasant, wonderful.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Terrible", "desc": "detestable • horrible • awful • loathsome" },
+        { "badge": "ANTONYMS", "title": "Wonderful", "desc": "delightful • admirable • pleasant • wonderful" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ABOMINABLE",
+      "heroMode": "svg",
+      "visual": "Framed sentence card highlighting abominable with circular yellow loupe.",
+      "text_devanagari": "अब इसे एक असली वाक्य में देखो। द हाइकर्स टर्न्ड बैक अर्ली बिकॉज़ ऑफ द एबोमिनेबल विंटर स्टॉर्म। हिंदी में इसका मतलब है, बेहद ख़राब और भयानक सर्दी के तूफ़ान की वजह से ट्रैक करने वाले लोग जल्दी वापस लौट आए।",
+      "text_caption": "The hikers turned back early because of the abominable winter storm. Bhayanak toofan se wapas laut aaye.",
+      "loupe": { "enabled": true, "label": "zoom karke dekho", "target": [540, 820] }
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ABOMINABLE",
+      "heroMode": "svg",
+      "visual": "Clean Quick Recap / Self-Check card.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। एबोमिनेबल, याद रखो ऐब प्लस ओमेन, मतलब बहुत बुरा, घृणित या भयानक। अब एक पल रुकिए और अपने दिमाग़ में एबोमिनेबल शब्द का इस्तेमाल करके एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: abominable — ghrinit / behad bura (AB + OMEN). Ab apne dimaag mein iska ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "abominable (adj.)",
+        "meaning": "ghrinit • behad bura • khaufnaak",
+        "mnemonic": "AB + OMEN = terrible sign to avoid",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

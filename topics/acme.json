@@ -1,0 +1,131 @@
+{
+  "topic": "acme",
+  "letter": "A",
+  "title": "Acme",
+  "topicPill": "• VOCAB POWER • ACME",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/ˈæk.mi/",
+  "meaning": "The highest point of achievement, perfection, or success.",
+  "meaningHindi": "Sabse uncha shikhar, kamyaabi ki charam seema",
+  "etymology": "Greek akme (highest point / peak / edge)",
+  "mnemonic": "A + CLIMB MAX = the very top peak after climbing",
+  "synonyms": ["peak", "pinnacle", "summit", "zenith"],
+  "antonyms": ["bottom", "nadir", "trough", "base"],
+  "exampleSentence": "Winning the national trophy marked the acme of the coach's long career.",
+  "exampleHindi": "National trophy jeetna us coach ke lambe career ka sabse uncha shikhar tha.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0C1224",
+    "groundInner": "#162140",
+    "surface": "#20305C",
+    "border": "rgba(250, 204, 21, 0.42)",
+    "grid": "rgba(125, 211, 252, 0.08)",
+    "ink": "#F0F9FF",
+    "muted": "#B6CAE6",
+    "accent": "#FACC15",
+    "accent2": "#7DD3FC",
+    "active": "#FACC15",
+    "gold": "#FACC15",
+    "glow": "#FACC15"
+  },
+  "audioPath": "vocab/A/sound/acme.wav",
+  "syncPath": "vocab/A/sound/acme.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACME",
+      "heroMode": "svg",
+      "visual": "Cloud-piercing alpine glacier summit glowing with a brilliant golden dawn beacon flag at the very tip.",
+      "text_devanagari": "कड़ी मेहनत की सारी सीढ़ियाँ चढ़कर जब कोई कामयाबी के सबसे ऊँचे शिखर पर पहुँच जाए, तो उस चरम चोटी को अंग्रेज़ी में एक बेहद दमदार शब्द कहते हैं, ऐक्मी!",
+      "text_caption": "Kamyaabi ya kala ka sabse uncha shikhar — word hai: acme!",
+      "callouts": [
+        { "label": "HIGHEST PEAK", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACME",
+      "heroMode": "svg",
+      "visual": "Stepped mountain elevation graphic rising from base camp to a glowing golden apex star for acme (noun).",
+      "text_devanagari": "ऐक्मी एक नाउन है, उच्चारण है, ऐक-मी। इसका मतलब है सफलता, गुणवत्ता या विकास का सबसे ऊँचा स्तर और चरम बिंदु। हिंदी में कहेंगे, शिखर या पराकाष्ठा।",
+      "text_caption": "Acme ek noun hai, AK-mee. Meaning: the highest point or peak — sabse uncha shikhar.",
+      "callouts": [
+        { "label": "(noun)", "color": "gold", "from": [220, 620], "to": [360, 730] },
+        { "label": "/ˈæk.mi/", "color": "cyan", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACME",
+      "heroMode": "svg",
+      "visual": "Glowing cartoon peak banner reading A + MAX with a tiny mountaineer planting a golden flag at the very top.",
+      "text_devanagari": "इसकी ट्रिक बेहद मज़ेदार है। ऐक्मी बोलो तो याद आता है, ऐट द मैक्स — यानी अधिकतम ऊँचाई पर! मानो आपने एक झंडा लेकर सबसे ऊँची चोटी पर फहरा दिया हो। वही है ऐक्मी।",
+      "text_caption": "Trick: sounds like A-CLIMB-MAX! Sabse unchi choti par pahunchna = acme.",
+      "callouts": [
+        { "label": "AT THE MAX", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACME",
+      "heroMode": "svg",
+      "visual": "Classical Greek mountain arch plaque: Greek akme (point / peak / highest edge) -> acme.",
+      "text_devanagari": "यह छोटा लेकिन दमदार शब्द सीधे ग्रीक भाषा से आया है। ग्रीक ऐक्मे का मतलब होता है सबसे तीखी नोक, शिखर या सर्वोच्च बिंदु। वही बिना ज़्यादा बदले बना ऐक्मी।",
+      "text_caption": "Greek akme (highest point / peak) → English acme.",
+      "callouts": [
+        { "label": "akme (Greek)", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "highest point", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACME",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (peak, pinnacle, summit, zenith) vs Antonyms (bottom, nadir, trough, base).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, पीक, पिनैकल, समिट, और ज़ेनिथ, जो सर्वोच्च ऊँचाई दर्शाते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, बॉटम, नादिर, ट्रफ़, और बेस, यानी सबसे निचला स्तर।",
+      "text_caption": "Synonyms: peak, pinnacle, summit, zenith. Antonyms: bottom, nadir, trough, base.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Top Summit", "desc": "peak • pinnacle • summit • zenith" },
+        { "badge": "ANTONYMS", "title": "Lowest Base", "desc": "bottom • nadir • trough • base" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACME",
+      "heroMode": "svg",
+      "visual": "Stadium silhouette crowned with a gleaming golden national championship cup lifted above glowing confetti beams.",
+      "text_devanagari": "असली वाक्य देखो। विनिंग द नैशनल ट्रॉफ़ी मार्क्ड द ऐक्मी ऑफ़ द कोच्स लॉन्ग करियर। हिंदी मतलब है, नैशनल ट्रॉफ़ी जीतना उस कोच के लंबे करियर का सबसे ऊँचा शिखर था।",
+      "text_caption": "Winning the national trophy marked the acme of the coach's long career."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACME",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 alpine dawn summit hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। ऐक्मी, याद रखो सबसे ऊँचा शिखर या पराकाष्ठा। अब अपने दिमाग़ में इस शब्द से एक छोटा सा वाक्य खुद बनाइए।",
+      "text_caption": "Quick recap: acme (noun) — sabse uncha shikhar. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "acme (noun)",
+        "meaning": "highest peak • sabse uncha shikhar",
+        "mnemonic": "Greek akme = top summit",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

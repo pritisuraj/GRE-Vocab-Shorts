@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>acquiesce — Hook</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="1" data-duration="12.90" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACQUIESCE</span>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="hero-camera">
+        <svg id="acquiesce-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
+          
+      <defs>
+        <radialGradient id="acqsAura" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.32" /><stop offset="100%" stop-color="#0E1918" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <ellipse id="hero-aura" cx="510" cy="460" rx="390" ry="300" fill="url(#acqsAura)" />
+      <!-- Quiet lantern pavilion & gentle nod -->
+      <g id="hero-main">
+        <path d="M160 280 Q510 110 860 280 Z" fill="#21403D" stroke="#FBBF24" stroke-width="5" />
+        <rect x="270" y="280" width="24" height="390" fill="#172E2C" />
+        <rect x="726" y="280" width="24" height="390" fill="#172E2C" />
+        <circle cx="510" cy="410" r="96" fill="#FBBF24" fill-opacity="0.24" stroke="#FBBF24" stroke-width="6" />
+        <text x="510" y="426" text-anchor="middle" style="fill:#F0FDFA;font-size:48px" font-weight="900">YES</text>
+        <rect x="210" y="656" width="600" height="28" rx="14" fill="#5EEAD4" opacity="0.7" />
+      </g>
+      <text x="510" y="756" text-anchor="middle" style="fill:#99F6E4;font-size:34px" font-weight="900" letter-spacing="4">NO PROTEST</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="callout-layer">
+      <div id="co-hook" class="callout-pill cyan" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 680px; white-space: nowrap;">
+        QUIET YES
+      </div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="Bina virodh ke chupchaap haan kar dena — word hai: acquiesce!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("acquiesce-scene-01", 12.90, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#acquiesce-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
+      tl.from("#co-hook", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
+      ctx.ambient.float(tl, "#hero-float", dur, -18, 2.2, 0.5);
+      ctx.ambient.pulse(tl, "#hero-aura", dur, 1.12, 2.8, "510px 460px");
+      const d1 = document.querySelector("#acquiesce-hero-svg [stroke-dasharray]");
+      if (d1) ctx.ambient.strokeDash(tl, d1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
+  </script>
+</body>
+</html>

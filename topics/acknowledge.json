@@ -1,0 +1,131 @@
+{
+  "topic": "acknowledge",
+  "letter": "A",
+  "title": "Acknowledge",
+  "topicPill": "• VOCAB POWER • ACKNOWLEDGE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əkˈnɒl.ɪdʒ/",
+  "meaning": "To accept, admit, or recognize the truth, receipt, or existence of something.",
+  "meaningHindi": "Sweekaar karna, maan lena ya receipt/abhaar jatana",
+  "etymology": "Middle English a- (to) + knowleche (knowledge / recognition)",
+  "mnemonic": "AC + KNOWLEDGE = openly showing you have knowledge of something",
+  "synonyms": ["admit", "recognize", "accept", "confirm"],
+  "antonyms": ["deny", "ignore", "reject", "disown"],
+  "exampleSentence": "The speaker paused to acknowledge the volunteers who organized the science fair.",
+  "exampleHindi": "Speaker ne rukkar un volunteers ka aabhaar aur swikriti jatayi jinhone science fair karwaya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0B1324",
+    "groundInner": "#13213D",
+    "surface": "#1B2E52",
+    "border": "rgba(56, 189, 248, 0.4)",
+    "grid": "rgba(52, 211, 153, 0.08)",
+    "ink": "#F8FAFC",
+    "muted": "#A9BDD9",
+    "accent": "#38BDF8",
+    "accent2": "#34D399",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#38BDF8"
+  },
+  "audioPath": "vocab/A/sound/acknowledge.wav",
+  "syncPath": "vocab/A/sound/acknowledge.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACKNOWLEDGE",
+      "heroMode": "svg",
+      "visual": "Modern broadcast desk status board lighting up an emerald double-checkmark badge as an incoming message arrives.",
+      "text_devanagari": "जब आप किसी सच को खुले दिल से मान लेते हैं, या किसी की मदद को पहचानकर शुक्रिया कहते हैं, तो अंग्रेज़ी में इसके लिए सबसे साफ़ शब्द है, ऐक्नॉलेज!",
+      "text_caption": "Kisi baat ya mehnat ko khule dil se sweekaar karna — word hai: acknowledge!",
+      "callouts": [
+        { "label": "OPENLY ADMIT", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACKNOWLEDGE",
+      "heroMode": "svg",
+      "visual": "Illuminated envelope receiving an emerald seal check representing receipt and recognition for acknowledge (verb).",
+      "text_devanagari": "ऐक्नॉलेज एक वर्ब है, उच्चारण है, अक-नॉल-इज। इसका मतलब है किसी बात या सच्चाई को स्वीकार करना, संदेश मिलने की पुष्टि करना, या किसी के योगदान को पहचानना। हिंदी में कहेंगे, स्वीकार करना या मान लेना।",
+      "text_caption": "Acknowledge ek verb hai, uk-NOL-ij. Meaning: accept, admit, or recognize — sweekaar karna.",
+      "callouts": [
+        { "label": "(verb)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əkˈnɒl.ɪdʒ/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACKNOWLEDGE",
+      "heroMode": "svg",
+      "visual": "Chunks AC + KNOWLEDGE lighting up a glowing lightbulb over an open notebook with a bold checkmark.",
+      "text_devanagari": "याद रखने की सबसे आसान ट्रिक देखो। ऐक्नॉलेज के भीतर पूरा शब्द छिपा है, नॉलेज। जब आप साफ़-साफ़ दिखाते हैं कि हाँ, मुझे इस बात की नॉलेज है और मैं इसे मानता हूँ — बस वही ऐक्नॉलेज है।",
+      "text_caption": "Trick: AC + KNOWLEDGE! Haan mujhe pata hai aur main maanta hoon = acknowledge.",
+      "callouts": [
+        { "label": "SHOW KNOWLEDGE", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACKNOWLEDGE",
+      "heroMode": "svg",
+      "visual": "Broadcast slate plaque flow: Middle English a- (to) + knowleche (knowledge/recognition) -> acknowledge.",
+      "text_devanagari": "यह शब्द मिडिल इंग्लिश से आया है। ए यानी की ओर, और नॉलेच यानी ज्ञान या पहचान। वहीं से बना आज का शब्द ऐक्नॉलेज, यानी किसी तथ्य को पहचानकर स्वीकार करना।",
+      "text_caption": "Middle English a- (to) + knowleche (knowledge) → English acknowledge.",
+      "callouts": [
+        { "label": "a- = to", "color": "cyan", "from": [230, 680], "to": [360, 820] },
+        { "label": "knowleche = know", "color": "mint", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACKNOWLEDGE",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (admit, recognize, accept, confirm) vs Antonyms (deny, ignore, reject, disown).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, एडमिट, रिकॉग्नाइज़, ऐक्सेप्ट, और कन्फ़र्म, जो स्वीकार और पुष्टि दर्शाते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, डिनाई, इग्नोर, रिजेक्ट, और डिसओन, यानी इनकार करना या अनदेखा करना।",
+      "text_caption": "Synonyms: admit, recognize, accept, confirm. Antonyms: deny, ignore, reject, disown.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Accept & Admit", "desc": "admit • recognize • accept • confirm" },
+        { "badge": "ANTONYMS", "title": "Deny & Ignore", "desc": "deny • ignore • reject • disown" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACKNOWLEDGE",
+      "heroMode": "svg",
+      "visual": "Bright science fair auditorium stage with a glowing microphone speaker gesturing warmly toward smiling volunteer badges.",
+      "text_devanagari": "असली वाक्य देखो। द स्पीकर पॉज़्ड टू ऐक्नॉलेज द वॉलंटियर्स हू ऑर्गनाइज़्ड द साइंस फ़ेयर। हिंदी मतलब है, स्पीकर ने रुककर उन वॉलंटियर्स के योगदान को पहचाना जिन्होंने साइंस फ़ेयर आयोजित किया।",
+      "text_caption": "The speaker paused to acknowledge the volunteers who organized the science fair."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACKNOWLEDGE",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 broadcast checkmark board hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। ऐक्नॉलेज, याद रखो नॉलेज से, मतलब स्वीकार करना या योगदान पहचानना। अब अपने दिमाग़ में इसका एक छोटा सा वाक्य बनाइए।",
+      "text_caption": "Quick recap: acknowledge (verb) — sweekaar karna, maan lena. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "acknowledge (verb)",
+        "meaning": "admit or recognize • sweekaar karna",
+        "mnemonic": "AC + KNOWLEDGE = openly recognize",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

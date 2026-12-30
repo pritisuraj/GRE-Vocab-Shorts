@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>accessible — Quick Recap</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="7" data-duration="12.92" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCESSIBLE</span>
+      </div>
+    </div>
+
+    <div class="recap-stage">
+      <div class="recap-hero">
+        <svg id="accessible-recap-svg" class="hero-svg" viewBox="70 70 880 740" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
+          
+      <defs>
+        <linearGradient id="accArch" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1E4A68" /><stop offset="100%" stop-color="#0B1722" />
+        </linearGradient>
+        <linearGradient id="accRamp" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0%" stop-color="#0F766E" /><stop offset="100%" stop-color="#2DD4BF" />
+        </linearGradient>
+        <linearGradient id="accDoorGlow" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#FACC15" stop-opacity="0.55" /><stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.08" />
+        </linearGradient>
+        <radialGradient id="accAura" cx="50%" cy="54%" r="50%">
+          <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.34" /><stop offset="100%" stop-color="#0B1722" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <ellipse id="hero-aura" cx="510" cy="500" rx="410" ry="300" fill="url(#accAura)" />
+      <!-- Architectural glass entrance facade -->
+      <rect x="136" y="130" width="748" height="580" rx="40" fill="url(#accArch)" stroke="rgba(45,212,191,0.34)" stroke-width="4" />
+      <line x1="330" y1="130" x2="330" y2="710" stroke="rgba(240,249,255,0.1)" stroke-width="3" />
+      <line x1="690" y1="130" x2="690" y2="710" stroke="rgba(240,249,255,0.1)" stroke-width="3" />
+      <!-- Glowing wide doorway -->
+      <rect x="372" y="210" width="276" height="420" rx="34" fill="url(#accDoorGlow)" stroke="#FACC15" stroke-width="5" />
+      <line x1="510" y1="210" x2="510" y2="630" stroke="#F0F9FF" stroke-opacity="0.45" stroke-width="3" />
+      <text x="510" y="182" text-anchor="middle" style="fill:#FACC15;font-size:32px" font-weight="900" letter-spacing="4">OPEN ENTRY</text>
+      <!-- Smooth glowing teal access ramp -->
+      <g id="hero-main">
+        <polygon points="104,768 486,612 916,612 916,768" fill="url(#accRamp)" stroke="#99F6E4" stroke-width="4" stroke-linejoin="round" />
+        <line x1="150" y1="736" x2="492" y2="600" stroke="#F0F9FF" stroke-opacity="0.7" stroke-width="6" stroke-dasharray="18 14" stroke-linecap="round" />
+        <!-- Railing -->
+        <line x1="132" y1="694" x2="442" y2="554" stroke="#FACC15" stroke-width="8" stroke-linecap="round" />
+        <line x1="164" y1="680" x2="164" y2="742" stroke="#FACC15" stroke-width="5" />
+        <line x1="296" y1="620" x2="296" y2="684" stroke="#FACC15" stroke-width="5" />
+        <line x1="428" y1="560" x2="428" y2="626" stroke="#FACC15" stroke-width="5" />
+      </g>
+      <!-- Illuminated motion arrows up ramp -->
+      <g id="hero-float" fill="#FACC15">
+        <path d="M560 660 L620 660 L620 640 L674 682 L620 724 L620 704 L560 704 Z" />
+        <path d="M700 660 L760 660 L760 640 L814 682 L760 724 L760 704 L700 704 Z" />
+      </g>
+      <!-- Friendly silhouette entering smoothly -->
+      <g id="hero-person">
+        <circle cx="510" cy="368" r="36" fill="#2DD4BF" stroke="#CCFBF1" stroke-width="3" />
+        <path d="M466 490 C466 420 554 420 554 490 L562 590 L458 590 Z" fill="#0F766E" stroke="#99F6E4" stroke-width="3" />
+        <circle cx="510" cy="462" r="14" fill="#FACC15" />
+      </g>
+      <text x="510" y="818" text-anchor="middle" style="fill:#99F6E4;font-size:32px" font-weight="900" letter-spacing="4">EASY FOR EVERYONE</text>
+        </svg>
+      </div>
+
+      <div class="recap-zone">
+        <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
+        <div id="rc-mean" class="recap-line"><strong>accessible (adjective)</strong> — Aasaani se pahunchne ya samajhne yogya, sulabh</div>
+        <div id="rc-hook" class="recap-line" style="color:#FACC15;"><strong>ACCESS + ABLE</strong> = able to reach easily</div>
+        <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
+      </div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="Quick recap: accessible (adjective) — sulabh, easy to reach. Ab dimaag mein ek sentence banao."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("accessible-scene-07", 12.92, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#accessible-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
+      tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+      tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
+      ctx.ambient.float(tl, "#hero-float", dur, -16, 2.2, 0.4);
+      ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+    });
+  </script>
+</body>
+</html>

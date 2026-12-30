@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>acknowledge — Quick Recap</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="7" data-duration="10.44" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACKNOWLEDGE</span>
+      </div>
+    </div>
+
+    <div class="recap-stage">
+      <div class="recap-hero">
+        <svg id="acknowledge-recap-svg" class="hero-svg" viewBox="70 70 880 740" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
+          
+      <defs>
+        <radialGradient id="ackAura" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34" /><stop offset="100%" stop-color="#0B1324" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <ellipse id="hero-aura" cx="510" cy="460" rx="390" ry="300" fill="url(#ackAura)" />
+      <g id="hero-main">
+        <circle cx="510" cy="430" r="220" fill="#13213D" stroke="#38BDF8" stroke-width="14" />
+        <circle cx="510" cy="430" r="174" fill="#1B2E52" stroke="#34D399" stroke-width="6" stroke-dasharray="18 12" />
+        <path d="M408 430 L478 500 L624 344" stroke="#34D399" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+      </g>
+      <text x="510" y="746" text-anchor="middle" style="fill:#A7F3D0;font-size:34px" font-weight="900" letter-spacing="4">RECEIVED &amp; NOTED</text>
+        </svg>
+      </div>
+
+      <div class="recap-zone">
+        <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
+        <div id="rc-mean" class="recap-line"><strong>acknowledge (verb)</strong> — Sweekaar karna, maan lena ya receipt/abhaar jatana</div>
+        <div id="rc-hook" class="recap-line" style="color:#FACC15;"><strong>AC + KNOWLEDGE</strong> = openly accept &amp; admit</div>
+        <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
+      </div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="Quick recap: acknowledge (verb) — sweekaar karna, maan lena. Ab dimaag mein ek sentence banao."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("acknowledge-scene-07", 10.44, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#acknowledge-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
+      tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+      tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
+      ctx.ambient.float(tl, "#hero-float", dur, -16, 2.2, 0.4);
+      ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+    });
+  </script>
+</body>
+</html>

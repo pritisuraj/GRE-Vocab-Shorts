@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>accrue — Hook</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="1" data-duration="12.64" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCRUE</span>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="hero-camera">
+        <svg id="accrue-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
+          
+      <defs>
+        <radialGradient id="acruAura" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#10B981" stop-opacity="0.34" /><stop offset="100%" stop-color="#091812" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <ellipse id="hero-aura" cx="510" cy="460" rx="400" ry="300" fill="url(#acruAura)" />
+      <!-- Rising bar stacks topped with golden coins -->
+      <g id="hero-main">
+        <rect x="180" y="540" width="130" height="160" rx="22" fill="#065F46" stroke="#10B981" stroke-width="4" />
+        <rect x="350" y="430" width="130" height="270" rx="22" fill="#047857" stroke="#34D399" stroke-width="4" />
+        <rect x="520" y="310" width="130" height="390" rx="22" fill="#059669" stroke="#6EE7B7" stroke-width="4" />
+        <rect x="690" y="190" width="130" height="510" rx="22" fill="#10B981" stroke="#FACC15" stroke-width="5" />
+      </g>
+      <g id="hero-float" fill="#FACC15" stroke="#FEF08A" stroke-width="4">
+        <circle cx="245" cy="492" r="34" /><circle cx="415" cy="382" r="34" />
+        <circle cx="585" cy="262" r="34" /><circle cx="755" cy="142" r="38" />
+      </g>
+      <text x="510" y="772" text-anchor="middle" style="fill:#A7F3D0;font-size:34px" font-weight="900" letter-spacing="4">COMPOUND INTEREST</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="callout-layer">
+      <div id="co-hook" class="callout-pill mint" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 680px; white-space: nowrap;">
+        STEADY GROWTH
+      </div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="Samay ke saath byaaj ya faayde ka dheere-dheere jama hona — word hai: accrue!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("accrue-scene-01", 12.64, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#accrue-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
+      tl.from("#co-hook", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
+      ctx.ambient.float(tl, "#hero-float", dur, -18, 2.2, 0.5);
+      ctx.ambient.pulse(tl, "#hero-aura", dur, 1.12, 2.8, "510px 460px");
+      const d1 = document.querySelector("#accrue-hero-svg [stroke-dasharray]");
+      if (d1) ctx.ambient.strokeDash(tl, d1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
+  </script>
+</body>
+</html>

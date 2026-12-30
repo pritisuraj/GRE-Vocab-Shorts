@@ -1,0 +1,131 @@
+{
+  "topic": "acclaim",
+  "letter": "A",
+  "title": "Acclaim",
+  "topicPill": "• VOCAB POWER • ACCLAIM",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/əˈkleɪm/",
+  "meaning": "Enthusiastic public praise, approval, or applause.",
+  "meaningHindi": "Khuli taareef, jay-jaykaar, waah-waahi",
+  "etymology": "Latin ad- (to) + clamare (to shout / cry out)",
+  "mnemonic": "A + CLAIM = shouting loudly to claim something is brilliant",
+  "synonyms": ["praise", "applause", "ovation", "tribute"],
+  "antonyms": ["criticism", "censure", "condemnation", "scorn"],
+  "exampleSentence": "The young pianist received worldwide acclaim after her breathtaking concert.",
+  "exampleHindi": "Shandaar concert ke baad us yuva pianist ko duniya bhar se khuli waah-waahi mili.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#190C11",
+    "groundInner": "#2F151F",
+    "surface": "#411D2B",
+    "border": "rgba(250, 204, 21, 0.38)",
+    "grid": "rgba(250, 204, 21, 0.08)",
+    "ink": "#FFFBEB",
+    "muted": "#DEC0C8",
+    "accent": "#FB7185",
+    "accent2": "#FACC15",
+    "active": "#FACC15",
+    "gold": "#FACC15",
+    "glow": "#FB7185"
+  },
+  "audioPath": "vocab/A/sound/acclaim.wav",
+  "syncPath": "vocab/A/sound/acclaim.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCLAIM",
+      "heroMode": "svg",
+      "visual": "Grand crimson opera stage under golden spotlights with rising applause soundwaves and floating laurel confetti.",
+      "text_devanagari": "जब हज़ारों लोग खड़े होकर ज़ोरदार तालियाँ बजाएँ और किसी काम की दिल खोलकर तारीफ़ करें, तो उस गूँजती वाह-वाही को अंग्रेज़ी में क्या कहते हैं? शब्द है, अक्लेम!",
+      "text_caption": "Jab log khade hokar dil kholkar taareef aur taaliyan bajayein — word hai: acclaim!",
+      "callouts": [
+        { "label": "LOUD PRAISE", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCLAIM",
+      "heroMode": "svg",
+      "visual": "Illuminated stage microphone with golden star rating arcs and clapping silhouette hands for acclaim (noun).",
+      "text_devanagari": "अक्लेम एक नाउन है, और इसे वर्ब की तरह भी इस्तेमाल करते हैं। उच्चारण है, अ-क्लेम। इसका मतलब है उत्साह भरी खुली तारीफ़, सराहना या ज़ोरदार वाह-वाही। आसान हिंदी में कहेंगे, जय-जयकार या प्रशंसा।",
+      "text_caption": "Acclaim ek noun hai, uh-KLAYM. Meaning: enthusiastic public praise — khuli taareef, waah-waahi.",
+      "callouts": [
+        { "label": "(noun)", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈkleɪm/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCLAIM",
+      "heroMode": "svg",
+      "visual": "Chunky glowing blocks A + CLAIM attached to a golden megaphone broadcasting cheering waves across a concert hall.",
+      "text_devanagari": "इसे याद रखने की ट्रिक बेहद सरल है। अक्लेम को पढ़ो, अ-क्लेम, यानी क्लेम करना। सोचो पूरी भीड़ हाथ उठाकर ज़ोर से क्लेम कर रही है कि यही सबसे बेहतरीन है। ऐसी खुली सराहना ही अक्लेम है।",
+      "text_caption": "Trick: A + CLAIM! Bheed zor se claim kar rahi hai ki yeh best hai = acclaim.",
+      "callouts": [
+        { "label": "SHOUTING PRAISE", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCLAIM",
+      "heroMode": "svg",
+      "visual": "Classical theater arch diagram: Latin ad- (to) + clamare (to shout) -> acclaim.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा से आई हैं। ऐड का मतलब होता है की ओर, और क्लेमारे का मतलब है ज़ोर से पुकारना या चिल्लाना। दोनों मिलकर बने अक्लेम, यानी खुशी से नाम पुकारकर तारीफ़ करना।",
+      "text_caption": "Latin ad- (to) + clamare (to shout) milkar bana acclaim.",
+      "callouts": [
+        { "label": "ad- = toward", "color": "coral", "from": [230, 680], "to": [360, 820] },
+        { "label": "clamare = shout", "color": "gold", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCLAIM",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (praise, applause, ovation, tribute) vs Antonyms (criticism, censure, condemnation, scorn).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, प्रेज़, अप्लॉज़, ओवेशन, और ट्रिब्यूट, जो सराहना और सम्मान दर्शाते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, क्रिटिसिज़्म, सेंशोर, कंडमनेशन, और स्कॉर्न, यानी कड़ी आलोचना या तिरस्कार।",
+      "text_caption": "Synonyms: praise, applause, ovation, tribute. Antonyms: criticism, censure, condemnation, scorn.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Praise & Applause", "desc": "praise • applause • ovation • tribute" },
+        { "badge": "ANTONYMS", "title": "Criticism", "desc": "criticism • censure • condemnation • scorn" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCLAIM",
+      "heroMode": "svg",
+      "visual": "Young pianist seated at a grand black piano under golden opera beams with warm glowing cheering arcs around the hall.",
+      "text_devanagari": "असली वाक्य देखो। द यंग पियानिस्ट रिसीव्ड वर्ल्डवाइड अक्लेम आफ़्टर हर ब्रेथटेकिंग कॉन्सर्ट। हिंदी मतलब है, अपने शानदार कॉन्सर्ट के बाद उस युवा पियानिस्ट को दुनिया भर से खुली वाह-वाही मिली।",
+      "text_caption": "The young pianist received worldwide acclaim after her breathtaking concert."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCLAIM",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 opera spotlight stage enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। अक्लेम, यानी क्लेम करके तारीफ़ करना, मतलब खुली वाह-वाही और प्रशंसा। अब एक पल रुकिए, और अपने दिमाग़ में इसका एक छोटा सा वाक्य बनाइए।",
+      "text_caption": "Quick recap: acclaim (noun) — khuli taareef, waah-waahi. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "acclaim (noun)",
+        "meaning": "public praise • khuli taareef",
+        "mnemonic": "A + CLAIM = shouting loudly in praise",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

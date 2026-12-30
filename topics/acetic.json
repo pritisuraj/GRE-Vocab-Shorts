@@ -1,0 +1,131 @@
+{
+  "topic": "acetic",
+  "letter": "A",
+  "title": "Acetic",
+  "topicPill": "• VOCAB POWER • ACETIC",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/əˈsiː.tɪk/",
+  "meaning": "Relating to vinegar or having a sharp, sour, acidic taste or smell.",
+  "meaningHindi": "Sirke se juda hua ya tez khatta swaad aur gandh wala",
+  "etymology": "Latin acetum (vinegar) from acere (to be sour)",
+  "mnemonic": "ACETIC ≈ ACID + VINEGAR = sharp sour scent of vinegar",
+  "synonyms": ["vinegary", "sour", "acidic", "tart"],
+  "antonyms": ["sweet", "mild", "bland", "alkaline"],
+  "exampleSentence": "A splash of acetic dressing gave the fresh summer salad a lively tang.",
+  "exampleHindi": "Sirke wale khatte dressing ki ek chhinte ne taaze summer salad ko chatpata swaad diya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#161411",
+    "groundInner": "#2B251E",
+    "surface": "#3A3127",
+    "border": "rgba(245, 158, 11, 0.4)",
+    "grid": "rgba(56, 189, 248, 0.08)",
+    "ink": "#FFFBEB",
+    "muted": "#D6CBB8",
+    "accent": "#F59E0B",
+    "accent2": "#38BDF8",
+    "active": "#38BDF8",
+    "gold": "#FACC15",
+    "glow": "#F59E0B"
+  },
+  "audioPath": "vocab/A/sound/acetic.wav",
+  "syncPath": "vocab/A/sound/acetic.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACETIC",
+      "heroMode": "svg",
+      "visual": "Artisan vinegar cellar bench with an amber glass dropper bottle releasing glowing cyan-gold sour vapor swirls.",
+      "text_devanagari": "सिरके की बोतल खोलते ही जो तेज़, तीखी और खट्टी खुशबू नाक को छू जाती है, विज्ञान और अंग्रेज़ी में उस खट्टे गुण को कहते हैं, असेटिक!",
+      "text_caption": "Sirke jaisi tez khatti khushboo aur swaad wala — word hai: acetic!",
+      "callouts": [
+        { "label": "VINEGAR SOUR", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACETIC",
+      "heroMode": "svg",
+      "visual": "Chemistry beaker labeled pH LOW beside an artisan glass vinegar cruet for acetic (adjective).",
+      "text_devanagari": "असेटिक एक एडजेक्टिव है, उच्चारण है, अ-सी-टिक। इसका मतलब है सिरके से जुड़ा हुआ, या सिरके जैसा तेज़ खट्टा स्वाद और गंध रखने वाला। हिंदी में कहेंगे, सिरकेदार या तेज़ खट्टा।",
+      "text_caption": "Acetic ek adjective hai, uh-SEE-tik. Meaning: vinegary, sharp, or sour — sirke jaisa khatta.",
+      "callouts": [
+        { "label": "(adjective)", "color": "gold", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈsiː.tɪk/", "color": "cyan", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACETIC",
+      "heroMode": "svg",
+      "visual": "Glowing blocks ACID + VINEGAR merging into a bubbling amber flask marked ACETIC.",
+      "text_devanagari": "इसकी आसान ट्रिक देखो। असेटिक सुनते ही याद आता है शब्द, ऐसिड और सिरके वाला ऐसिटिक ऐसिड। यानी सिरके की तेज़ खटास और तीखेपन से जुड़ा हर स्वाद असेटिक है।",
+      "text_caption": "Trick: ACETIC = ACIDIC vinegar! Sirke ka tez khatta taste = acetic.",
+      "callouts": [
+        { "label": "ACIDIC TANG", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACETIC",
+      "heroMode": "svg",
+      "visual": "Cedar cellar plaque diagram: Latin acere (to be sour) -> acetum (vinegar) -> acetic.",
+      "text_devanagari": "इसकी जड़ें लैटिन शब्द असेरे से आती हैं, जिसका मतलब है खट्टा होना। इसी से बना असिटम यानी सिरका, और फिर अंग्रेज़ी शब्द असेटिक।",
+      "text_caption": "Latin acere (to be sour) → acetum (vinegar) → English acetic.",
+      "callouts": [
+        { "label": "acetum", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "vinegar", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACETIC",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (vinegary, sour, acidic, tart) vs Antonyms (sweet, mild, bland, alkaline).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, विनेगरी, सावर, एसिडिक, और टार्ट, जो खट्टे स्वाद का इशारा करते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, स्वीट, माइल्ड, ब्लैंड, और अल्कलाइन, यानी मीठा या हल्का स्वाद।",
+      "text_caption": "Synonyms: vinegary, sour, acidic, tart. Antonyms: sweet, mild, bland, alkaline.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Sharp & Sour", "desc": "vinegary • sour • acidic • tart" },
+        { "badge": "ANTONYMS", "title": "Sweet / Mild", "desc": "sweet • mild • bland • alkaline" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACETIC",
+      "heroMode": "svg",
+      "visual": "Crisp ceramic salad bowl filled with glowing greens as golden droplets pour from a tilted glass vinegar cruet.",
+      "text_devanagari": "असली वाक्य देखो। अ स्प्लैश ऑफ़ असेटिक ड्रेसिंग गेव द फ़्रेश समर सलाद अ लाइवली टैंग। हिंदी मतलब है, सिरके वाले खट्टे ड्रेसिंग के एक छींटे ने ताज़े समर सलाद को चटपटा स्वाद दे दिया।",
+      "text_caption": "A splash of acetic dressing gave the fresh summer salad a lively tang."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACETIC",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 amber vinegar bottle hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। असेटिक, याद रखो ऐसिडिक सिरका, मतलब सिरके जैसा तेज़ खट्टा। अब अपने दिमाग़ में इसका एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: acetic (adjective) — sirke jaisa khatta. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "acetic (adjective)",
+        "meaning": "vinegary / sour • sirke jaisa khatta",
+        "mnemonic": "ACETIC = acidic vinegar tang",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

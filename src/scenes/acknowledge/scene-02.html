@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>acknowledge — Word &amp; Meaning</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="2" data-duration="15.40" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACKNOWLEDGE</span>
+      </div>
+      <span class="pos-badge">(verb)</span>
+    </div>
+
+    <div class="hero-stage" style="top: 382px; height: 760px;">
+      <div class="hero-camera">
+        <svg class="hero-svg" viewBox="0 0 980 680" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:980px;height:680px;">
+          
+      <g id="def-art">
+        <rect x="200" y="180" width="580" height="310" rx="34" fill="#13213D" stroke="#38BDF8" stroke-width="5" />
+        <path d="M220 200 L490 360 L760 200" stroke="#38BDF8" stroke-width="8" fill="none" />
+        <circle cx="710" cy="420" r="56" fill="#34D399" />
+        <text x="710" y="438" text-anchor="middle" style="fill:#0B1324;font-size:48px" font-weight="900">✓</text>
+      </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="def-text-zone">
+      <div id="def-ipa" class="def-ipa">/əkˈnɒl.ɪdʒ/  •  uk-NOL-ij</div>
+      <div id="def-en" class="def-en">To accept, admit, or recognize the truth, receipt, or existence of something.</div>
+      <div id="def-hi" class="def-hi">Sweekaar karna, maan lena ya receipt/abhaar jatana</div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="Acknowledge ek verb hai, uk-NOL-ij. Meaning: accept, admit, or recognize — sweekaar karna."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("acknowledge-scene-02", 15.40, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#def-art", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
+      tl.from("#def-ipa", { scale: 0.85, opacity: 0, duration: 0.45, ease: "back.out(1.6)" }, 0.55);
+      tl.from("#def-en", { y: 24, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.95);
+      tl.from("#def-hi", { y: 24, opacity: 0, duration: 0.5, ease: "power2.out" }, 1.45);
+      ctx.ambient.float(tl, "#def-art", dur, -12, 2.8);
+      const d2 = document.querySelector(".hero-svg [stroke-dasharray]");
+      if (d2) ctx.ambient.strokeDash(tl, d2, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
+  </script>
+</body>
+</html>

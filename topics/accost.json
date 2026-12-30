@@ -1,0 +1,131 @@
+{
+  "topic": "accost",
+  "letter": "A",
+  "title": "Accost",
+  "topicPill": "• VOCAB POWER • ACCOST",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əˈkɒst/",
+  "meaning": "To approach and speak to someone boldly, aggressively, or unexpectedly.",
+  "meaningHindi": "Achanak ya tezi se kisi ke paas jakar baat karna ya tokna",
+  "etymology": "Latin ad- (to) + costa (rib / side) -> go right up to someone's side",
+  "mnemonic": "AT + COST = stepping right up beside someone to ask for attention or money",
+  "synonyms": ["confront", "approach", "hail", "intercept"],
+  "antonyms": ["avoid", "ignore", "evade", "shun"],
+  "exampleSentence": "Reporters tried to accost the director right outside the theater exit.",
+  "exampleHindi": "Reporters ne theater ke exit ke theek bahar director ko rokkar baat karne ki koshish ki.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#17101A",
+    "groundInner": "#2B1C30",
+    "surface": "#3A2641",
+    "border": "rgba(255, 107, 87, 0.38)",
+    "grid": "rgba(250, 204, 21, 0.08)",
+    "ink": "#FDF4FF",
+    "muted": "#D1B9D6",
+    "accent": "#FF6B57",
+    "accent2": "#FACC15",
+    "active": "#FACC15",
+    "gold": "#FACC15",
+    "glow": "#FF6B57"
+  },
+  "audioPath": "vocab/A/sound/accost.wav",
+  "syncPath": "vocab/A/sound/accost.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCOST",
+      "heroMode": "svg",
+      "visual": "Busy evening crosswalk under warm neon awnings where a bold figure steps right into another person's path with a glowing speech bolt.",
+      "text_devanagari": "आप शांति से सड़क पर जा रहे हों और अचानक कोई सीधे सामने आकर बेझिझक टोक दे या सवाल पूछने लगे, तो अंग्रेज़ी में इस हरकत को कहते हैं, अकॉस्ट!",
+      "text_caption": "Achanak seedhe saamne aakar kisi ko tokna ya baat karna — word hai: accost!",
+      "callouts": [
+        { "label": "BOLD APPROACH", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCOST",
+      "heroMode": "svg",
+      "visual": "Two stylized figures meeting abruptly with animated soundwave burst between them for accost (verb).",
+      "text_devanagari": "अकॉस्ट एक वर्ब है, उच्चारण है, अ-कॉस्ट। इसका मतलब है किसी के पास अचानक, बेबाक या थोड़े आक्रामक अंदाज़ में जाकर सीधे बात करना या टोक देना। हिंदी में कहेंगे, अचानक रोककर बात करना।",
+      "text_caption": "Accost ek verb hai, uh-KOST. Meaning: approach and speak boldly — achanak tokna.",
+      "callouts": [
+        { "label": "(verb)", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈkɒst/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCOST",
+      "heroMode": "svg",
+      "visual": "Glowing blocks AT + COST beside a persistent street salesperson stepping boldly up to a passing pedestrian.",
+      "text_devanagari": "इसकी आसान ट्रिक सुनो। अकॉस्ट को जोड़ो, ऐट कॉस्ट। सोचो किसी बाज़ार में अचानक कोई दुकानदार सामने आकर बोले — सर, इसे इसी कॉस्ट पर ले लो! बस यही अचानक टोकना अकॉस्ट है।",
+      "text_caption": "Trick: AT COST! Bazaar mein kisi ka achanak rokkar offer dena = accost.",
+      "callouts": [
+        { "label": "STOP & SPEAK", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCOST",
+      "heroMode": "svg",
+      "visual": "Streetlamp slate plaque diagram: Latin ad- (to) + costa (rib/side) -> approach someone's side -> accost.",
+      "text_devanagari": "इसकी जड़ें लैटिन शब्दों से आती हैं। ऐड का मतलब है की ओर, और कॉस्टा का मतलब है पसली या बगल। मिलाकर बना अकॉस्ट, यानी बिल्कुल किसी की बगल में जाकर खड़ा हो जाना।",
+      "text_caption": "Latin ad- (to) + costa (side/rib) → step right beside someone → accost.",
+      "callouts": [
+        { "label": "ad- = toward", "color": "coral", "from": [230, 680], "to": [360, 820] },
+        { "label": "costa = side", "color": "gold", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCOST",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (confront, approach, hail, intercept) vs Antonyms (avoid, ignore, evade, shun).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, कॉनफ़्रंट, अप्रोच, हेल, और इंटरसेप्ट, जो सामने आकर टोकने का भाव देते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, अवॉइड, इग्नोर, इवेड, और शन, यानी नज़रअंदाज़ करना या दूर रहना।",
+      "text_caption": "Synonyms: confront, approach, hail, intercept. Antonyms: avoid, ignore, evade, shun.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Confront Boldly", "desc": "confront • approach • hail • intercept" },
+        { "badge": "ANTONYMS", "title": "Avoid / Ignore", "desc": "avoid • ignore • evade • shun" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCOST",
+      "heroMode": "svg",
+      "visual": "Evening theater marquee exit glowing yellow with microphones and flash bulbs stepping toward a director silhouette.",
+      "text_devanagari": "असली वाक्य देखो। रिपोर्टर्स ट्राइड टू अकॉस्ट द डायरेक्टर राइट आउटसाइड द थिएटर एग्ज़िट। हिंदी मतलब है, रिपोर्टर्स ने थिएटर के बाहर निकलते ही डायरेक्टर को रोककर बात करने की कोशिश की।",
+      "text_caption": "Reporters tried to accost the director right outside the theater exit."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCOST",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 evening crosswalk approach hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। अकॉस्ट, याद रखो ऐट कॉस्ट बोलकर अचानक रोकना, मतलब बेबाक तरीके से टोकना या बात करना। अब दिमाग़ में इसका एक छोटा सा वाक्य बनाइए।",
+      "text_caption": "Quick recap: accost (verb) — achanak rokkar baat karna. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "accost (verb)",
+        "meaning": "approach boldly • achanak tokna",
+        "mnemonic": "AT COST = step right up & speak",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

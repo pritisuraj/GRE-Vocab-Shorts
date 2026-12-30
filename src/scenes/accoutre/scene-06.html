@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>accoutre — Real-World Example</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="6" data-duration="15.58" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCOUTRE</span>
+      </div>
+    </div>
+
+    <div class="example-text-zone">
+      <div class="example-eyebrow">EXAMPLE SENTENCE</div>
+      <div class="example-sentence">
+        “The rescue team was quick to <span id="glow-target" class="example-highlight">accoutre</span> every climber with ropes, helmets, and thermal gear.”
+      </div>
+      <div class="example-hi">
+        Rescue team ne har climber ko rassi, helmet aur thermal gear se turant taiyaar kar diya.
+      </div>
+    </div>
+
+    <div class="hero-stage" style="top: 868px; height: 700px;">
+      <div class="hero-camera">
+        <svg class="hero-svg" viewBox="0 0 1020 640" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:1020px;height:640px;">
+          
+      <rect x="120" y="150" width="780" height="340" rx="34" fill="#23212B" stroke="#FB923C" stroke-width="4" />
+      <circle cx="300" cy="300" r="80" fill="#FB923C" stroke="#FFF7ED" stroke-width="5" />
+      <text x="300" y="314" text-anchor="middle" style="fill:#141318;font-size:30px" font-weight="900">HELMET</text>
+      <circle cx="510" cy="300" r="80" fill="none" stroke="#FDBA74" stroke-width="18" stroke-dasharray="28 14" />
+      <text x="510" y="314" text-anchor="middle" style="fill:#FFF7ED;font-size:30px" font-weight="900">ROPE</text>
+      <rect x="650" y="220" width="160" height="160" rx="28" fill="#312E3B" stroke="#94A3B8" stroke-width="5" />
+      <text x="730" y="314" text-anchor="middle" style="fill:#FFF7ED;font-size:28px" font-weight="900">JACKET</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="The rescue team was quick to accoutre every climber with ropes, helmets, and thermal gear."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("accoutre-scene-06", 15.58, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".example-text-zone", { y: -22, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.1);
+      tl.from(".hero-svg", { scale: 0.92, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.25);
+      ctx.ambient.pulse(tl, "#glow-target", dur, 1.06, 2.2);
+      const exF = document.getElementById("ex-float");
+      if (exF) ctx.ambient.float(tl, exF, dur, -12, 2.4);
+      const d6 = document.querySelector(".hero-svg [stroke-dasharray]");
+      if (d6) ctx.ambient.strokeDash(tl, d6, dur, -36 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
+  </script>
+</body>
+</html>

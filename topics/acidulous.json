@@ -1,0 +1,131 @@
+{
+  "topic": "acidulous",
+  "letter": "A",
+  "title": "Acidulous",
+  "topicPill": "• VOCAB POWER • ACIDULOUS",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/əˈsɪd.jʊ.ləs/",
+  "meaning": "Slightly sour, sharp, or biting in taste or manner of speaking.",
+  "meaningHindi": "Halka khatta, teekha ya chubhne wala",
+  "etymology": "Latin acidulus (slightly sour) from acidus (sour)",
+  "mnemonic": "ACID + LITTLE (-ulous) = a little bit acidic, tangy, or sharp",
+  "synonyms": ["tart", "tangy", "sharp", "biting"],
+  "antonyms": ["sweet", "sugary", "gentle", "soothing"],
+  "exampleSentence": "His acidulous comment quieted the cheerful room in an instant.",
+  "exampleHindi": "Unki teekhi aur chubhne wali tippani ne khushnuma kamre ko pal bhar mein shant kar diya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0D1917",
+    "groundInner": "#162E2A",
+    "surface": "#1F403B",
+    "border": "rgba(234, 179, 8, 0.4)",
+    "grid": "rgba(45, 212, 191, 0.08)",
+    "ink": "#FEFCE8",
+    "muted": "#B4D1CB",
+    "accent": "#EAB308",
+    "accent2": "#2DD4BF",
+    "active": "#2DD4BF",
+    "gold": "#EAB308",
+    "glow": "#EAB308"
+  },
+  "audioPath": "vocab/A/sound/acidulous.wav",
+  "syncPath": "vocab/A/sound/acidulous.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACIDULOUS",
+      "heroMode": "svg",
+      "visual": "Dusk lemon orchard tasting bar showing a bright yellow lemon slice splashing tiny glowing zest sparks into a crystal glass.",
+      "text_devanagari": "न बहुत ज़्यादा कड़वा और न मीठा — बल्कि हल्का खट्टा, चटपटा और ज़रा सा चुभने वाला स्वाद या तंज़! अंग्रेज़ी में इस ख़ास अहसास का शब्द है, असिड्यूलस!",
+      "text_caption": "Halka khatta, tangy ya zara sa chubhne wala andaaz — word hai: acidulous!",
+      "callouts": [
+        { "label": "SLIGHTLY SHARP", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACIDULOUS",
+      "heroMode": "svg",
+      "visual": "Zest intensity meter pointing cleanly to MILD-SHARP beside a lemon wedge and subtle speech spark for acidulous (adjective).",
+      "text_devanagari": "असिड्यूलस एक एडजेक्टिव है, उच्चारण है, अ-सिड-यु-लस। इसका मतलब है स्वाद में हल्का खट्टा और तीखा, या फिर बोलचाल में थोड़ा चुभने वाला व्यंग्य भरा लहजा। हिंदी में कहेंगे, हल्का खट्टा या तीखा।",
+      "text_caption": "Acidulous ek adjective hai, uh-SID-yoo-lus. Meaning: slightly sour or sharp — halka khatta.",
+      "callouts": [
+        { "label": "(adjective)", "color": "gold", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈsɪd.jʊ.ləs/", "color": "cyan", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACIDULOUS",
+      "heroMode": "svg",
+      "visual": "Blocks ACID + -ULOUS showing a tiny amber lemon drop creating crisp rippling rings in a tasting glass.",
+      "text_devanagari": "इसकी ट्रिक बेहद सीधी है। असिड्यूलस को तोड़ो, ऐसिड प्लस यूलस। यूलस यानी थोड़ा सा। बस थोड़ा सा ऐसिडिक यानी हल्का खट्टा या हल्का तीखा — वही असिड्यूलस है।",
+      "text_caption": "Trick: ACID + LITTLE! Thoda sa acidic ya tangy taste/tone = acidulous.",
+      "callouts": [
+        { "label": "A BIT ACIDIC", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACIDULOUS",
+      "heroMode": "svg",
+      "visual": "Orchard slate plaque flow: Latin acidus (sour) -> acidulus (slightly sour) -> acidulous.",
+      "text_caption": "Latin acidus (sour) → acidulus (slightly sour) → English acidulous.",
+      "text_devanagari": "इसकी जड़ें लैटिन शब्द ऐसिडस से आती हैं, जिसका मतलब है खट्टा। इसी का छोटा रूप बना ऐसिडुलस, यानी हल्का सा खट्टा। यही अंग्रेज़ी में बनकर आया असिड्यूलस।",
+      "callouts": [
+        { "label": "acidulus", "color": "gold", "from": [230, 680], "to": [360, 820] },
+        { "label": "slightly sour", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACIDULOUS",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (tart, tangy, sharp, biting) vs Antonyms (sweet, sugary, gentle, soothing).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, टार्ट, टैंगी, शार्प, और बाइटिंग, जो खट्टे या चुभते लहजे को बताते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, स्वीट, शुगरी, जेंटल, और सूदिंग, यानी मीठा और सुकून भरा।",
+      "text_caption": "Synonyms: tart, tangy, sharp, biting. Antonyms: sweet, sugary, gentle, soothing.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Tangy & Sharp", "desc": "tart • tangy • sharp • biting" },
+        { "badge": "ANTONYMS", "title": "Sweet & Gentle", "desc": "sweet • sugary • gentle • soothing" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACIDULOUS",
+      "heroMode": "svg",
+      "visual": "Warm lounge table going hush as one glowing yellow sharp remark arrow cuts across calm floating soundwaves.",
+      "text_devanagari": "असली वाक्य देखो। हिज़ असिड्यूलस कॉमेंट क्वाइटेड द चीयरफुल रूम इन ऐन इंस्टेंट। हिंदी मतलब है, उनकी तीखी और चुभने वाली टिप्पणी ने खुशमिज़ाज़ कमरे को पल भर में शांत कर दिया।",
+      "text_caption": "His acidulous comment quieted the cheerful room in an instant."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACIDULOUS",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 dusk lemon orchard hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। असिड्यूलस, याद रखो हल्का ऐसिडिक, मतलब ज़रा सा खट्टा या तीखा। अब अपने दिमाग़ में इसका एक वाक्य खुद बनाइए।",
+      "text_caption": "Quick recap: acidulous (adjective) — halka khatta ya teekha. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "acidulous (adjective)",
+        "meaning": "slightly sour • halka khatta",
+        "mnemonic": "ACID + -ULOUS = a little sharp",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

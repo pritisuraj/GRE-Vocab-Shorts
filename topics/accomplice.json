@@ -1,0 +1,131 @@
+{
+  "topic": "accomplice",
+  "letter": "A",
+  "title": "Accomplice",
+  "topicPill": "• VOCAB POWER • ACCOMPLICE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/əˈkɒm.plɪs/",
+  "meaning": "A person who helps another commit a crime or wrongdoing.",
+  "meaningHindi": "Jurm ya galat kaam mein saath dene wala sahaayak",
+  "etymology": "Latin ad- (to) + complicare (to fold together / tangle)",
+  "mnemonic": "ACCOMPLISH + CRIME = partner who helps accomplish a wrong deed",
+  "synonyms": ["partner", "collaborator", "abettor", "conspirator"],
+  "antonyms": ["opponent", "rival", "witness", "accuser"],
+  "exampleSentence": "Police traced the phone call to locate the thief's hidden accomplice.",
+  "exampleHindi": "Police ne chor ke chhuppe hue saathi ko pakadne ke liye phone call trace ki.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0D1317",
+    "groundInner": "#18242C",
+    "surface": "#223440",
+    "border": "rgba(248, 113, 113, 0.36)",
+    "grid": "rgba(56, 189, 248, 0.08)",
+    "ink": "#E2E8F0",
+    "muted": "#94B0C2",
+    "accent": "#38BDF8",
+    "accent2": "#F87171",
+    "active": "#F87171",
+    "gold": "#FACC15",
+    "glow": "#F87171"
+  },
+  "audioPath": "vocab/A/sound/accomplice.wav",
+  "syncPath": "vocab/A/sound/accomplice.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCOMPLICE",
+      "heroMode": "svg",
+      "visual": "Rainy noir alleyway under a glowing steel streetlamp casting two conspiratorial shadows near a brick corner.",
+      "text_devanagari": "अकेले नहीं, बल्कि जब कोई दूसरा व्यक्ति चुपचाप किसी ग़लत काम या चोरी में बराबर का साथ दे, तो ऐसे साथी को अंग्रेज़ी में कहते हैं, अकम्प्लिस!",
+      "text_caption": "Kisi galat kaam mein chupchap saath dene wala partner — word hai: accomplice!",
+      "callouts": [
+        { "label": "PARTNER IN CRIME", "color": "coral", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCOMPLICE",
+      "heroMode": "svg",
+      "visual": "Two linked shadowy silhouettes connected by a glowing red warning line beneath a magnifying glass badge for accomplice (noun).",
+      "text_devanagari": "अकम्प्लिस एक नाउन है, उच्चारण है, अ-कॉम-प्लिस। इसका मतलब है कोई ऐसा व्यक्ति जो किसी जुर्म या ग़लत काम को अंजाम देने में दूसरे की मदद करे। हिंदी में कहेंगे, सह-अपराधी या ग़लत काम का साथी।",
+      "text_caption": "Accomplice ek noun hai, uh-KOM-plis. Meaning: someone who helps in a crime — sah-apraadhi.",
+      "callouts": [
+        { "label": "(noun)", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈkɒm.plɪs/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCOMPLICE",
+      "heroMode": "svg",
+      "visual": "Glowing warning blocks A + C + COMPLICE linking two gloved hands passing a getaway key under a streetlamp.",
+      "text_devanagari": "याद रखने की सीधी ट्रिक देखो। अकम्प्लिस की आवाज़ बिल्कुल अकम्प्लिश जैसी है। जो किसी ग़लत प्लान को अकम्प्लिश यानी पूरा करने में साथ खड़ा हो जाए, बस वही है अकम्प्लिस।",
+      "text_caption": "Trick: ACCOMPLISH + CRIME! Galat plan poora karne mein saath dene wala = accomplice.",
+      "callouts": [
+        { "label": "HELPS ACCOMPLISH", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCOMPLICE",
+      "heroMode": "svg",
+      "visual": "Noir slate plaque diagram: Latin ad- (to) + complicare (to fold/tangle together) -> accomplice.",
+      "text_devanagari": "इसकी जड़ें लैटिन शब्द से आती हैं। ऐड का मतलब की ओर, और कॉम्प्लिकारे का मतलब एक साथ उलझाना या जोड़ना। वहीं से बना अकम्प्लिस, यानी जो किसी गलत साज़िश में उलझा या जुड़ा हो।",
+      "text_caption": "Latin ad- (to) + complicare (fold/tangle together) milkar bana accomplice.",
+      "callouts": [
+        { "label": "ad- = to", "color": "cyan", "from": [230, 680], "to": [360, 820] },
+        { "label": "complicare = tangle", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCOMPLICE",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (partner, collaborator, abettor, conspirator) vs Antonyms (opponent, rival, witness, accuser).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, पार्टनर, कोलैबोरेटर, अबेटर, और कॉन्स्पिरेटर, जो साथ देने वाले लोग दर्शाते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, अपोनेंट, राइवल, विटनेस, और एक्यूज़र, यानी विरोधी या गवाह।",
+      "text_caption": "Synonyms: partner, collaborator, abettor, conspirator. Antonyms: opponent, rival, witness, accuser.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Co-conspirator", "desc": "partner • collaborator • abettor • conspirator" },
+        { "badge": "ANTONYMS", "title": "Against / Witness", "desc": "opponent • rival • witness • accuser" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCOMPLICE",
+      "heroMode": "svg",
+      "visual": "City map trace connecting two glowing phone towers through a rainy dark skyline with police beacon highlights.",
+      "text_devanagari": "असली वाक्य देखो। पुलिस ट्रेस्ड द फ़ोन कॉल टू लोकेट द थीफ़्स हिडन अकम्प्लिस। हिंदी मतलब है, पुलिस ने चोर के छिपे हुए साथी का पता लगाने के लिए फ़ोन कॉल ट्रेस की।",
+      "text_caption": "Police traced the phone call to locate the thief's hidden accomplice."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCOMPLICE",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 noir alleyway streetlamp hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। अकम्प्लिस, याद रखो ग़लत काम अकम्प्लिश करने वाला साथी, मतलब सह-अपराधी। अब अपने दिमाग़ में इसका एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: accomplice (noun) — galat kaam mein saathi. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "accomplice (noun)",
+        "meaning": "partner in wrongdoing • sah-apraadhi",
+        "mnemonic": "ACCOMPLISH a wrong deed together",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

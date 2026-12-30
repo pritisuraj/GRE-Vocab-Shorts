@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>acclaim — Real-World Example</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="6" data-duration="15.21" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCLAIM</span>
+      </div>
+    </div>
+
+    <div class="example-text-zone">
+      <div class="example-eyebrow">EXAMPLE SENTENCE</div>
+      <div class="example-sentence">
+        “The young pianist received worldwide <span id="glow-target" class="example-highlight">acclaim</span> after her breathtaking concert.”
+      </div>
+      <div class="example-hi">
+        Shandaar concert ke baad us yuva pianist ko duniya bhar se khuli waah-waahi mili.
+      </div>
+    </div>
+
+    <div class="hero-stage" style="top: 868px; height: 700px;">
+      <div class="hero-camera">
+        <svg class="hero-svg" viewBox="0 0 1020 640" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:1020px;height:640px;">
+          
+      <!-- Grand piano on stage -->
+      <rect x="120" y="450" width="780" height="44" rx="18" fill="#411D2B" stroke="#FACC15" stroke-width="4" />
+      <path d="M240 450 L240 290 Q460 220 680 290 L680 450 Z" fill="#190C11" stroke="#FACC15" stroke-width="5" />
+      <rect x="270" y="396" width="380" height="54" rx="8" fill="#FFFBEB" />
+      <g fill="#190C11">
+        <rect x="306" y="396" width="22" height="32" rx="4" />
+        <rect x="366" y="396" width="22" height="32" rx="4" />
+        <rect x="446" y="396" width="22" height="32" rx="4" />
+        <rect x="506" y="396" width="22" height="32" rx="4" />
+        <rect x="566" y="396" width="22" height="32" rx="4" />
+      </g>
+      <g id="ex-float" fill="#FACC15">
+        <circle cx="770" cy="240" r="24" /><circle cx="830" cy="190" r="18" />
+        <text x="796" y="318" text-anchor="middle" style="fill:#FACC15;font-size:34px" font-weight="900">OVATION</text>
+      </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="The young pianist received worldwide acclaim after her breathtaking concert."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("acclaim-scene-06", 15.21, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".example-text-zone", { y: -22, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.1);
+      tl.from(".hero-svg", { scale: 0.92, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.25);
+      ctx.ambient.pulse(tl, "#glow-target", dur, 1.06, 2.2);
+      const exF = document.getElementById("ex-float");
+      if (exF) ctx.ambient.float(tl, exF, dur, -12, 2.4);
+      const d6 = document.querySelector(".hero-svg [stroke-dasharray]");
+      if (d6) ctx.ambient.strokeDash(tl, d6, dur, -36 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
+  </script>
+</body>
+</html>

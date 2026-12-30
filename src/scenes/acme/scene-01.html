@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>acme — Hook</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="1" data-duration="12.06" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACME</span>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="hero-camera">
+        <svg id="acme-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
+          
+      <defs>
+        <radialGradient id="acmeAura" cx="50%" cy="32%" r="48%">
+          <stop offset="0%" stop-color="#FACC15" stop-opacity="0.42" /><stop offset="100%" stop-color="#0C1224" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <ellipse id="hero-aura" cx="510" cy="280" rx="360" ry="260" fill="url(#acmeAura)" />
+      <!-- Alpine peak & golden flag -->
+      <g id="hero-main">
+        <polygon points="100,720 510,160 920,720" fill="#162140" stroke="#7DD3FC" stroke-width="5" stroke-linejoin="round" />
+        <polygon points="370,352 510,160 650,352 560,316 510,364 460,316" fill="#F0F9FF" />
+        <line x1="510" y1="86" x2="510" y2="164" stroke="#FACC15" stroke-width="10" stroke-linecap="round" />
+        <polygon points="510,88 640,124 510,160" fill="#FACC15" />
+      </g>
+      <g id="hero-float" fill="#FACC15">
+        <circle cx="510" cy="86" r="14" />
+      </g>
+      <text x="510" y="776" text-anchor="middle" style="fill:#FEF08A;font-size:36px" font-weight="900" letter-spacing="5">ABSOLUTE PINNACLE</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="callout-layer">
+      <div id="co-hook" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 680px; white-space: nowrap;">
+        HIGHEST PEAK
+      </div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="Kamyaabi ya kala ka sabse uncha shikhar — word hai: acme!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("acme-scene-01", 12.06, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#acme-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
+      tl.from("#co-hook", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
+      ctx.ambient.float(tl, "#hero-float", dur, -18, 2.2, 0.5);
+      ctx.ambient.pulse(tl, "#hero-aura", dur, 1.12, 2.8, "510px 460px");
+      const d1 = document.querySelector("#acme-hero-svg [stroke-dasharray]");
+      if (d1) ctx.ambient.strokeDash(tl, d1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
+  </script>
+</body>
+</html>

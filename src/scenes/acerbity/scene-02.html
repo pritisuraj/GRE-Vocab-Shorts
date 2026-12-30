@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>acerbity — Word &amp; Meaning</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="2" data-duration="13.82" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACERBITY</span>
+      </div>
+      <span class="pos-badge">(noun)</span>
+    </div>
+
+    <div class="hero-stage" style="top: 382px; height: 760px;">
+      <div class="hero-camera">
+        <svg class="hero-svg" viewBox="0 0 980 680" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:980px;height:680px;">
+          
+      <g id="def-art">
+        <circle cx="320" cy="310" r="110" fill="#A3E635" stroke="#F7FEE7" stroke-width="6" />
+        <text x="320" y="324" text-anchor="middle" style="fill:#13160B;font-size:34px" font-weight="900">TASTE</text>
+        <polygon points="560,200 790,220 750,390 540,370" fill="#FB7185" stroke="#F7FEE7" stroke-width="5" />
+        <text x="660" y="314" text-anchor="middle" style="fill:#13160B;font-size:34px" font-weight="900">TONE</text>
+      </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="def-text-zone">
+      <div id="def-ipa" class="def-ipa">/əˈsɜː.bə.ti/  •  uh-SUR-buh-tee</div>
+      <div id="def-en" class="def-en">Sharpness or bitterness of taste, tone, or spoken words.</div>
+      <div id="def-hi" class="def-hi">Teekhi kadwaahat, swaad ya bhasha mein rukkhaapan</div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="Acerbity ek noun hai, uh-SUR-buh-tee. Meaning: sharp bitterness of taste or tone — kadwaahat."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("acerbity-scene-02", 13.82, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#def-art", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
+      tl.from("#def-ipa", { scale: 0.85, opacity: 0, duration: 0.45, ease: "back.out(1.6)" }, 0.55);
+      tl.from("#def-en", { y: 24, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.95);
+      tl.from("#def-hi", { y: 24, opacity: 0, duration: 0.5, ease: "power2.out" }, 1.45);
+      ctx.ambient.float(tl, "#def-art", dur, -12, 2.8);
+      const d2 = document.querySelector(".hero-svg [stroke-dasharray]");
+      if (d2) ctx.ambient.strokeDash(tl, d2, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>accessory — Synonyms &amp; Antonyms</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="5" data-duration="18.44" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCESSORY</span>
+      </div>
+    </div>
+
+    <div class="realm-divider"></div>
+
+    <div class="compare-grid">
+      <div id="syn-col" class="compare-col left">
+        <span class="compare-badge">SYNONYMS ≈</span>
+        <div class="compare-media" style="width:210px;height:210px;">
+          <svg viewBox="0 0 210 210" width="210" height="210" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle id="syn-ring" cx="105" cy="105" r="84" stroke="#F472B6" stroke-width="5" stroke-dasharray="16 12" />
+            <circle cx="105" cy="105" r="64" fill="#3A213C" stroke="#F472B6" stroke-width="3" />
+            <path id="syn-arrow" d="M105 154 L105 66 M105 66 L72 100 M105 66 L138 100" stroke="#F472B6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="compare-title" style="color:#F472B6;">Extra / Add-on</div>
+        <div class="open-word-list">
+          <div class="open-word-item">attachment</div>
+          <div class="open-word-item">add-on</div>
+          <div class="open-word-item">complement</div>
+          <div class="open-word-item">accomplice</div>
+        </div>
+      </div>
+
+      <div id="ant-col" class="compare-col right">
+        <span class="compare-badge">ANTONYMS ≠</span>
+        <div class="compare-media" style="width:210px;height:210px;">
+          <svg viewBox="0 0 210 210" width="210" height="210" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle id="ant-ring" cx="105" cy="105" r="84" stroke="#FDE68A" stroke-width="5" stroke-dasharray="16 12" />
+            <circle cx="105" cy="105" r="64" fill="#3A213C" stroke="#FDE68A" stroke-width="3" />
+            <path id="ant-arrow" d="M105 56 L105 144 M105 144 L72 110 M105 144 L138 110" stroke="#FDE68A" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="compare-title" style="color:#FDE68A;">Core / Main</div>
+        <div class="open-word-list">
+          <div class="open-word-item">essential</div>
+          <div class="open-word-item">core</div>
+          <div class="open-word-item">necessity</div>
+          <div class="open-word-item">principal</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="Synonyms: attachment, add-on, complement, accomplice. Antonyms: essential, core, necessity, principal."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("accessory-scene-05", 18.44, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#syn-col", { x: -46, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
+      tl.from("#ant-col", { x: 46, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.55);
+      tl.from("#syn-col .open-word-item", { y: 22, opacity: 0, duration: 0.4, stagger: 0.45, ease: "power2.out" }, 0.9);
+      tl.from("#ant-col .open-word-item", { y: 22, opacity: 0, duration: 0.4, stagger: 0.45, ease: "power2.out" }, 3.6);
+      ctx.ambient.float(tl, "#syn-arrow", dur, -14, 1.8);
+      ctx.ambient.float(tl, "#ant-arrow", dur, 14, 1.8);
+      tl.to("#syn-ring", { rotation: 14 * dur, duration: dur, ease: "none", svgOrigin: "105 105" }, 0);
+      tl.to("#ant-ring", { rotation: -14 * dur, duration: dur, ease: "none", svgOrigin: "105 105" }, 0);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.6);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+{
+  "topic": "accommodate",
+  "letter": "A",
+  "title": "Accommodate",
+  "topicPill": "• VOCAB POWER • ACCOMMODATE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əˈkɒm.ə.deɪt/",
+  "meaning": "To provide space or lodging, or to adapt and help fit someone's needs.",
+  "meaningHindi": "Jagah dena, thehrana ya zaroorat ke mutabik madad karna",
+  "etymology": "Latin ad- (to) + commodus (convenient / suitable)",
+  "mnemonic": "COMMOD = comfortable space made to fit guests neatly",
+  "synonyms": ["house", "lodge", "adapt", "assist"],
+  "antonyms": ["turn away", "exclude", "hinder", "refuse"],
+  "exampleSentence": "The cozy courtyard hall can comfortably accommodate over two hundred guests.",
+  "exampleHindi": "Yeh sukoon bhara courtyard hall aaram se do sau se zyada mehmaanon ko jagah de sakta hai.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#12141E",
+    "groundInner": "#1F2438",
+    "surface": "#2B324D",
+    "border": "rgba(74, 222, 128, 0.36)",
+    "grid": "rgba(252, 211, 77, 0.08)",
+    "ink": "#FEFCE8",
+    "muted": "#C5CCDF",
+    "accent": "#4ADE80",
+    "accent2": "#FCD34D",
+    "active": "#4ADE80",
+    "gold": "#FCD34D",
+    "glow": "#FCD34D"
+  },
+  "audioPath": "vocab/A/sound/accommodate.wav",
+  "syncPath": "vocab/A/sound/accommodate.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCOMMODATE",
+      "heroMode": "svg",
+      "visual": "Boutique night hotel facade with warm glowing lantern windows opening wider to warmly welcome arriving guests.",
+      "text_devanagari": "अचानक ज़्यादा मेहमान आ जाएँ और आप दिल खोलकर सबके रहने या बैठने की बढ़िया व्यवस्था कर दें, तो अंग्रेज़ी में इस शब्द को कहते हैं, अकॉमोडेट!",
+      "text_caption": "Sabke liye aaram se jagah aur madad ka intezaam karna — word hai: accommodate!",
+      "callouts": [
+        { "label": "MAKE ROOM", "color": "mint", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCOMMODATE",
+      "heroMode": "svg",
+      "visual": "Warm illuminated floor plan showing room suites, seating, and welcoming host icons for accommodate (verb).",
+      "text_devanagari": "अकॉमोडेट एक वर्ब है, उच्चारण है, अ-कॉम-अ-डेट। इसका मतलब है किसी को रहने की जगह देना, ठहराना, या किसी की ज़रूरत के हिसाब से मदद और तालमेल बिठाना। हिंदी में कहेंगे, समायोजित करना या जगह देना।",
+      "text_caption": "Accommodate ek verb hai, uh-KOM-uh-dayt. Meaning: provide space or fit needs — jagah dena.",
+      "callouts": [
+        { "label": "(verb)", "color": "mint", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈkɒm.ə.deɪt/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCOMMODATE",
+      "heroMode": "svg",
+      "visual": "Glowing double-C and double-M hotel room keys hanging beneath a warm sign reading ROOM FOR ALL.",
+      "text_devanagari": "याद रखने की शानदार ट्रिक देखो। अकॉमोडेट में डबल सी और डबल एम आता है — मानो दो कमरे और दो बिस्तर हमेशा तैयार हों। जहाँ सबके लिए आरामदायक जगह बन जाए, वही है अकॉमोडेट।",
+      "text_caption": "Trick: Double C + Double M = extra rooms and comfy space! Yaad rakhna: accommodate.",
+      "callouts": [
+        { "label": "COMFY SPACE", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCOMMODATE",
+      "heroMode": "svg",
+      "visual": "Lantern-lit stone arch flow: Latin ad- (to) + commodus (suitable/convenient) -> accommodate.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा में हैं। ऐड का मतलब है की ओर, और कॉमोडस का मतलब होता है सुविधाजनक या उपयुक्त। दोनों मिलकर बने अकॉमोडेट, यानी किसी के लिए सुविधाजनक व्यवस्था करना।",
+      "text_caption": "Latin ad- (to) + commodus (convenient/suitable) milkar bana accommodate.",
+      "callouts": [
+        { "label": "ad- = to", "color": "mint", "from": [230, 680], "to": [360, 820] },
+        { "label": "commodus = fit", "color": "gold", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCOMMODATE",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (house, lodge, adapt, assist) vs Antonyms (turn away, exclude, hinder, refuse).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, हाउस, लॉज, अडैप्ट, और असिस्ट, यानी जगह और सहूलियत देना। वहीं इसके उल्टे एंटोनिम्स हैं, टर्न अवे, एक्सक्लूड, हिंडर, और रिफ़्यूज़, यानी बाहर कर देना या मदद से मना करना।",
+      "text_caption": "Synonyms: house, lodge, adapt, assist. Antonyms: turn away, exclude, hinder, refuse.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Welcome & Fit", "desc": "house • lodge • adapt • assist" },
+        { "badge": "ANTONYMS", "title": "Refuse Space", "desc": "turn away • exclude • hinder • refuse" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCOMMODATE",
+      "heroMode": "svg",
+      "visual": "Warm lantern-lit courtyard banquet hall filled neatly with round tables, glowing sage arches, and a bold 200+ sign.",
+      "text_devanagari": "असली वाक्य देखो। द कोज़ी कोर्टयार्ड हॉल कैन कम्फ़र्टेबली अकॉमोडेट ओवर टू हंड्रेड गेस्ट्स। हिंदी मतलब है, यह सुकून भरा कोर्टयार्ड हॉल आराम से दो सौ से ज़्यादा मेहमानों को जगह दे सकता है।",
+      "text_caption": "The cozy courtyard hall can comfortably accommodate over two hundred guests."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCOMMODATE",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 boutique night hotel hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। अकॉमोडेट, याद रखो डबल सी डबल एम यानी भरपूर जगह, मतलब ठहराना या समायोजित करना। अब अपने दिमाग़ में इसका एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: accommodate (verb) — jagah dena, adjust karna. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "accommodate (verb)",
+        "meaning": "provide space • jagah dena",
+        "mnemonic": "CC + MM = room for everyone",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

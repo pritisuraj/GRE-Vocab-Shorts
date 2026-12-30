@@ -1,0 +1,131 @@
+{
+  "topic": "acclimate",
+  "letter": "A",
+  "title": "Acclimate",
+  "topicPill": "• VOCAB POWER • ACCLIMATE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/ˈæk.lə.meɪt/",
+  "meaning": "To adjust or adapt to a new climate, environment, or situation.",
+  "meaningHindi": "Naye mahaul ya mausam ke hisaab se khud ko dhaalna",
+  "etymology": "Latin ad- (to) + French climat (climate / region)",
+  "mnemonic": "AC + CLIMATE = adjusting yourself to a new climate",
+  "synonyms": ["adapt", "adjust", "accustom", "settle"],
+  "antonyms": ["resist", "clash", "reject", "unsuit"],
+  "exampleSentence": "Hikers spent two days resting so their bodies could acclimate to the thin mountain air.",
+  "exampleHindi": "Hikers ne do din aaram kiya taaki unka shareer pahaadon ki patli hawa ke hisaab se dhal sake.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0A1A1D",
+    "groundInner": "#122E33",
+    "surface": "#1B3F45",
+    "border": "rgba(103, 232, 249, 0.36)",
+    "grid": "rgba(103, 232, 249, 0.08)",
+    "ink": "#ECFEFF",
+    "muted": "#A3CBD1",
+    "accent": "#67E8F9",
+    "accent2": "#FB923C",
+    "active": "#34D399",
+    "gold": "#FCD34D",
+    "glow": "#67E8F9"
+  },
+  "audioPath": "vocab/A/sound/acclimate.wav",
+  "syncPath": "vocab/A/sound/acclimate.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCLIMATE",
+      "heroMode": "svg",
+      "visual": "Split alpine weather thermometer shifting smoothly from icy cyan frost to warm ember comfort inside a mountain lodge.",
+      "text_devanagari": "जब आप पहली बार बर्फ़ीले पहाड़ों या नए शहर में जाते हैं, तो शरीर और मन को नए मौसम के हिसाब से ढलने में वक़्त लगता है। इस प्रक्रिया को कहते हैं, ऐक्लिमेट!",
+      "text_caption": "Naye mausam ya mahaul mein khud ko dhaalna — uske liye exact word hai: acclimate!",
+      "callouts": [
+        { "label": "ADJUSTING NOW", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCLIMATE",
+      "heroMode": "svg",
+      "visual": "Animated thermometer balancing between snow peak and sunlit valley beside a calm hiker icon for acclimate (verb).",
+      "text_devanagari": "ऐक्लिमेट एक वर्ब है, उच्चारण है, ऐक-ल-मेट। इसका मतलब है नए जलवायु, माहौल या परिस्थिति के अनुसार खुद को ढाल लेना। आसान हिंदी में कहेंगे, नए वातावरण के अनुकूल हो जाना।",
+      "text_caption": "Acclimate ek verb hai, AK-luh-mayt. Meaning: adapt to a new climate or environment — khud ko dhaalna.",
+      "callouts": [
+        { "label": "(verb)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/ˈæk.lə.meɪt/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCLIMATE",
+      "heroMode": "svg",
+      "visual": "Tactile blocks AC + CLIMATE linking a snowflake icon and a glowing campfire dial smoothly balancing to green.",
+      "text_devanagari": "इसकी ट्रिक सीधे शब्द के अंदर ही छुपी है। ऐक्लिमेट में साफ़ दिख रहा है शब्द, क्लाइमेट। जब आप किसी नई जगह के क्लाइमेट यानी मौसम के साथ धीरे-धीरे घुल-मिल जाते हो, बस वही है ऐक्लिमेट!",
+      "text_caption": "Trick: AC + CLIMATE! Naye climate ke saath adjust hona hi acclimate hai.",
+      "callouts": [
+        { "label": "NEW CLIMATE", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCLIMATE",
+      "heroMode": "svg",
+      "visual": "Alpine wooden signpost root flow: Latin ad- (to) + French climat (climate/region) -> acclimate.",
+      "text_devanagari": "इसकी जड़ें लैटिन और फ्रेंच से आती हैं। ऐड का मतलब होता है की ओर, और क्लाइमेट का मतलब है किसी इलाके का मौसम। मिलाकर बना ऐक्लिमेट, यानी नए मौसम के प्रति ढल जाना।",
+      "text_caption": "Latin ad- (to) + French climat (climate) milkar bana acclimate.",
+      "callouts": [
+        { "label": "ad- = toward", "color": "cyan", "from": [230, 680], "to": [360, 820] },
+        { "label": "climat = climate", "color": "gold", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCLIMATE",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (adapt, adjust, accustom, settle) vs Antonyms (resist, clash, reject, unsuit).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, अडैप्ट, एडजस्ट, अकस्टम, और सेटल, जो खुद को ढालने का भाव देते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, रेज़िस्ट, क्लैश, रिजेक्ट, और अनसूट, यानी नए माहौल का विरोध करना या तालमेल न बैठना।",
+      "text_caption": "Synonyms: adapt, adjust, accustom, settle. Antonyms: resist, clash, reject, unsuit.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Adapt Smoothly", "desc": "adapt • adjust • accustom • settle" },
+        { "badge": "ANTONYMS", "title": "Resist Change", "desc": "resist • clash • reject • unsuit" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCLIMATE",
+      "heroMode": "svg",
+      "visual": "Cozy timber mountain basecamp tent with warm glowing lantern, rising mist, and two hikers resting under twilight peaks.",
+      "text_devanagari": "असली वाक्य देखो। हाइकर्स स्पेंट टू डेज़ रेस्टिंग सो देयर बॉडीज़ कुड ऐक्लिमेट टू द थिन माउंटेन एयर। हिंदी मतलब है, हाइकर्स ने दो दिन आराम किया ताकि उनका शरीर पहाड़ों की पतली हवा के हिसाब से ढल सके।",
+      "text_caption": "Hikers spent two days resting so their bodies could acclimate to the thin mountain air."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCLIMATE",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 alpine climate thermometer hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। ऐक्लिमेट, यानी नए क्लाइमेट से जुड़ना, मतलब माहौल के हिसाब से खुद को ढालना। अब अपने दिमाग़ में इसका एक छोटा सा वाक्य खुद बनाइए।",
+      "text_caption": "Quick recap: acclimate (verb) — naye mahaul mein khud ko dhaalna. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "acclimate (verb)",
+        "meaning": "adapt to climate • khud ko dhaalna",
+        "mnemonic": "AC + CLIMATE = adjust to new climate",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

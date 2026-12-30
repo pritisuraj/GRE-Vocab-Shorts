@@ -1,0 +1,131 @@
+{
+  "topic": "accretion",
+  "letter": "A",
+  "title": "Accretion",
+  "topicPill": "• VOCAB POWER • ACCRETION",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/əˈkriː.ʃən/",
+  "meaning": "Gradual growth or build-up made by adding layers over time.",
+  "meaningHindi": "Samay ke saath dheere-dheere judkar badhna ya parat jamna",
+  "etymology": "Latin ad- (to) + crescere (to grow)",
+  "mnemonic": "AC + CREATE = slowly creating bigger layers over time",
+  "synonyms": ["accumulation", "buildup", "growth", "layering"],
+  "antonyms": ["erosion", "decrease", "loss", "depletion"],
+  "exampleSentence": "Centuries of mineral accretion shaped the glowing pillars inside the limestone cave.",
+  "exampleHindi": "Sadiyon tak khanij ki paratein jamne se chuna patthar ki gufa ke andar chamakdaar stambh ban gaye.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#1A120B",
+    "groundInner": "#2E1F13",
+    "surface": "#3F2B1A",
+    "border": "rgba(234, 88, 12, 0.4)",
+    "grid": "rgba(245, 158, 11, 0.08)",
+    "ink": "#FEF3C7",
+    "muted": "#D8BEA2",
+    "accent": "#EA580C",
+    "accent2": "#F59E0B",
+    "active": "#F59E0B",
+    "gold": "#F59E0B",
+    "glow": "#EA580C"
+  },
+  "audioPath": "vocab/A/sound/accretion.wav",
+  "syncPath": "vocab/A/sound/accretion.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCRETION",
+      "heroMode": "svg",
+      "visual": "Warm sandstone geological canyon cross-section showing glowing terracotta and amber rock layers slowly stacking higher.",
+      "text_devanagari": "अचानक नहीं, बल्कि जब समय के साथ एक-एक छोटी परत जुड़कर कोई चीज़ धीरे-धीरे बड़ी और मोटी हो जाए, तो इस जमाव या बढ़त को अंग्रेज़ी में कहते हैं, अक्रीशन!",
+      "text_caption": "Samay ke saath ek-ek parat judkar bada hona — word hai: accretion!",
+      "callouts": [
+        { "label": "LAYER BY LAYER", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCRETION",
+      "heroMode": "svg",
+      "visual": "Stacked sedimentary bands labeled YEAR 1, YEAR 10, YEAR 100 rising beside a growth meter for accretion (noun).",
+      "text_devanagari": "अक्रीशन एक नाउन है, उच्चारण है, अ-क्री-शन। इसका मतलब है धीरे-धीरे जुड़ने या परत दर परत जमा होने से होने वाली बढ़त। हिंदी में कहेंगे, क्रमिक वृद्धि या जमाव।",
+      "text_caption": "Accretion ek noun hai, uh-KREE-shun. Meaning: gradual growth by layers — parat jamna.",
+      "callouts": [
+        { "label": "(noun)", "color": "gold", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈkriː.ʃən/", "color": "coral", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCRETION",
+      "heroMode": "svg",
+      "visual": "Chunks AC + CREATE forming glowing amber sandstone bricks stacking neatly one atop another.",
+      "text_devanagari": "इसकी आसान ट्रिक देखो। अक्रीशन में आवाज़ आती है, क्रिएशन जैसी। जैसे बर्फ़ का गोला या चट्टान एक-एक परत जोड़कर नई क्रिएशन बनाती जाती है, वही धीमा क्रिएशन अक्रीशन है।",
+      "text_caption": "Trick: sounds like CREATION! Dheere-dheere layers jodkar bada creation = accretion.",
+      "callouts": [
+        { "label": "SLOW BUILD-UP", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCRETION",
+      "heroMode": "svg",
+      "visual": "Layered sandstone root diagram: Latin ad- (to) + crescere (to grow) -> accretion.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा में हैं। ऐड का मतलब की ओर, और क्रेसेरे का मतलब है बढ़ना या उगना। दोनों मिलकर बने अक्रीशन, यानी एक चीज़ से जुड़कर धीरे-धीरे बढ़ते जाना।",
+      "text_caption": "Latin ad- (to) + crescere (to grow) milkar bana accretion.",
+      "callouts": [
+        { "label": "ad- = onto", "color": "coral", "from": [230, 680], "to": [360, 820] },
+        { "label": "crescere = grow", "color": "gold", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCRETION",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (accumulation, buildup, growth, layering) vs Antonyms (erosion, decrease, loss, depletion).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, एक्यूमुलेशन, बिल्डअप, ग्रोथ, और लेयरिंग, जो जमाव और वृद्धि बताते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, इरोज़न, डिक्रीज़, लॉस, और डिप्लीशन, यानी घिसना या धीरे-धीरे कम होना।",
+      "text_caption": "Synonyms: accumulation, buildup, growth, layering. Antonyms: erosion, decrease, loss, depletion.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Build Up", "desc": "accumulation • buildup • growth • layering" },
+        { "badge": "ANTONYMS", "title": "Wear Away", "desc": "erosion • decrease • loss • depletion" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCRETION",
+      "heroMode": "svg",
+      "visual": "Dramatic limestone cave chamber lit with warm amber glow displaying tall mineral stalagmites and delicate water droplets.",
+      "text_devanagari": "असली वाक्य देखो। सेंचुरीज़ ऑफ़ मिनरल अक्रीशन शेप्ड द ग्लोइंग पिलर्स इनसाइड द लाइमस्टोन केव। हिंदी मतलब है, सदियों तक खनिज की परतें जमने से चूना पत्थर की गुफा के भीतर चमकदार स्तंभ बन गए।",
+      "text_caption": "Centuries of mineral accretion shaped the glowing pillars inside the limestone cave."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCRETION",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 sandstone canyon strata hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। अक्रीशन, याद रखो परत दर परत क्रिएशन, मतलब धीरे-धीरे जमा होकर बढ़ना। अब अपने दिमाग़ में इसका एक छोटा सा वाक्य बनाइए।",
+      "text_caption": "Quick recap: accretion (noun) — layer by layer badhna. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "accretion (noun)",
+        "meaning": "gradual build-up • parat jamna",
+        "mnemonic": "AC + CREATE = slow layers growing",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

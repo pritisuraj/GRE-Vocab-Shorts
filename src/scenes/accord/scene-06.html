@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>accord — Real-World Example</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="6" data-duration="14.92" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCORD</span>
+      </div>
+    </div>
+
+    <div class="example-text-zone">
+      <div class="example-eyebrow">EXAMPLE SENTENCE</div>
+      <div class="example-sentence">
+        “Both neighboring cities signed a historic water <span id="glow-target" class="example-highlight">accord</span> to share the river fairly.”
+      </div>
+      <div class="example-hi">
+        Dono padosi shaharon ne nadi ka paani barabar baantne ke liye ek aitihaasik samjhauta sign kiya.
+      </div>
+    </div>
+
+    <div class="hero-stage" style="top: 868px; height: 700px;">
+      <div class="hero-camera">
+        <svg class="hero-svg" viewBox="0 0 1020 640" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:1020px;height:640px;">
+          
+      <rect x="110" y="210" width="220" height="250" rx="20" fill="#1C423A" stroke="#34D399" stroke-width="4" />
+      <rect x="690" y="210" width="220" height="250" rx="20" fill="#1C423A" stroke="#F59E0B" stroke-width="4" />
+      <rect x="110" y="440" width="800" height="60" rx="20" fill="#0EA5E9" fill-opacity="0.4" stroke="#34D399" stroke-width="4" />
+      <path d="M330 330 Q510 220 690 330" stroke="#F59E0B" stroke-width="10" stroke-dasharray="14 10" fill="none" />
+      <text x="510" y="482" text-anchor="middle" style="fill:#F0FDF4;font-size:32px" font-weight="900">SHARED RIVER ACCORD</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="Both neighboring cities signed a historic water accord to share the river fairly."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("accord-scene-06", 14.92, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".example-text-zone", { y: -22, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.1);
+      tl.from(".hero-svg", { scale: 0.92, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.25);
+      ctx.ambient.pulse(tl, "#glow-target", dur, 1.06, 2.2);
+      const exF = document.getElementById("ex-float");
+      if (exF) ctx.ambient.float(tl, exF, dur, -12, 2.4);
+      const d6 = document.querySelector(".hero-svg [stroke-dasharray]");
+      if (d6) ctx.ambient.strokeDash(tl, d6, dur, -36 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
+  </script>
+</body>
+</html>

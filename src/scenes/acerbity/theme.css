@@ -1,0 +1,243 @@
+/* ============================================================================
+   Topic Theme Override: acerbity — Apothecary Citrus Lab / Sharp Bitter Rind Studio
+   Full-Canvas v2 Standard (matching src/scenes/abase/)
+   NO card boxes, NO forced cosmic/space motifs!
+   ============================================================================ */
+
+:root {
+  --ground: #13160B;
+  --ground-inner: #242A13;
+  --surface: #323A1C;
+  --surface-hi: #323A1C;
+  --border: rgba(163, 230, 53, 0.38);
+
+  --ink: #F7FEE7;
+  --muted: #C5D4A9;
+  --deep-ink: #13160B;
+
+  --cyan: #A3E635;
+  --coral: #FB7185;
+  --gold: #FDE047;
+  --mint: #A3E635;
+
+  --glow-warm: rgba(253, 224, 71, 0.22);
+  --glow-warm-soft: rgba(251, 113, 133, 0.16);
+  --glow-cool: rgba(163, 230, 53, 0.18);
+}
+
+.sky {
+  background:
+    radial-gradient(880px 720px at 50% 18%, rgba(253, 224, 71, 0.16) 0%, transparent 62%),
+    radial-gradient(760px 680px at 16% 68%, rgba(163, 230, 53, 0.18) 0%, transparent 66%),
+    radial-gradient(760px 680px at 84% 70%, rgba(251, 113, 133, 0.16) 0%, transparent 66%),
+    linear-gradient(180deg, #242A13 0%, #323A1C 46%, #13160B 100%);
+}
+
+/* Grounded atmospheric dust motes (NO space stars/crosses/orbital rings) */
+.star-plus { display: none !important; }
+.star-dot { background: #FDE047 !important; opacity: 0.22; }
+.concentric-rings { display: none !important; }
+
+.vignette {
+  background: radial-gradient(112% 88% at 50% 48%, transparent 48%, rgba(4, 6, 12, 0.72) 100%);
+}
+
+.hero-badge {
+  background: linear-gradient(165deg, rgba(50, 58, 28, 0.9) 0%, rgba(19, 22, 11, 0.94) 100%);
+  border: 2.5px solid rgba(253, 224, 71, 0.56);
+  box-shadow:
+    0 18px 44px rgba(0, 0, 0, 0.56),
+    0 0 54px rgba(163, 230, 53, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.badge-eyebrow {
+  color: var(--gold);
+  text-shadow: 0 0 16px rgba(253, 224, 71, 0.22);
+}
+
+.hero-word {
+  background: linear-gradient(125deg, #F7FEE7 0%, #FDE047 44%, #A3E635 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter:
+    drop-shadow(0 0 28px rgba(163, 230, 53, 0.18))
+    drop-shadow(0 8px 20px rgba(0, 0, 0, 0.6));
+}
+
+.callout-pill.cyan {
+  background: rgba(163, 230, 53, 0.18);
+  border-color: #A3E635;
+  color: #F7FEE7;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5), 0 0 32px rgba(163, 230, 53, 0.3);
+}
+
+.callout-pill.coral {
+  background: rgba(251, 113, 133, 0.18);
+  border-color: #FB7185;
+  color: #F7FEE7;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5), 0 0 32px rgba(251, 113, 133, 0.3);
+}
+
+.callout-pill.mint {
+  background: rgba(163, 230, 53, 0.18);
+  border-color: #A3E635;
+  color: #F7FEE7;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5), 0 0 32px rgba(163, 230, 53, 0.3);
+}
+
+.callout-pill.gold {
+  background: rgba(253, 224, 71, 0.16);
+  border-color: #FDE047;
+  color: #F7FEE7;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5), 0 0 30px rgba(253, 224, 71, 0.22);
+}
+
+/* Scene 2 Open Definition Zone */
+.def-text-zone {
+  position: absolute;
+  z-index: 6;
+  left: 72px;
+  right: 72px;
+  bottom: 266px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+}
+
+.def-ipa {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 36px;
+  border-radius: 999px;
+  background: rgba(253, 224, 71, 0.14);
+  border: 2.5px solid rgba(253, 224, 71, 0.62);
+  font-size: 38px;
+  font-weight: 800;
+  color: #F7FEE7;
+}
+
+.def-en {
+  font-size: 48px;
+  line-height: 1.26;
+  font-weight: 800;
+  color: #F7FEE7;
+  max-width: 940px;
+  text-shadow: 0 6px 18px rgba(0, 0, 0, 0.65);
+}
+
+.def-hi {
+  font-size: 44px;
+  line-height: 1.32;
+  font-weight: 700;
+  color: #A3E635;
+  max-width: 930px;
+  text-shadow: 0 4px 14px rgba(0, 0, 0, 0.6);
+}
+
+/* Scene 5 Open Dual-Column Status Split (NO Card Boxes) */
+.compare-grid {
+  top: 452px;
+  left: 56px;
+  right: 56px;
+  gap: 64px;
+}
+
+.compare-col.left { border-top: 5px solid #A3E635; }
+.compare-col.right { border-top: 5px solid #FB7185; }
+
+.compare-col.left .compare-badge {
+  background: rgba(163, 230, 53, 0.2);
+  color: #F7FEE7;
+  border: 2px solid rgba(163, 230, 53, 0.52);
+}
+
+.compare-col.right .compare-badge {
+  background: rgba(251, 113, 133, 0.2);
+  color: #F7FEE7;
+  border: 2px solid rgba(251, 113, 133, 0.52);
+}
+
+.open-word-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.open-word-item {
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.15;
+  padding-bottom: 14px;
+  border-bottom: 2px solid rgba(247, 254, 231, 0.14);
+}
+
+.compare-col.left .open-word-item { color: #F7FEE7; }
+.compare-col.right .open-word-item { color: #F7FEE7; }
+
+.realm-divider {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  top: 472px;
+  bottom: 300px;
+  width: 3px;
+  margin-left: -1.5px;
+  background: linear-gradient(180deg, rgba(253, 224, 71, 0) 0%, rgba(253, 224, 71, 0.5) 28%, rgba(253, 224, 71, 0.35) 72%, rgba(253, 224, 71, 0) 100%);
+}
+
+/* Scene 6 Open Centered Example Typography (NO Loupe) */
+.example-text-zone {
+  position: absolute;
+  z-index: 6;
+  left: 56px;
+  right: 56px;
+  top: 344px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.example-eyebrow {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.example-sentence {
+  font-size: 54px;
+  line-height: 1.28;
+  font-weight: 800;
+  color: #F7FEE7;
+  max-width: 950px;
+  text-shadow: 0 6px 20px rgba(0, 0, 0, 0.72);
+}
+
+.example-highlight {
+  display: inline-block;
+  padding: 2px 18px;
+  border-radius: 18px;
+  color: #F7FEE7;
+  background: rgba(163, 230, 53, 0.32);
+  border: 3.5px solid var(--gold);
+  box-shadow: 0 0 32px rgba(253, 224, 71, 0.22);
+}
+
+.example-hi {
+  font-size: 44px;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #F7FEE7;
+  max-width: 940px;
+  text-shadow: 0 4px 16px rgba(0, 0, 0, 0.72);
+}

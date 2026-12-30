@@ -1,0 +1,131 @@
+{
+  "topic": "accoutre",
+  "letter": "A",
+  "title": "Accoutre",
+  "topicPill": "• VOCAB POWER • ACCOUTRE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əˈkuː.tər/",
+  "meaning": "To dress, outfit, or equip someone with special gear or clothing.",
+  "meaningHindi": "Khaas kapde ya saaman se sajana aur taiyaar karna",
+  "etymology": "French accoutrer (to dress / equip) from Old French coutre (garment)",
+  "mnemonic": "A + COUTURE = dressing someone in special couture gear",
+  "synonyms": ["equip", "outfit", "attire", "array"],
+  "antonyms": ["strip", "divest", "unequip", "bare"],
+  "exampleSentence": "The rescue team was quick to accoutre every climber with ropes, helmets, and thermal gear.",
+  "exampleHindi": "Rescue team ne har climber ko rassi, helmet aur thermal gear se turant taiyaar kar diya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#141318",
+    "groundInner": "#23212B",
+    "surface": "#312E3B",
+    "border": "rgba(251, 146, 60, 0.38)",
+    "grid": "rgba(148, 163, 184, 0.08)",
+    "ink": "#FFF7ED",
+    "muted": "#C8C3D4",
+    "accent": "#FB923C",
+    "accent2": "#94A3B8",
+    "active": "#FB923C",
+    "gold": "#FDBA74",
+    "glow": "#FB923C"
+  },
+  "audioPath": "vocab/A/sound/accoutre.wav",
+  "syncPath": "vocab/A/sound/accoutre.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCOUTRE",
+      "heroMode": "svg",
+      "visual": "Warm blacksmith forge armory displaying gleaming steel armor chestplate, forged helmet, and glowing orange sparks.",
+      "text_devanagari": "जब किसी अभियान या ख़ास मौके से पहले किसी को पूरे साज़ो-सामान, कवच या विशेष पोशाक से तैयार किया जाए, तो अंग्रेज़ी में इसके लिए शानदार शब्द है, अक्यूटर!",
+      "text_caption": "Khaas gear aur kapdon se poori tarah taiyaar karna — word hai: accoutre!",
+      "callouts": [
+        { "label": "EQUIP & OUTFIT", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCOUTRE",
+      "heroMode": "svg",
+      "visual": "Armor stand surrounded by modular forged gear icons — helmet, boots, and utility harness for accoutre (verb).",
+      "text_devanagari": "अक्यूटर एक वर्ब है, उच्चारण है, अ-कू-टर। इसका मतलब है किसी को ख़ास कपड़े, औज़ार या ज़रूरी उपकरण देकर तैयार करना या सजाना। हिंदी में कहेंगे, सुसज्जित करना या साज़ो-सामान से लैस करना।",
+      "text_caption": "Accoutre ek verb hai, uh-KOO-ter. Meaning: equip with special gear or attire — saaman se lais karna.",
+      "callouts": [
+        { "label": "(verb)", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈkuː.tər/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCOUTRE",
+      "heroMode": "svg",
+      "visual": "Glowing blocks A + COUTURE linked to a glowing mannequin fitted with layered jacket and adventure gear.",
+      "text_devanagari": "इसे याद रखने की बढ़िया ट्रिक देखो। अक्यूटर सुनने में फ़ैशन के शब्द कूट्योर जैसा लगता है। जैसे किसी ख़ास मौके के लिए कूट्योर कपड़े और पूरा सेट तैयार किया जाता है, वैसे ही अक्यूटर मतलब पूरी तरह लैस करना।",
+      "text_caption": "Trick: sounds like COUTURE! Khaas dress aur gear se taiyaar karna = accoutre.",
+      "callouts": [
+        { "label": "FULL OUTFIT", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCOUTRE",
+      "heroMode": "svg",
+      "visual": "Forged iron plaque diagram: French accoutrer (to dress/equip) -> Old French coutre (garment) -> accoutre.",
+      "text_devanagari": "यह शब्द फ्रेंच भाषा से अंग्रेज़ी में आया है। फ्रेंच अक्यूट्रेर का मतलब होता है कपड़े पहनाना या उपकरणों से सजाना। वहीं से बना आधुनिक शब्द अक्यूटर।",
+      "text_caption": "French accoutrer (to dress or equip) → English accoutre.",
+      "callouts": [
+        { "label": "accoutrer", "color": "coral", "from": [230, 680], "to": [360, 820] },
+        { "label": "dress / equip", "color": "gold", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCOUTRE",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (equip, outfit, attire, array) vs Antonyms (strip, divest, unequip, bare).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, इक्विप, आउटफ़िट, अटायर, और अरे, यानी सजाना और सामान देना। वहीं इसके उल्टे एंटोनिम्स हैं, स्ट्रिप, डाइवेस्ट, अनइक्विप, और बेयर, यानी साज़ो-सामान हटा लेना।",
+      "text_caption": "Synonyms: equip, outfit, attire, array. Antonyms: strip, divest, unequip, bare.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Equip & Dress", "desc": "equip • outfit • attire • array" },
+        { "badge": "ANTONYMS", "title": "Strip / Bare", "desc": "strip • divest • unequip • bare" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCOUTRE",
+      "heroMode": "svg",
+      "visual": "Alpine rescue station bench displaying glowing orange climbing helmet, coiled rope, carabiners, and thermal jacket.",
+      "text_devanagari": "असली वाक्य देखो। द रेस्क्यू टीम वॉज़ क्विक टू अक्यूटर एवरी क्लाइंबर विद रोप्स, हेलमेट्स, एंड थर्मल गियर। हिंदी मतलब है, रेस्क्यू टीम ने हर क्लाइंबर को रस्सी, हेलमेट और थर्मल गियर से तुरंत तैयार कर दिया।",
+      "text_caption": "The rescue team was quick to accoutre every climber with ropes, helmets, and thermal gear."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCOUTRE",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 forge armory hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। अक्यूटर, याद रखो कूट्योर और पूरा गियर, मतलब विशेष कपड़ों या उपकरणों से लैस करना। अब अपने दिमाग़ में इसका एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: accoutre (verb) — gear se lais karna. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "accoutre (verb)",
+        "meaning": "equip or outfit • lais karna",
+        "mnemonic": "sounds like COUTURE = full gear",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

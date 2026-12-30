@@ -1,0 +1,131 @@
+{
+  "topic": "accolade",
+  "letter": "A",
+  "title": "Accolade",
+  "topicPill": "• VOCAB POWER • ACCOLADE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/ˈæk.ə.leɪd/",
+  "meaning": "An award, honor, or expression of high praise and recognition.",
+  "meaningHindi": "Sammaan, puraskaar ya unchi taareef",
+  "etymology": "Latin ad- (to) + collum (neck) -> historic embrace / shoulder tap of honor",
+  "mnemonic": "A + COLLAR + AWARD = a medal placed proudly around the neck",
+  "synonyms": ["award", "honor", "tribute", "distinction"],
+  "antonyms": ["criticism", "blame", "rebuke", "disgrace"],
+  "exampleSentence": "The documentary won the highest accolade at the international film festival.",
+  "exampleHindi": "Is documentary ne international film festival mein sabse bada sammaan jeeta.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0E1122",
+    "groundInner": "#1A2040",
+    "surface": "#252E58",
+    "border": "rgba(251, 191, 36, 0.4)",
+    "grid": "rgba(96, 165, 250, 0.08)",
+    "ink": "#EFF6FF",
+    "muted": "#B6C4E6",
+    "accent": "#60A5FA",
+    "accent2": "#FBBF24",
+    "active": "#FBBF24",
+    "gold": "#FBBF24",
+    "glow": "#FBBF24"
+  },
+  "audioPath": "vocab/A/sound/accolade.wav",
+  "syncPath": "vocab/A/sound/accolade.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCOLADE",
+      "heroMode": "svg",
+      "visual": "Royal velvet trophy gallery pedestal lit from above with a gleaming golden laurel medal and ribbon.",
+      "text_devanagari": "जब कड़ी मेहनत के बाद आपको कोई बड़ा पुरस्कार या सबसे ऊँचा सम्मान मिलता है, तो अंग्रेज़ी में उस चमकते सम्मान को क्या कहते हैं? शब्द है, ऐकोलेड!",
+      "text_caption": "Kadi mehnat ke baad milne wala bada sammaan ya award — word hai: accolade!",
+      "callouts": [
+        { "label": "HIGH HONOR", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCOLADE",
+      "heroMode": "svg",
+      "visual": "Golden trophy cup paired with a glowing royal ribbon medallion for accolade (noun).",
+      "text_devanagari": "ऐकोलेड एक नाउन है, उच्चारण है, ऐक-अ-लेड। इसका मतलब है कोई विशेष पुरस्कार, सम्मान या ऊँची सराहना जो किसी की बेहतरीन उपलब्धि के लिए दी जाए। हिंदी में कहेंगे, सम्मान या पुरस्कार।",
+      "text_caption": "Accolade ek noun hai, AK-uh-layd. Meaning: an award or high honor — sammaan, puraskaar.",
+      "callouts": [
+        { "label": "(noun)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/ˈæk.ə.leɪd/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCOLADE",
+      "heroMode": "svg",
+      "visual": "Chunks AC + COL (collar/neck) showing a golden champion medal gently landing around a proud winner's collar.",
+      "text_devanagari": "इसे याद रखने की कमाल की ट्रिक देखो। ऐकोलेड में आवाज़ आती है, कॉलर और मेडल जैसी। सोचो किसी विजेता के गले और कॉलर पर सुनहरा मेडल पहनाया जा रहा हो। यही ऊँचा सम्मान ऐकोलेड है।",
+      "text_caption": "Trick: COL = COLLAR/NECK! Gale mein sunehra medal pehnana = accolade.",
+      "callouts": [
+        { "label": "MEDAL OF HONOR", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCOLADE",
+      "heroMode": "svg",
+      "visual": "Heritage brass crest flow: Latin ad- (to) + collum (neck) -> accolade.",
+      "text_devanagari": "इसकी जड़ें बहुत दिलचस्प हैं। लैटिन शब्द ऐड यानी की ओर, और कोलम यानी गर्दन। पुराने दौर में सम्मान के रूप में गले लगाने या कंधे पर हाथ रखने से ही शब्द बना ऐकोलेड।",
+      "text_caption": "Latin ad- (to) + collum (neck) → historic gesture of honor → accolade.",
+      "callouts": [
+        { "label": "ad- = to", "color": "cyan", "from": [230, 680], "to": [360, 820] },
+        { "label": "collum = neck", "color": "gold", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCOLADE",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (award, honor, tribute, distinction) vs Antonyms (criticism, blame, rebuke, disgrace).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, अवॉर्ड, ऑनर, ट्रिब्यूट, और डिस्टिंक्शन, जो गौरव और इनाम दर्शाते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, क्रिटिसिज़्म, ब्लेम, रिब्यूक, और डिस्ग्रेस, यानी निंदा या अपमान।",
+      "text_caption": "Synonyms: award, honor, tribute, distinction. Antonyms: criticism, blame, rebuke, disgrace.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Award & Honor", "desc": "award • honor • tribute • distinction" },
+        { "badge": "ANTONYMS", "title": "Blame & Rebuke", "desc": "criticism • blame • rebuke • disgrace" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCOLADE",
+      "heroMode": "svg",
+      "visual": "International film festival stage with golden reel trophy rising under velvet blue spotlights and floating laurel icons.",
+      "text_devanagari": "असली वाक्य देखो। द डॉक्यूमेंट्री वन द हाइएस्ट ऐकोलेड ऐट द इंटरनेशनल फ़िल्म फ़ेस्टिवल। हिंदी मतलब है, इस डॉक्यूमेंट्री ने अंतरराष्ट्रीय फ़िल्म फ़ेस्टिवल में सबसे बड़ा सम्मान जीता।",
+      "text_caption": "The documentary won the highest accolade at the international film festival."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCOLADE",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 royal trophy gallery hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। ऐकोलेड, याद रखो कॉलर पर सुनहरा मेडल, मतलब ऊँचा पुरस्कार या सम्मान। अब अपने दिमाग़ में इसका एक छोटा सा वाक्य खुद बनाइए।",
+      "text_caption": "Quick recap: accolade (noun) — sammaan, puraskaar. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "accolade (noun)",
+        "meaning": "award or honor • sammaan",
+        "mnemonic": "COL (collar) + medal of honor",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

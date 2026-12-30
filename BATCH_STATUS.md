@@ -44,6 +44,26 @@ Live tracker for all vocabulary words in `D:\GRE-Vocab-Shorts\`.
 | accede | A | ✅ `topics/accede.json` | ✅ `vocab/A/sound/accede.wav` | ✅ `vocab/A/sound/accede.sync.json` | ✅ 7 scenes (`src/scenes/accede/`) | ✅ `312eb7c` |
 | accelerate | A | ✅ `topics/accelerate.json` | ✅ `vocab/A/sound/accelerate.wav` | ✅ `vocab/A/sound/accelerate.sync.json` | ✅ 7 scenes (`src/scenes/accelerate/`) | ✅ `312eb7c` |
 | accentuate | A | ✅ `topics/accentuate.json` | ✅ `vocab/A/sound/accentuate.wav` | ✅ `vocab/A/sound/accentuate.sync.json` | ✅ 7 scenes (`src/scenes/accentuate/`) | ✅ `312eb7c` |
+| accessible | A | ✅ `topics/accessible.json` | ✅ `vocab/A/sound/accessible.wav` | ✅ `vocab/A/sound/accessible.sync.json` | ✅ 7 scenes (`src/scenes/accessible/`) | ⏳ committing |
+| accessory | A | ✅ `topics/accessory.json` | ✅ `vocab/A/sound/accessory.wav` | ✅ `vocab/A/sound/accessory.sync.json` | ✅ 7 scenes (`src/scenes/accessory/`) | ⏳ committing |
+| acclaim | A | ✅ `topics/acclaim.json` | ✅ `vocab/A/sound/acclaim.wav` | ✅ `vocab/A/sound/acclaim.sync.json` | ✅ 7 scenes (`src/scenes/acclaim/`) | ⏳ committing |
+| acclimate | A | ✅ `topics/acclimate.json` | ✅ `vocab/A/sound/acclimate.wav` | ✅ `vocab/A/sound/acclimate.sync.json` | ✅ 7 scenes (`src/scenes/acclimate/`) | ⏳ committing |
+| acclivity | A | ✅ `topics/acclivity.json` | ✅ `vocab/A/sound/acclivity.wav` | ✅ `vocab/A/sound/acclivity.sync.json` | ✅ 7 scenes (`src/scenes/acclivity/`) | ⏳ committing |
+| accolade | A | ✅ `topics/accolade.json` | ✅ `vocab/A/sound/accolade.wav` | ✅ `vocab/A/sound/accolade.sync.json` | ✅ 7 scenes (`src/scenes/accolade/`) | ⏳ committing |
+| accommodate | A | ✅ `topics/accommodate.json` | ✅ `vocab/A/sound/accommodate.wav` | ✅ `vocab/A/sound/accommodate.sync.json` | ✅ 7 scenes (`src/scenes/accommodate/`) | ⏳ committing |
+| accomplice | A | ✅ `topics/accomplice.json` | ✅ `vocab/A/sound/accomplice.wav` | ✅ `vocab/A/sound/accomplice.sync.json` | ✅ 7 scenes (`src/scenes/accomplice/`) | ⏳ committing |
+| accord | A | ✅ `topics/accord.json` | ✅ `vocab/A/sound/accord.wav` | ✅ `vocab/A/sound/accord.sync.json` | ✅ 7 scenes (`src/scenes/accord/`) | ⏳ committing |
+| accost | A | ✅ `topics/accost.json` | ✅ `vocab/A/sound/accost.wav` | ✅ `vocab/A/sound/accost.sync.json` | ✅ 7 scenes (`src/scenes/accost/`) | ⏳ committing |
+| accoutre | A | ✅ `topics/accoutre.json` | ✅ `vocab/A/sound/accoutre.wav` | ✅ `vocab/A/sound/accoutre.sync.json` | ✅ 7 scenes (`src/scenes/accoutre/`) | ⏳ committing |
+| accretion | A | ✅ `topics/accretion.json` | ✅ `vocab/A/sound/accretion.wav` | ✅ `vocab/A/sound/accretion.sync.json` | ✅ 7 scenes (`src/scenes/accretion/`) | ⏳ committing |
+| accrue | A | ✅ `topics/accrue.json` | ✅ `vocab/A/sound/accrue.wav` | ✅ `vocab/A/sound/accrue.sync.json` | ✅ 7 scenes (`src/scenes/accrue/`) | ⏳ committing |
+| acerbity | A | ✅ `topics/acerbity.json` | ✅ `vocab/A/sound/acerbity.wav` | ✅ `vocab/A/sound/acerbity.sync.json` | ✅ 7 scenes (`src/scenes/acerbity/`) | ⏳ committing |
+| acetic | A | ✅ `topics/acetic.json` | ✅ `vocab/A/sound/acetic.wav` | ✅ `vocab/A/sound/acetic.sync.json` | ✅ 7 scenes (`src/scenes/acetic/`) | ⏳ committing |
+| acidulous | A | ✅ `topics/acidulous.json` | ✅ `vocab/A/sound/acidulous.wav` | ✅ `vocab/A/sound/acidulous.sync.json` | ✅ 7 scenes (`src/scenes/acidulous/`) | ⏳ committing |
+| acknowledge | A | ✅ `topics/acknowledge.json` | ✅ `vocab/A/sound/acknowledge.wav` | ✅ `vocab/A/sound/acknowledge.sync.json` | ✅ 7 scenes (`src/scenes/acknowledge/`) | ⏳ committing |
+| acme | A | ✅ `topics/acme.json` | ✅ `vocab/A/sound/acme.wav` | ✅ `vocab/A/sound/acme.sync.json` | ✅ 7 scenes (`src/scenes/acme/`) | ⏳ committing |
+| acoustics | A | ✅ `topics/acoustics.json` | ✅ `vocab/A/sound/acoustics.wav` | ✅ `vocab/A/sound/acoustics.sync.json` | ✅ 7 scenes (`src/scenes/acoustics/`) | ⏳ committing |
+| acquiesce | A | ✅ `topics/acquiesce.json` | ✅ `vocab/A/sound/acquiesce.wav` | ✅ `vocab/A/sound/acquiesce.sync.json` | ✅ 7 scenes (`src/scenes/acquiesce/`) | ⏳ committing |
 
 ## Locked Batch Rules
 - Keep all rules from `style-guide.md`: zero `"GRE"` mention, zero social CTAs, minimum 90s (~210–250 Devanagari words), SVG-only (`heroMode: "svg"`), top-centered `• VOCAB POWER •` / glowing word badge, zero scene counters, audio in `vocab/<LETTER>/sound/`.

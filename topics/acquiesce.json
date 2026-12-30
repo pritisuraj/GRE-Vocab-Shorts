@@ -1,0 +1,131 @@
+{
+  "topic": "acquiesce",
+  "letter": "A",
+  "title": "Acquiesce",
+  "topicPill": "• VOCAB POWER • ACQUIESCE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/ˌæk.wiˈes/",
+  "meaning": "To accept or agree quietly without protest, even if reluctantly.",
+  "meaningHindi": "Chupchaap ya bina virodh ke maan lena",
+  "etymology": "Latin ad- (to) + quiescere (to rest / become quiet)",
+  "mnemonic": "A + QUIET + YES = quietly saying yes without arguing",
+  "synonyms": ["comply", "consent", "yield", "agree"],
+  "antonyms": ["resist", "protest", "refuse", "object"],
+  "exampleSentence": "Tired after the long meeting, he decided to acquiesce to the new schedule.",
+  "exampleHindi": "Lambi meeting ke baad thak kar usne naye schedule ko chupchaap maan lene ka faisla kiya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0E1918",
+    "groundInner": "#172E2C",
+    "surface": "#21403D",
+    "border": "rgba(94, 234, 212, 0.36)",
+    "grid": "rgba(251, 191, 36, 0.08)",
+    "ink": "#F0FDFA",
+    "muted": "#A6CFCB",
+    "accent": "#5EEAD4",
+    "accent2": "#FBBF24",
+    "active": "#5EEAD4",
+    "gold": "#FBBF24",
+    "glow": "#5EEAD4"
+  },
+  "audioPath": "vocab/A/sound/acquiesce.wav",
+  "syncPath": "vocab/A/sound/acquiesce.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACQUIESCE",
+      "heroMode": "svg",
+      "visual": "Quiet lantern-lit tea pavilion veranda where a calm nodding figure silently accepts a gently glowing folded scroll.",
+      "text_devanagari": "जब आप बहस न करके, थोड़ा अनमने मन से ही सही लेकिन चुपचाप किसी बात के लिए हाँ कर देते हैं, तो इस शांत सहमति को अंग्रेज़ी में कहते हैं, ऐक्विएस!",
+      "text_caption": "Bina virodh ke chupchaap haan kar dena — word hai: acquiesce!",
+      "callouts": [
+        { "label": "QUIET YES", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACQUIESCE",
+      "heroMode": "svg",
+      "visual": "Calm ripple balance icon beside a muted checkmark stamp representing quiet acceptance for acquiesce (verb).",
+      "text_devanagari": "ऐक्विएस एक वर्ब है, उच्चारण है, ऐक-वी-एस। इसका मतलब है बिना किसी विरोध या बहस के चुपचाप किसी प्रस्ताव या नियम को स्वीकार कर लेना। हिंदी में कहेंगे, चुपचाप मान लेना या मौन सहमति देना।",
+      "text_caption": "Acquiesce ek verb hai, ak-wee-ES. Meaning: accept quietly without protest — chupchaap maan lena.",
+      "callouts": [
+        { "label": "(verb)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/ˌæk.wiˈes/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACQUIESCE",
+      "heroMode": "svg",
+      "visual": "Soft glowing blocks QUIET + YES sliding gently together beneath a serene crescent lantern.",
+      "text_devanagari": "इसे याद रखने की सबसे प्यारी ट्रिक सुनो। ऐक्विएस में दो शब्द सुनाई देते हैं, क्वाइट और यस! जब आप बिना शोर मचाए क्वाइट यानी चुपचाप यस बोल देते हो, बस वही है ऐक्विएस!",
+      "text_caption": "Trick: QUIET + YES! Bina behas kiye chupchaap yes bolna = acquiesce.",
+      "callouts": [
+        { "label": "QUIET + YES", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACQUIESCE",
+      "heroMode": "svg",
+      "visual": "Serene pavilion stone arch flow: Latin ad- (to) + quiescere (to rest/be quiet) -> acquiesce.",
+      "text_devanagari": "इसकी जड़ें लैटिन भाषा से आती हैं। ऐड का मतलब की ओर, और क्वाइएस्सेरे का मतलब होता है शांत होना या आराम से मान लेना। दोनों मिलकर बने ऐक्विएस, यानी शांत होकर सहमत हो जाना।",
+      "text_caption": "Latin ad- (to) + quiescere (to rest/be quiet) milkar bana acquiesce.",
+      "callouts": [
+        { "label": "ad- = toward", "color": "cyan", "from": [230, 680], "to": [360, 820] },
+        { "label": "quiescere = quiet", "color": "gold", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACQUIESCE",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (comply, consent, yield, agree) vs Antonyms (resist, protest, refuse, object).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, कम्प्लाई, कन्सेंट, यील्ड, और अग्री, जो शांति से मान जाने का भाव देते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, रेज़िस्ट, प्रोटेस्ट, रिफ़्यूज़, और ऑब्जेक्ट, यानी विरोध करना या मना कर देना।",
+      "text_caption": "Synonyms: comply, consent, yield, agree. Antonyms: resist, protest, refuse, object.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Agree Quietly", "desc": "comply • consent • yield • agree" },
+        { "badge": "ANTONYMS", "title": "Protest / Refuse", "desc": "resist • protest • refuse • object" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACQUIESCE",
+      "heroMode": "svg",
+      "visual": "Dimly lit evening boardroom with a tired figure calmly tapping OK on a glowing amber schedule board.",
+      "text_devanagari": "असली वाक्य देखो। टायर्ड आफ़्टर द लॉन्ग मीटिंग, ही डिसाइडेड टू ऐक्विएस टू द न्यू शेड्यूल। हिंदी मतलब है, लंबी मीटिंग के बाद थक कर उसने नए शेड्यूल को चुपचाप मान लेने का फ़ैसला किया।",
+      "text_caption": "Tired after the long meeting, he decided to acquiesce to the new schedule."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACQUIESCE",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 quiet tea pavilion hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। ऐक्विएस, याद रखो क्वाइट और यस, मतलब चुपचाप मान लेना। अब अपने दिमाग़ में इसका एक छोटा सा वाक्य बनाइए।",
+      "text_caption": "Quick recap: acquiesce (verb) — chupchaap maan lena. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "acquiesce (verb)",
+        "meaning": "accept quietly • chupchaap maan lena",
+        "mnemonic": "QUIET + YES = agree without protest",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

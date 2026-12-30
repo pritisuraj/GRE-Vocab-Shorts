@@ -1,0 +1,131 @@
+{
+  "topic": "acclivity",
+  "letter": "A",
+  "title": "Acclivity",
+  "topicPill": "• VOCAB POWER • ACCLIVITY",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/əˈklɪv.ə.ti/",
+  "meaning": "An upward slope or rising incline, like a steep hill.",
+  "meaningHindi": "Upar jaane wali chadhaai ya dhalan",
+  "etymology": "Latin ad- (to / upward) + clivus (slope / hill)",
+  "mnemonic": "AC + CLIMB (clivity) = climbing an upward slope",
+  "synonyms": ["ascent", "incline", "slope", "upgrade"],
+  "antonyms": ["declivity", "descent", "drop", "downgrade"],
+  "exampleSentence": "The cyclists shifted into low gear to conquer the steep acclivity ahead.",
+  "exampleHindi": "Cycle chalane walon ne aage ki tez chadhaai jeetne ke liye low gear lagaya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0D1B14",
+    "groundInner": "#163022",
+    "surface": "#1F4230",
+    "border": "rgba(52, 211, 153, 0.36)",
+    "grid": "rgba(52, 211, 153, 0.08)",
+    "ink": "#ECFDF5",
+    "muted": "#A6D4BE",
+    "accent": "#34D399",
+    "accent2": "#FB7185",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#34D399"
+  },
+  "audioPath": "vocab/A/sound/acclivity.wav",
+  "syncPath": "vocab/A/sound/acclivity.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCLIVITY",
+      "heroMode": "svg",
+      "visual": "Layered forest mountain ridge with a glowing emerald switchback trail climbing sharply upward toward a coral sunrise.",
+      "text_devanagari": "साइकिल चलाते या पैदल चलते वक़्त जब अचानक सामने खड़ी, ऊपर जाती हुई चढ़ाई आ जाए, तो उस तीखी ढलान को अंग्रेज़ी में एक शानदार शब्द कहते हैं, अक्लिवटी!",
+      "text_caption": "Saamne aane wali upar jaati hui tez chadhaai — word hai: acclivity!",
+      "callouts": [
+        { "label": "UPWARD SLOPE", "color": "mint", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCLIVITY",
+      "heroMode": "svg",
+      "visual": "Clean elevation cross-section showing a 32-degree upward grade arrow with pine trees for acclivity (noun).",
+      "text_devanagari": "अक्लिवटी एक नाउन है, उच्चारण है, अ-क्लिव-अ-टी। इसका सीधा मतलब है किसी पहाड़ी, सड़क या ज़मीन की ऊपर की ओर जाती हुई चढ़ाई या ढलान। हिंदी में कहेंगे, ऊर्ध्व ढलान या खड़ी चढ़ाई।",
+      "text_caption": "Acclivity ek noun hai, uh-KLIV-uh-tee. Meaning: an upward slope or incline — upar jaati chadhaai.",
+      "callouts": [
+        { "label": "(noun)", "color": "mint", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈklɪv.ə.ti/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCLIVITY",
+      "heroMode": "svg",
+      "visual": "Chunky blocks AC + CLIV linking directly to a hiker climbing upward past a CLIFF marker on a rising slope.",
+      "text_devanagari": "इसकी ट्रिक हमेशा याद रहेगी। अक्लिवटी में आवाज़ आती है, क्लिफ और क्लाइंब जैसी। सोचो किसी ऊँची क्लिफ पर ऊपर की ओर क्लाइंब करते हुए आप खड़ी चढ़ाई पार कर रहे हो। बस यही है अक्लिवटी।",
+      "text_caption": "Trick: CLIV sounds like CLIFF / CLIMB! Upar ki taraf chadhna = acclivity.",
+      "callouts": [
+        { "label": "CLIMB UPWARD", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCLIVITY",
+      "heroMode": "svg",
+      "visual": "Stone trail marker flow: Latin ad- (upward/to) + clivus (slope/hill) -> acclivity.",
+      "text_devanagari": "इसकी जड़ें लैटिन शब्द से आती हैं। ऐड का मतलब है की ओर, और क्लाइवस का मतलब होता है ढलान या पहाड़ी। दोनों मिलकर बने अक्लिवटी, यानी ऊपर की तरफ़ उठती हुई ढलान।",
+      "text_caption": "Latin ad- (toward) + clivus (slope / hill) milkar bana acclivity.",
+      "callouts": [
+        { "label": "ad- = upward", "color": "mint", "from": [230, 680], "to": [360, 820] },
+        { "label": "clivus = slope", "color": "gold", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCLIVITY",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (ascent, incline, slope, upgrade) vs Antonyms (declivity, descent, drop, downgrade).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, एसेंट, इन्क्लाइन, स्लोप, और अपग्रेड, जो ऊपर चढ़ने का संकेत देते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, डिक्लिवटी, डिसेंट, ड्रॉप, और डाउनग्रेड, यानी नीचे उतरती ढलान।",
+      "text_caption": "Synonyms: ascent, incline, slope, upgrade. Antonyms: declivity, descent, drop, downgrade.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Upward Rise", "desc": "ascent • incline • slope • upgrade" },
+        { "badge": "ANTONYMS", "title": "Downward Drop", "desc": "declivity • descent • drop • downgrade" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCLIVITY",
+      "heroMode": "svg",
+      "visual": "Cyclists pedaling steadily up a crisp forest mountain incline with glowing road markers and morning sunbeams.",
+      "text_devanagari": "असली वाक्य देखो। द साइक्लिस्ट्स शिफ़्टेड इनटू लो गियर टू कॉंकर द स्टीप अक्लिवटी अहेड। हिंदी मतलब है, साइकिल चलाने वालों ने आगे की तेज़ चढ़ाई जीतने के लिए लो गियर लगा लिया।",
+      "text_caption": "The cyclists shifted into low gear to conquer the steep acclivity ahead."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCLIVITY",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 emerald mountain ridge hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करें। अक्लिवटी, याद रखो क्लिफ की ओर ऊपर चढ़ना, मतलब खड़ी चढ़ाई या ऊर्ध्व ढलान। अब अपने दिमाग़ में इसका एक छोटा सा वाक्य बनाइए।",
+      "text_caption": "Quick recap: acclivity (noun) — upar jaati chadhaai. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "acclivity (noun)",
+        "meaning": "upward slope • khadi chadhaai",
+        "mnemonic": "CLIV = cliff / climb upward",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

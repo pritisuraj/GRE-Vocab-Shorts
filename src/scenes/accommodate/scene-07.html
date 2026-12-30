@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>accommodate — Quick Recap</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="7" data-duration="12.89" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCOMMODATE</span>
+      </div>
+    </div>
+
+    <div class="recap-stage">
+      <div class="recap-hero">
+        <svg id="accommodate-recap-svg" class="hero-svg" viewBox="70 70 880 740" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
+          
+      <defs>
+        <radialGradient id="acmdAura" cx="50%" cy="48%" r="50%">
+          <stop offset="0%" stop-color="#FCD34D" stop-opacity="0.34" /><stop offset="100%" stop-color="#12141E" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <ellipse id="hero-aura" cx="510" cy="460" rx="400" ry="300" fill="url(#acmdAura)" />
+      <!-- Boutique hotel building -->
+      <g id="hero-main">
+        <rect x="200" y="160" width="620" height="560" rx="34" fill="#1F2438" stroke="#4ADE80" stroke-width="5" />
+        <rect x="170" y="136" width="680" height="44" rx="20" fill="#FCD34D" />
+        <!-- Warm glowing guest windows -->
+        <g fill="#FCD34D">
+          <rect x="260" y="236" width="110" height="90" rx="16" />
+          <rect x="455" y="236" width="110" height="90" rx="16" />
+          <rect x="650" y="236" width="110" height="90" rx="16" />
+          <rect x="260" y="376" width="110" height="90" rx="16" />
+          <rect x="455" y="376" width="110" height="90" rx="16" />
+          <rect x="650" y="376" width="110" height="90" rx="16" />
+        </g>
+        <!-- Wide open courtyard entrance -->
+        <rect x="410" y="530" width="200" height="190" rx="100" fill="#4ADE80" fill-opacity="0.28" stroke="#FCD34D" stroke-width="6" />
+      </g>
+      <g id="hero-float">
+        <text x="510" y="650" text-anchor="middle" style="fill:#FEFCE8;font-size:32px" font-weight="900">OPEN</text>
+      </g>
+      <text x="510" y="794" text-anchor="middle" style="fill:#A7F3D0;font-size:34px" font-weight="900" letter-spacing="4">ROOM FOR EVERYONE</text>
+        </svg>
+      </div>
+
+      <div class="recap-zone">
+        <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
+        <div id="rc-mean" class="recap-line"><strong>accommodate (verb)</strong> — Jagah dena, thehrana ya zaroorat ke mutabik madad karna</div>
+        <div id="rc-hook" class="recap-line" style="color:#FCD34D;"><strong>CC + MM</strong> = extra rooms for every guest</div>
+        <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
+      </div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="Quick recap: accommodate (verb) — jagah dena, adjust karna. Ab dimaag mein ek sentence banao."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("accommodate-scene-07", 12.89, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#accommodate-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
+      tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+      tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
+      ctx.ambient.float(tl, "#hero-float", dur, -16, 2.2, 0.4);
+      ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+    });
+  </script>
+</body>
+</html>

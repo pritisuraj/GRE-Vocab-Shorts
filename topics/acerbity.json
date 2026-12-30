@@ -1,0 +1,131 @@
+{
+  "topic": "acerbity",
+  "letter": "A",
+  "title": "Acerbity",
+  "topicPill": "• VOCAB POWER • ACERBITY",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/əˈsɜː.bə.ti/",
+  "meaning": "Sharpness or bitterness of taste, tone, or spoken words.",
+  "meaningHindi": "Teekhi kadwaahat, swaad ya bhasha mein rukkhaapan",
+  "etymology": "Latin acerbus (sharp / bitter / unripe fruit)",
+  "mnemonic": "A + SOUR + BITTER = sharp bitter taste or biting remark",
+  "synonyms": ["bitterness", "sharpness", "harshness", "tartness"],
+  "antonyms": ["sweetness", "gentleness", "kindness", "mildness"],
+  "exampleSentence": "She spoke with sudden acerbity when her team ignored the deadline again.",
+  "exampleHindi": "Jab unki team ne phir se deadline nazarandaaz ki, toh unhone achanak teekhe kadwe lehje mein baat ki.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#13160B",
+    "groundInner": "#242A13",
+    "surface": "#323A1C",
+    "border": "rgba(163, 230, 53, 0.38)",
+    "grid": "rgba(251, 113, 133, 0.08)",
+    "ink": "#F7FEE7",
+    "muted": "#C5D4A9",
+    "accent": "#A3E635",
+    "accent2": "#FB7185",
+    "active": "#A3E635",
+    "gold": "#FDE047",
+    "glow": "#A3E635"
+  },
+  "audioPath": "vocab/A/sound/acerbity.wav",
+  "syncPath": "vocab/A/sound/acerbity.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACERBITY",
+      "heroMode": "svg",
+      "visual": "Apothecary citrus lab bench showing a sharp sliced green lime sparking tangy lime droplets beside jagged speech spikes.",
+      "text_devanagari": "कच्चे नींबू की तेज़ खटास तो आपने चखी होगी। और कभी-कभी किसी की बातों में भी वैसी ही तीखी कड़वाहट चुभ जाती है। इसी तीखेपन को अंग्रेज़ी में कहते हैं, असर्बिटी!",
+      "text_caption": "Swaad ya baaton mein chubhne wali teekhi kadwaahat — word hai: acerbity!",
+      "callouts": [
+        { "label": "SHARP & BITTER", "color": "mint", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACERBITY",
+      "heroMode": "svg",
+      "visual": "Dual emblem of a tart citrus wedge and a jagged coral speech bubble showing both meanings of acerbity (noun).",
+      "text_devanagari": "असर्बिटी एक नाउन है, उच्चारण है, अ-सर्ब-इ-टी। इसका मतलब है स्वाद में तीखा खट्टापन या फिर किसी के बोलने के ढंग में कड़वाहट और रूखापन। हिंदी में कहेंगे, तीखापन या कड़वाहट।",
+      "text_caption": "Acerbity ek noun hai, uh-SUR-buh-tee. Meaning: sharp bitterness of taste or tone — kadwaahat.",
+      "callouts": [
+        { "label": "(noun)", "color": "mint", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈsɜː.bə.ti/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACERBITY",
+      "heroMode": "svg",
+      "visual": "Glowing blocks A + SOUR + BITTER above a sharp green lemon slice sending tingling sparks into a speech bubble.",
+      "text_devanagari": "याद रखने की झटपट ट्रिक सुनो। असर्बिटी बोलो तो आवाज़ आती है, अ-सौर-बिटर जैसी — यानी खट्टा और कड़वा! चाहे स्वाद हो या ताने भरा अंदाज़, वही तीखी खटास असर्बिटी है।",
+      "text_caption": "Trick: sounds like SOUR + BITTER! Teekhi khataas ya kadwe shabd = acerbity.",
+      "callouts": [
+        { "label": "SOUR & BITTER", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACERBITY",
+      "heroMode": "svg",
+      "visual": "Apothecary slate diagram: Latin acerbus (sharp, bitter, unripe) -> acerbity.",
+      "text_devanagari": "इसकी जड़ें लैटिन शब्द असेर्बस से आती हैं, जिसका मतलब होता है कच्चा, तीखा या कड़वा स्वाद वाला। समय के साथ इसका इस्तेमाल तीखी बातों के लिए भी होने लगा।",
+      "text_caption": "Latin acerbus (sharp, bitter, unripe) → English acerbity.",
+      "callouts": [
+        { "label": "acerbus", "color": "mint", "from": [230, 680], "to": [360, 820] },
+        { "label": "sharp / bitter", "color": "coral", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACERBITY",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (bitterness, sharpness, harshness, tartness) vs Antonyms (sweetness, gentleness, kindness, mildness).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, बिटरनेस, शार्पनेस, हार्शनेस, और टार्टनेस, जो तीखापन और कड़वाहट बताते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, स्वीटनेस, जेंटलनेस, काइंडनेस, और माइल्डनेस, यानी मिठास और नरमी।",
+      "text_caption": "Synonyms: bitterness, sharpness, harshness, tartness. Antonyms: sweetness, gentleness, kindness, mildness.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Sharp & Bitter", "desc": "bitterness • sharpness • harshness • tartness" },
+        { "badge": "ANTONYMS", "title": "Sweet & Mild", "desc": "sweetness • gentleness • kindness • mildness" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACERBITY",
+      "heroMode": "svg",
+      "visual": "Meeting table calendar showing a crossed-out red DEADLINE flag next to a sharp spiky lime-coral speech wave.",
+      "text_devanagari": "असली वाक्य देखो। शी स्पोक विद सडन असर्बिटी व्हेन हर टीम इग्नोर्ड द डेडलाइन अगेन। हिंदी मतलब है, जब उनकी टीम ने फिर से डेडलाइन नज़रअंदाज़ की, तो उन्होंने अचानक तीखे कड़वे लहजे में बात की।",
+      "text_caption": "She spoke with sudden acerbity when her team ignored the deadline again."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACERBITY",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 apothecary lime hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। असर्बिटी, याद रखो खट्टा और कड़वा, मतलब स्वाद या बातों में तीखापन। अब अपने दिमाग़ में इसका एक छोटा सा वाक्य बनाइए।",
+      "text_caption": "Quick recap: acerbity (noun) — teekhi kadwaahat. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "acerbity (noun)",
+        "meaning": "sharp bitterness • teekhi kadwaahat",
+        "mnemonic": "SOUR + BITTER = sharp tone or taste",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

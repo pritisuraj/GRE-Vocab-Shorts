@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>acknowledge — Real-World Example</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="6" data-duration="15.30" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACKNOWLEDGE</span>
+      </div>
+    </div>
+
+    <div class="example-text-zone">
+      <div class="example-eyebrow">EXAMPLE SENTENCE</div>
+      <div class="example-sentence">
+        “The speaker paused to <span id="glow-target" class="example-highlight">acknowledge</span> the volunteers who organized the science fair.”
+      </div>
+      <div class="example-hi">
+        Speaker ne rukkar un volunteers ka aabhaar aur swikriti jatayi jinhone science fair karwaya.
+      </div>
+    </div>
+
+    <div class="hero-stage" style="top: 868px; height: 700px;">
+      <div class="hero-camera">
+        <svg class="hero-svg" viewBox="0 0 1020 640" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:1020px;height:640px;">
+          
+      <rect x="120" y="140" width="780" height="360" rx="34" fill="#13213D" stroke="#38BDF8" stroke-width="4" />
+      <circle cx="300" cy="300" r="64" fill="#38BDF8" />
+      <rect x="440" y="216" width="380" height="68" rx="34" fill="#34D399" />
+      <text x="630" y="262" text-anchor="middle" style="fill:#0B1324;font-size:32px" font-weight="900">THANK YOU!</text>
+      <rect x="440" y="316" width="380" height="68" rx="34" fill="#1B2E52" stroke="#FACC15" stroke-width="4" />
+      <text x="630" y="362" text-anchor="middle" style="fill:#FACC15;font-size:30px" font-weight="900">VOLUNTEERS</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="The speaker paused to acknowledge the volunteers who organized the science fair."></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("acknowledge-scene-06", 15.30, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".example-text-zone", { y: -22, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.1);
+      tl.from(".hero-svg", { scale: 0.92, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.25);
+      ctx.ambient.pulse(tl, "#glow-target", dur, 1.06, 2.2);
+      const exF = document.getElementById("ex-float");
+      if (exF) ctx.ambient.float(tl, exF, dur, -12, 2.4);
+      const d6 = document.querySelector(".hero-svg [stroke-dasharray]");
+      if (d6) ctx.ambient.strokeDash(tl, d6, dur, -36 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+{
+  "topic": "accessory",
+  "letter": "A",
+  "title": "Accessory",
+  "topicPill": "• VOCAB POWER • ACCESSORY",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/əkˈses.ər.i/",
+  "meaning": "An extra item that adds usefulness or style, or someone who helps in a crime.",
+  "meaningHindi": "Sahaayak saaman ya upakaran; jurm mein saath dene wala",
+  "etymology": "Latin ad- (to) + cedere (to go) -> accessorius (added on / secondary)",
+  "mnemonic": "EXTRA TO ACCESS = a helpful add-on item that completes the main thing",
+  "synonyms": ["attachment", "add-on", "complement", "accomplice"],
+  "antonyms": ["essential", "core", "necessity", "principal"],
+  "exampleSentence": "A leather belt and classic watch are every traveler's favorite accessory.",
+  "exampleHindi": "Chamde ki belt aur classic ghadi har musafir ki pasandida accessory hoti hai.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#160D17",
+    "groundInner": "#2B182D",
+    "surface": "#3A213C",
+    "border": "rgba(244, 114, 182, 0.36)",
+    "grid": "rgba(244, 114, 182, 0.08)",
+    "ink": "#FFF7ED",
+    "muted": "#D8B4C8",
+    "accent": "#F472B6",
+    "accent2": "#FDE68A",
+    "active": "#FBBF24",
+    "gold": "#FDE68A",
+    "glow": "#F472B6"
+  },
+  "audioPath": "vocab/A/sound/accessory.wav",
+  "syncPath": "vocab/A/sound/accessory.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCESSORY",
+      "heroMode": "svg",
+      "visual": "Luxury velvet atelier display bust surrounded by glowing rose-gold watch, sunglasses, and scarf floating cleanly.",
+      "text_devanagari": "साधारण कपड़ों को भी एक अच्छी घड़ी, बेल्ट या चश्मा तुरंत ख़ास बना देता है। मुख्य चीज़ के साथ जुड़ने वाला ऐसा सहायक सामान अंग्रेज़ी में कहलाता है, ऐक्सेसरी!",
+      "text_caption": "Main cheez ko khaas banane wala extra saaman — English word hai: accessory!",
+      "callouts": [
+        { "label": "EXTRA ADD-ON", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCESSORY",
+      "heroMode": "svg",
+      "visual": "Dual icon display: stylish watch/belt add-on and linked silhouette illustrating both meanings of accessory (noun).",
+      "text_devanagari": "ऐक्सेसरी एक नाउन है, उच्चारण है, अक-सेस-अ-री। इसका पहला मतलब है कोई अतिरिक्त सामान या उपकरण जो मुख्य चीज़ की शोभा या काम बढ़ा दे। इसका दूसरा मतलब क़ानूनी भी होता है, यानी किसी गलत काम में मदद करने वाला साथी।",
+      "text_caption": "Accessory ek noun hai, uk-SES-uh-ree. Meaning: helpful add-on item ya galat kaam mein sahaayak.",
+      "callouts": [
+        { "label": "(noun)", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əkˈses.ər.i/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCESSORY",
+      "heroMode": "svg",
+      "visual": "Stylized smartphone hub connected with glowing dashed arcs to headphones, charger, and case blocks labeled EXTRA + ACCESS.",
+      "text_devanagari": "याद रखने की आसान ट्रिक सुनो। फ़ोन के साथ जो ईयरफ़ोन, कवर और चार्जर आप अलग से लेते हो, दुकान पर उन्हें फ़ोन ऐक्सेसरीज़ कहते हैं। यानी मुख्य चीज़ के साथ जुड़ने वाला हर एक्स्ट्रा पीस ही ऐक्सेसरी है।",
+      "text_caption": "Trick: Phone ke saath cover, charger, earphones — sab extra add-ons accessory hain!",
+      "callouts": [
+        { "label": "HELPFUL ADD-ON", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCESSORY",
+      "heroMode": "svg",
+      "visual": "Velvet-brass root plaque flow: Latin ad- (to) + cedere (to go) -> accessorius (added on).",
+      "text_devanagari": "इसकी जड़ें लैटिन शब्दों में हैं। ऐड का मतलब होता है की ओर, और सीडेरे का मतलब है जाना या जुड़ना। इन्हीं से बना ऐक्सेसोरियस, जिसका अर्थ था मुख्य हिस्से के साथ अतिरिक्त रूप से जोड़ा गया।",
+      "text_caption": "Latin ad- (to) + cedere (to go) → accessorius (added on) → accessory.",
+      "callouts": [
+        { "label": "ad- = to", "color": "coral", "from": [230, 680], "to": [360, 820] },
+        { "label": "cedere = join", "color": "gold", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCESSORY",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (attachment, add-on, complement, accomplice) vs Antonyms (essential, core, necessity, principal).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, अटैचमेंट, ऐड-ऑन, कॉम्प्लिमेंट, और अकम्प्लिस, जो साथ जुड़ने वाले हिस्से बताते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, एसेंशियल, कोर, नेसेसिटी, और प्रिंसिपल, यानी मुख्य और बेहद ज़रूरी चीज़।",
+      "text_caption": "Synonyms: attachment, add-on, complement, accomplice. Antonyms: essential, core, necessity, principal.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Extra / Add-on", "desc": "attachment • add-on • complement • accomplice" },
+        { "badge": "ANTONYMS", "title": "Core / Main", "desc": "essential • core • necessity • principal" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCESSORY",
+      "heroMode": "svg",
+      "visual": "Minimalist travel desk showing a vintage leather belt, classic wristwatch, and passport neatly lit by warm atelier lamps.",
+      "text_devanagari": "अब असली वाक्य देखो। अ लेदर बेल्ट एंड क्लासिक वॉच आर एवरी ट्रैवलर्स फ़ेवरेट ऐक्सेसरी। हिंदी मतलब है, चमड़े की बेल्ट और क्लासिक घड़ी हर मुसाफ़िर की पसंदीदा सहायक चीज़ होती है।",
+      "text_caption": "A leather belt and classic watch are every traveler's favorite accessory."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCESSORY",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 velvet atelier hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करें। ऐक्सेसरी एक नाउन है, जिसका मतलब है अतिरिक्त सहायक सामान, या गलत काम में साथी। अब अपने दिमाग़ में इसका एक साफ़ वाक्य खुद बनाइए।",
+      "text_caption": "Quick recap: accessory (noun) — extra add-on item. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "accessory (noun)",
+        "meaning": "extra add-on • sahaayak saaman",
+        "mnemonic": "Phone add-ons = accessories",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "topic": "accord",
+  "letter": "A",
+  "title": "Accord",
+  "topicPill": "• VOCAB POWER • ACCORD",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/əˈkɔːrd/",
+  "meaning": "An official agreement, treaty, or state of complete harmony.",
+  "meaningHindi": "Sahmati, samjhauta ya aapsi taalmel",
+  "etymology": "Latin ad- (to) + cor / cordis (heart) -> hearts in harmony",
+  "mnemonic": "A + CHORD = musical notes striking one harmonious chord",
+  "synonyms": ["agreement", "harmony", "pact", "consensus"],
+  "antonyms": ["conflict", "discord", "dispute", "clash"],
+  "exampleSentence": "Both neighboring cities signed a historic water accord to share the river fairly.",
+  "exampleHindi": "Dono padosi shaharon ne nadi ka paani barabar baantne ke liye ek aitihaasik samjhauta sign kiya.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0B1B18",
+    "groundInner": "#13302A",
+    "surface": "#1C423A",
+    "border": "rgba(52, 211, 153, 0.38)",
+    "grid": "rgba(245, 158, 11, 0.08)",
+    "ink": "#F0FDF4",
+    "muted": "#A6D1C6",
+    "accent": "#34D399",
+    "accent2": "#F59E0B",
+    "active": "#34D399",
+    "gold": "#F59E0B",
+    "glow": "#34D399"
+  },
+  "audioPath": "vocab/A/sound/accord.wav",
+  "syncPath": "vocab/A/sound/accord.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCORD",
+      "heroMode": "svg",
+      "visual": "Diplomatic marble atrium with glowing olive branch emblem and two stylized hands shaking above a brass treaty seal.",
+      "text_devanagari": "जब दो अलग-अलग पक्ष आपसी मतभेद भुलाकर एक सुर में राज़ी हो जाएँ और शांत समझौता हो जाए, तो अंग्रेज़ी में उस तालमेल को कहते हैं, अकॉर्ड!",
+      "text_caption": "Do pakshon ke beech shaant samjhauta aur taalmel — word hai: accord!",
+      "callouts": [
+        { "label": "IN HARMONY", "color": "mint", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCORD",
+      "heroMode": "svg",
+      "visual": "Glowing treaty parchment with golden wax seal and balanced musical wave arcs for accord (noun).",
+      "text_devanagari": "अकॉर्ड एक नाउन है, उच्चारण है, अ-कॉर्ड। इसका मतलब है आधिकारिक समझौता, संधि, या पूर्ण आपसी सहमति और तालमेल। हिंदी में कहेंगे, सहमति या समझौता।",
+      "text_caption": "Accord ek noun hai, uh-KORD. Meaning: official agreement or harmony — sahmati, samjhauta.",
+      "callouts": [
+        { "label": "(noun)", "color": "mint", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈkɔːrd/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCORD",
+      "heroMode": "svg",
+      "visual": "Chunks A + CHORD attached to glowing guitar strings vibrating together in one synchronized emerald wave.",
+      "text_devanagari": "याद रखने की बहुत प्यारी ट्रिक है। अकॉर्ड सुनने में बिल्कुल संगीत के कॉर्ड जैसा लगता है। जब अलग-अलग तार एक साथ बजकर मीठा कॉर्ड बनाते हैं, तो वही एकरूपता और सहमति अकॉर्ड कहलाती है।",
+      "text_caption": "Trick: A + CHORD! Jab saare taar ek saath bajkar harmony banayein = accord.",
+      "callouts": [
+        { "label": "ONE HARMONY", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCORD",
+      "heroMode": "svg",
+      "visual": "Classical marble plaque flow: Latin ad- (to) + cor/cordis (heart) -> hearts beating together -> accord.",
+      "text_devanagari": "इसकी जड़ें बहुत ख़ूबसूरत हैं। लैटिन शब्द ऐड का मतलब की ओर, और कॉर्डिस का मतलब होता है दिल। जब दो दिल एक ही दिशा में मिल जाएँ, वहीं से पैदा हुआ शब्द अकॉर्ड।",
+      "text_caption": "Latin ad- (to) + cordis (heart) → hearts in agreement → accord.",
+      "callouts": [
+        { "label": "ad- = toward", "color": "mint", "from": [230, 680], "to": [360, 820] },
+        { "label": "cordis = heart", "color": "gold", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCORD",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (agreement, harmony, pact, consensus) vs Antonyms (conflict, discord, dispute, clash).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, एग्रीमेंट, हार्मनी, पैक्ट, और कन्सेंसस, जो एकता और सहमति बताते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, कॉन्फ़्लिक्ट, डिस्कॉर्ड, डिस्प्यूट, और क्लैश, यानी टकराव या अनबन।",
+      "text_caption": "Synonyms: agreement, harmony, pact, consensus. Antonyms: conflict, discord, dispute, clash.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Agreement", "desc": "agreement • harmony • pact • consensus" },
+        { "badge": "ANTONYMS", "title": "Conflict", "desc": "conflict • discord • dispute • clash" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCORD",
+      "heroMode": "svg",
+      "visual": "Two stylized riverside cities mirrored across a calm glowing river bridge with a signed brass water treaty emblem.",
+      "text_devanagari": "असली वाक्य देखो। बोथ नेबरिंग सिटीज़ साइंड अ हिस्टॉरिक वॉटर अकॉर्ड टू शेयर द रिवर फ़ेयरली। हिंदी मतलब है, दोनों पड़ोसी शहरों ने नदी का पानी बराबर बांटने के लिए एक ऐतिहासिक समझौता किया।",
+      "text_caption": "Both neighboring cities signed a historic water accord to share the river fairly."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCORD",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 diplomatic harmony hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। अकॉर्ड, याद रखो दिल और सुर का एक होना, मतलब सहमति या समझौता। अब अपने दिमाग़ में इसका एक वाक्य खुद बनाइए।",
+      "text_caption": "Quick recap: accord (noun) — sahmati, samjhauta. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "accord (noun)",
+        "meaning": "agreement • sahmati, samjhauta",
+        "mnemonic": "A + CHORD = hearts in harmony",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

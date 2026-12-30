@@ -1,0 +1,131 @@
+{
+  "topic": "acoustics",
+  "letter": "A",
+  "title": "Acoustics",
+  "topicPill": "• VOCAB POWER • ACOUSTICS",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Noun",
+  "pronunciation": "/əˈkuː.stɪks/",
+  "meaning": "The science of sound, or the qualities of a room that control how sound travels.",
+  "meaningHindi": "Dhwani vigyaan ya kisi kamre mein aawaaz goonjne ki gunwatta",
+  "etymology": "Greek akouein (to hear / listen) -> akoustikos (of hearing)",
+  "mnemonic": "A + COUSTIC = acoustic guitar and studio panels shaping crisp sound",
+  "synonyms": ["sound quality", "resonance", "sonics", "audio"],
+  "antonyms": ["silence", "stillness", "muteness", "hush"],
+  "exampleSentence": "Curved wooden walls give the concert hall extraordinarily warm and clear acoustics.",
+  "exampleHindi": "Ghumaavdaar lakdi ki deewarein concert hall ko kamaal ki saaf aur surili aawaaz deti hain.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#18100E",
+    "groundInner": "#2E1C18",
+    "surface": "#3F2620",
+    "border": "rgba(249, 115, 22, 0.4)",
+    "grid": "rgba(45, 212, 191, 0.08)",
+    "ink": "#FFF7ED",
+    "muted": "#D8BFB5",
+    "accent": "#F97316",
+    "accent2": "#2DD4BF",
+    "active": "#2DD4BF",
+    "gold": "#FDBA74",
+    "glow": "#F97316"
+  },
+  "audioPath": "vocab/A/sound/acoustics.wav",
+  "syncPath": "vocab/A/sound/acoustics.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACOUSTICS",
+      "heroMode": "svg",
+      "visual": "Timber concert hall cutaway showing warm copper acoustic diffusers guiding glowing teal soundwave arcs clearly.",
+      "text_devanagari": "कुछ कमरों में आवाज़ गूँजकर बिगड़ जाती है, जबकि किसी शानदार कॉन्सर्ट हॉल में हर एक सुर बिल्कुल साफ़ सुनाई देता है। इस आवाज़ के विज्ञान और गुणवत्ता को कहते हैं, अकूस्टिक्स!",
+      "text_caption": "Kamre mein aawaaz kaise travel aur goonjti hai — word hai: acoustics!",
+      "callouts": [
+        { "label": "SOUND SCIENCE", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACOUSTICS",
+      "heroMode": "svg",
+      "visual": "Balanced sine waves reflecting neatly off slatted wooden studio panels for acoustics (noun).",
+      "text_devanagari": "अकूस्टिक्स एक नाउन है, उच्चारण है, अ-कू-स्टिक्स। इसका मतलब है ध्वनि विज्ञान, या किसी इमारत और हॉल के वे गुण जो तय करते हैं कि वहाँ आवाज़ कितनी साफ़ या गूँजती हुई सुनाई देगी। हिंदी में कहेंगे, ध्वनि विज्ञान या ध्वनि व्यवस्था।",
+      "text_caption": "Acoustics ek noun hai, uh-KOO-stiks. Meaning: science or quality of sound — dhwani vigyaan.",
+      "callouts": [
+        { "label": "(noun)", "color": "coral", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈkuː.stɪks/", "color": "cyan", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACOUSTICS",
+      "heroMode": "svg",
+      "visual": "Glowing warm wooden acoustic guitar radiating concentric teal sound ripples inside a studio booth.",
+      "text_devanagari": "याद रखने की सबसे प्यारी ट्रिक देखो। आपने अकूस्टिक गिटार का नाम तो ज़रूर सुना होगा! बिना बिजली के भी लकड़ी के ढाँचे से जो मीठी और गूँजती आवाज़ निकलती है, वही जादू अकूस्टिक्स है।",
+      "text_caption": "Trick: ACOUSTIC guitar! Bina electricity ke saaf goonjti sound = acoustics.",
+      "callouts": [
+        { "label": "CLEAR SOUND", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACOUSTICS",
+      "heroMode": "svg",
+      "visual": "Timber studio plaque flow: Greek akouein (to hear) -> akoustikos (of hearing) -> acoustics.",
+      "text_devanagari": "इसकी जड़ें ग्रीक भाषा से आती हैं। अकुइन का मतलब है सुनना, और अकूस्तिकॉस का मतलब होता है सुनने से जुड़ा हुआ। इसी से बना आधुनिक शब्द अकूस्टिक्स।",
+      "text_caption": "Greek akouein (to hear) → akoustikos → English acoustics.",
+      "callouts": [
+        { "label": "akouein", "color": "coral", "from": [230, 680], "to": [360, 820] },
+        { "label": "to hear", "color": "cyan", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACOUSTICS",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (sound quality, resonance, sonics, audio) vs Antonyms (silence, stillness, muteness, hush).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, साउंड क्वालिटी, रेज़ोनेंस, सॉनिक्स, और ऑडियो, जो ध्वनि और गूँज से जुड़े हैं। वहीं इसके उल्टे एंटोनिम्स हैं, साइलेंस, स्टिलनेस, म्यूटनेस, और हश, यानी पूर्ण खामोशी।",
+      "text_caption": "Synonyms: sound quality, resonance, sonics, audio. Antonyms: silence, stillness, muteness, hush.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Sound & Tone", "desc": "sound quality • resonance • sonics • audio" },
+        { "badge": "ANTONYMS", "title": "Silence", "desc": "silence • stillness • muteness • hush" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACOUSTICS",
+      "heroMode": "svg",
+      "visual": "Sweeping curved mahogany auditorium walls guiding glowing amber soundwaves smoothly toward listening seats.",
+      "text_devanagari": "असली वाक्य देखो। कर्व्ड वुडन वॉल्स गिव द कॉन्सर्ट हॉल एक्स्ट्राऑर्डिनरिली वॉर्म एंड क्लियर अकूस्टिक्स। हिंदी मतलब है, घुमावदार लकड़ी की दीवारें कॉन्सर्ट हॉल को कमाल की साफ़ और सुरीली आवाज़ देती हैं।",
+      "text_caption": "Curved wooden walls give the concert hall extraordinarily warm and clear acoustics."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACOUSTICS",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 timber concert hall hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। अकूस्टिक्स, याद रखो अकूस्टिक गिटार से, मतलब ध्वनि विज्ञान या आवाज़ की गुणवत्ता। अब अपने दिमाग़ में इसका एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: acoustics (noun) — dhwani vigyaan. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "acoustics (noun)",
+        "meaning": "sound science • dhwani vigyaan",
+        "mnemonic": "ACOUSTIC guitar = crisp soundwaves",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>accord — Hook</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="1" data-duration="11.72" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCORD</span>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="hero-camera">
+        <svg id="accord-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
+          
+      <defs>
+        <radialGradient id="acrdAura" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#34D399" stop-opacity="0.34" /><stop offset="100%" stop-color="#0B1B18" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <ellipse id="hero-aura" cx="510" cy="460" rx="400" ry="300" fill="url(#acrdAura)" />
+      <!-- Two interlocking harmony rings -->
+      <g id="hero-main">
+        <circle cx="400" cy="420" r="176" stroke="#34D399" stroke-width="26" fill="none" />
+        <circle cx="620" cy="420" r="176" stroke="#F59E0B" stroke-width="26" fill="none" />
+        <circle cx="510" cy="420" r="64" fill="#F0FDF4" />
+        <text x="510" y="438" text-anchor="middle" style="fill:#0B1B18;font-size:52px" font-weight="900">✓</text>
+      </g>
+      <text x="510" y="720" text-anchor="middle" style="fill:#A7F3D0;font-size:36px" font-weight="900" letter-spacing="5">PEACEFUL ACCORD</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="callout-layer">
+      <div id="co-hook" class="callout-pill mint" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 680px; white-space: nowrap;">
+        TOTAL HARMONY
+      </div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="Do pakshon ke beech shaant samjhauta aur taalmel — word hai: accord!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("accord-scene-01", 11.72, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#accord-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
+      tl.from("#co-hook", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
+      ctx.ambient.float(tl, "#hero-float", dur, -18, 2.2, 0.5);
+      ctx.ambient.pulse(tl, "#hero-aura", dur, 1.12, 2.8, "510px 460px");
+      const d1 = document.querySelector("#accord-hero-svg [stroke-dasharray]");
+      if (d1) ctx.ambient.strokeDash(tl, d1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
+  </script>
+</body>
+</html>

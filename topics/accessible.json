@@ -1,0 +1,131 @@
+{
+  "topic": "accessible",
+  "letter": "A",
+  "title": "Accessible",
+  "topicPill": "• VOCAB POWER • ACCESSIBLE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Adjective",
+  "pronunciation": "/əkˈses.ə.bəl/",
+  "meaning": "Easy to reach, enter, understand, or use by everyone.",
+  "meaningHindi": "Aasaani se pahunchne ya samajhne yogya, sulabh",
+  "etymology": "Latin ad- (to / toward) + cedere (to go / yield) + -ible (able to be)",
+  "mnemonic": "ACCESS + ABLE = able to access easily through an open ramp",
+  "synonyms": ["reachable", "approachable", "available", "usable"],
+  "antonyms": ["unreachable", "remote", "restricted", "exclusive"],
+  "exampleSentence": "The new metro station is fully accessible with wide ramps and clear signs.",
+  "exampleHindi": "Naya metro station chaude ramps aur saaf boards ke saath sabke liye aasaani se sulabh hai.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#0B1722",
+    "groundInner": "#132A3D",
+    "surface": "#1A3852",
+    "border": "rgba(45, 212, 191, 0.34)",
+    "grid": "rgba(45, 212, 191, 0.08)",
+    "ink": "#F0F9FF",
+    "muted": "#9EC5DA",
+    "accent": "#2DD4BF",
+    "accent2": "#F59E0B",
+    "active": "#34D399",
+    "gold": "#FACC15",
+    "glow": "#2DD4BF"
+  },
+  "audioPath": "vocab/A/sound/accessible.wav",
+  "syncPath": "vocab/A/sound/accessible.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCESSIBLE",
+      "heroMode": "svg",
+      "visual": "Modern illuminated architectural entrance with a wide teal glowing ramp and open glass doors.",
+      "text_devanagari": "क्या आपने कभी ऐसी जगह देखी है जहाँ बिना किसी रुकावट के हर कोई आसानी से पहुँच जाए और चीज़ें तुरंत समझ आ जाएँ? अंग्रेज़ी में इसके लिए सटीक शब्द है, ऐक्सेसिबल!",
+      "text_caption": "Jahan har koi bina rukawat aasaani se pahunch sake — uske liye exact word hai: accessible!",
+      "callouts": [
+        { "label": "OPEN ACCESS", "color": "cyan", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCESSIBLE",
+      "heroMode": "svg",
+      "visual": "Three-lane transit entrance showing easy reach, clear signage, and universal entry for accessible (adjective).",
+      "text_devanagari": "ऐक्सेसिबल एक एडजेक्टिव है, और इसका सही उच्चारण है, अक-सेस-अ-बल। इसका मतलब होता है कोई भी जगह, जानकारी या चीज़ जहाँ आसानी से पहुँचा जा सके या जिसे बिना मुश्किल के समझा और इस्तेमाल किया जा सके। हिंदी में कहेंगे, सुलभ या सहज उपलब्ध।",
+      "text_caption": "Accessible ek adjective hai, uk-SES-uh-bul. Meaning: easy to reach, understand, or use — sulabh.",
+      "callouts": [
+        { "label": "(adjective)", "color": "cyan", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əkˈses.ə.bəl/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCESSIBLE",
+      "heroMode": "svg",
+      "visual": "Split glowing blocks ACCESS + ABLE leading across a smooth illuminated entry ramp into an open doorway.",
+      "text_devanagari": "इसे याद रखने की मज़ेदार ट्रिक देखो। ऐक्सेसिबल को दो हिस्सों में तोड़ो, ऐक्सेस प्लस एबल। सोचो एक खुला हुआ दरवाज़ा और चौड़ा रैंप, जहाँ हर इंसान को ऐक्सेस करने की आज़ादी हो यानी वो पूरी तरह एबल हो। बस यही है ऐक्सेसिबल!",
+      "text_caption": "Trick: ACCESS + ABLE! Jahan har insaan aasaani se access kar sake — wahi hai accessible.",
+      "callouts": [
+        { "label": "ACCESS + ABLE", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCESSIBLE",
+      "heroMode": "svg",
+      "visual": "Architectural stone plaque flow: Latin ad- (toward) + cedere (to go) + -ible (able) -> accessible.",
+      "text_devanagari": "इस शब्द की जड़ें लैटिन भाषा से जुड़ी हैं। ऐड का मतलब है की ओर, सीडेरे का मतलब है जाना या पहुँचना, और इबल का मतलब है योग्य। तीनों मिलकर बने ऐक्सेसिबल, यानी जिसकी ओर आसानी से जाया जा सके।",
+      "text_caption": "Latin ad- (toward) + cedere (to go) + -ible (able) milkar bana accessible.",
+      "callouts": [
+        { "label": "ad- = toward", "color": "cyan", "from": [230, 680], "to": [360, 820] },
+        { "label": "cedere = go", "color": "gold", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCESSIBLE",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (reachable, approachable, available, usable) vs Antonyms (unreachable, remote, restricted, exclusive).",
+      "text_caption": "Synonyms: reachable, approachable, available, usable. Antonyms: unreachable, remote, restricted, exclusive.",
+      "text_devanagari": "इसके सिनोनिम्स हैं, रीचेबल, अप्रोचेबल, अवेलेबल, और यूज़ेबल, यानी जो आसानी से मिल जाए। वहीं इसके उल्टे एंटोनिम्स हैं, अनरीचेबल, रिमोट, रिस्ट्रिक्टेड, और एक्सक्लूसिव, यानी दूर या सीमित पहुँच वाली चीज़ें।",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Easy to Reach", "desc": "reachable • approachable • available • usable" },
+        { "badge": "ANTONYMS", "title": "Hard to Reach", "desc": "unreachable • remote • restricted • exclusive" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCESSIBLE",
+      "heroMode": "svg",
+      "visual": "Modern metro station facade with glowing wide ramps, illuminated wayfinding signs, and commuters moving smoothly.",
+      "text_devanagari": "असली वाक्य देखो। द न्यू मेट्रो स्टेशन इज़ फुली ऐक्सेसिबल विद वाइड रैंप्स एंड क्लियर साइन्स। हिंदी में मतलब है, नया मेट्रो स्टेशन चौड़े रैंप्स और साफ़ साइनबोर्ड्स के साथ सबके लिए पूरी तरह सुलभ है।",
+      "text_caption": "The new metro station is fully accessible with wide ramps and clear signs."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCESSIBLE",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 architectural ramp hero enlarged with tight gap above Quick Recap.",
+      "text_devanagari": "चलो एक क्विक रीकैप करते हैं। ऐक्सेसिबल, यानी ऐक्सेस प्लस एबल, मतलब आसानी से पहुँचने या समझने योग्य। अब अपने दिमाग़ में इस शब्द से एक छोटा सा वाक्य खुद बनाइए।",
+      "text_caption": "Quick recap: accessible (adjective) — sulabh, easy to reach. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "accessible (adjective)",
+        "meaning": "easy to reach • sulabh",
+        "mnemonic": "ACCESS + ABLE = open easy entry",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

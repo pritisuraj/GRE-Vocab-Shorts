@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>accessory — Hook</title>
+  <link rel="stylesheet" href="../../templates/v2/base.css" />
+  <link rel="stylesheet" href="./theme.css" />
+</head>
+<body>
+  <div class="stage" data-scene="1" data-duration="14.68" data-hero-mode="svg">
+    <div class="sky"></div>
+    <div class="starfield"></div>
+    <div class="ambient-halo"></div>
+    <div class="vignette"></div>
+
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCESSORY</span>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="hero-camera">
+        <svg id="accessory-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
+          
+      <defs>
+        <radialGradient id="acsAura" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#F472B6" stop-opacity="0.34" /><stop offset="100%" stop-color="#160D17" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="acsGold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#FEF08A" /><stop offset="100%" stop-color="#D97706" />
+        </linearGradient>
+      </defs>
+      <ellipse id="hero-aura" cx="510" cy="480" rx="390" ry="300" fill="url(#acsAura)" />
+      <!-- Velvet pedestal -->
+      <rect x="250" y="610" width="520" height="110" rx="28" fill="#2B182D" stroke="#FDE68A" stroke-width="4" />
+      <rect x="230" y="592" width="560" height="28" rx="14" fill="url(#acsGold)" />
+      <!-- Main watch display -->
+      <g id="hero-main">
+        <rect x="466" y="190" width="88" height="340" rx="30" fill="#701A75" stroke="#F472B6" stroke-width="4" />
+        <circle cx="510" cy="360" r="102" fill="#160D17" stroke="url(#acsGold)" stroke-width="14" />
+        <circle cx="510" cy="360" r="78" fill="#2B182D" />
+        <line x1="510" y1="360" x2="510" y2="306" stroke="#FEF08A" stroke-width="8" stroke-linecap="round" />
+        <line x1="510" y1="360" x2="554" y2="378" stroke="#F472B6" stroke-width="7" stroke-linecap="round" />
+        <circle cx="510" cy="360" r="9" fill="#FEF08A" />
+      </g>
+      <!-- Floating sunglasses & leather belt buckle -->
+      <g id="hero-float">
+        <rect x="136" y="256" width="124" height="72" rx="36" fill="#160D17" stroke="#F472B6" stroke-width="7" />
+        <rect x="268" y="256" width="124" height="72" rx="36" fill="#160D17" stroke="#F472B6" stroke-width="7" />
+        <line x1="256" y1="286" x2="272" y2="286" stroke="#FDE68A" stroke-width="7" />
+        <!-- Gemstone pendant -->
+        <polygon points="780,220 848,290 780,380 712,290" fill="#F472B6" stroke="#FEF08A" stroke-width="5" />
+        <polygon points="780,248 820,290 780,342 740,290" fill="#FFF7ED" opacity="0.32" />
+      </g>
+      <text x="510" y="680" text-anchor="middle" style="fill:#FDE68A;font-size:32px" font-weight="900" letter-spacing="4">CLASSIC ADD-ON</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="callout-layer">
+      <div id="co-hook" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 680px; white-space: nowrap;">
+        EXTRA ADD-ON
+      </div>
+    </div>
+
+    <div class="caption-zone">
+      <div class="caption-v2" data-caption="Main cheez ko khaas banane wala extra saaman — English word hai: accessory!"></div>
+    </div>
+  </div>
+
+  <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../../templates/v2/motion.js"></script>
+  <script>
+    window.registerScene("accessory-scene-01", 14.68, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#accessory-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
+      tl.from("#co-hook", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
+      ctx.ambient.float(tl, "#hero-float", dur, -18, 2.2, 0.5);
+      ctx.ambient.pulse(tl, "#hero-aura", dur, 1.12, 2.8, "510px 460px");
+      const d1 = document.querySelector("#accessory-hero-svg [stroke-dasharray]");
+      if (d1) ctx.ambient.strokeDash(tl, d1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
+  </script>
+</body>
+</html>

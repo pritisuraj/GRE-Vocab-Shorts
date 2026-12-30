@@ -1,0 +1,131 @@
+{
+  "topic": "accrue",
+  "letter": "A",
+  "title": "Accrue",
+  "topicPill": "• VOCAB POWER • ACCRUE",
+  "eyebrow": "• VOCAB POWER •",
+  "partOfSpeech": "Verb",
+  "pronunciation": "/əˈkruː/",
+  "meaning": "To gradually collect, accumulate, or grow over time, especially money or benefits.",
+  "meaningHindi": "Samay ke saath jama hona ya badhte jaana",
+  "etymology": "Latin ad- (to) + crescere (to grow) -> French accroître",
+  "mnemonic": "A + CREW = money or benefits growing together like a growing crew",
+  "synonyms": ["accumulate", "collect", "amass", "gather"],
+  "antonyms": ["spend", "lose", "shrink", "dwindle"],
+  "exampleSentence": "Savings placed in a fixed deposit steadily accrue interest every single month.",
+  "exampleHindi": "Fixed deposit mein rakhi bachat par har mahine lagataar byaaj jama hokar badhta hai.",
+  "theme": "dark",
+  "palette": {
+    "ground": "#091812",
+    "groundInner": "#112E22",
+    "surface": "#194030",
+    "border": "rgba(16, 185, 129, 0.4)",
+    "grid": "rgba(250, 204, 21, 0.08)",
+    "ink": "#ECFDF5",
+    "muted": "#A2D4BC",
+    "accent": "#10B981",
+    "accent2": "#FACC15",
+    "active": "#FACC15",
+    "gold": "#FACC15",
+    "glow": "#10B981"
+  },
+  "audioPath": "vocab/A/sound/accrue.wav",
+  "syncPath": "vocab/A/sound/accrue.sync.json",
+  "scenes": [
+    {
+      "index": 1,
+      "id": "hook",
+      "name": "Hook",
+      "topicPill": "• VOCAB POWER • ACCRUE",
+      "heroMode": "svg",
+      "visual": "Botanical glass vault greenhouse showing a glowing emerald coin-leaf sprout growing taller alongside rising golden stacked coins.",
+      "text_devanagari": "बैंक खाते में रखे पैसों पर जब हर महीने चुपचाप थोड़ा-थोड़ा ब्याज जुड़कर बड़ी रक़म बन जाता है, तो इस लगातार बढ़ने को अंग्रेज़ी में कहते हैं, अक्रू!",
+      "text_caption": "Samay ke saath byaaj ya faayde ka dheere-dheere jama hona — word hai: accrue!",
+      "callouts": [
+        { "label": "STEADY GROWTH", "color": "mint", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "definition",
+      "name": "Word & Meaning",
+      "topicPill": "• VOCAB POWER • ACCRUE",
+      "heroMode": "svg",
+      "visual": "Smooth upward interest curve chart with golden coins ticking up beside a monthly calendar icon for accrue (verb).",
+      "text_devanagari": "अक्रू एक वर्ब है, उच्चारण है, अ-क्रू। इसका मतलब है समय के साथ धीरे-धीरे जमा होना, इकट्ठा होना या बढ़ते जाना — ख़ास तौर पर पैसा, ब्याज या फ़ायदे। हिंदी में कहेंगे, संचित होना या जुड़ते जाना।",
+      "text_caption": "Accrue ek verb hai, uh-KROO. Meaning: accumulate gradually over time — jama hona.",
+      "callouts": [
+        { "label": "(verb)", "color": "mint", "from": [220, 620], "to": [360, 730] },
+        { "label": "/əˈkruː/", "color": "gold", "from": [850, 620], "to": [700, 730] }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "mnemonic",
+      "name": "Mnemonic",
+      "topicPill": "• VOCAB POWER • ACCRUE",
+      "heroMode": "svg",
+      "visual": "Chunks A + CREW showing small glowing golden coin characters marching in line to stack a towering vault pile.",
+      "text_devanagari": "इसकी आसान ट्रिक देखो। अक्रू सुनने में लगता है, अ क्रू, यानी लोगों की टीम। जैसे एक-एक करके लोग जुड़ते हैं तो बड़ा क्रू बन जाता है, वैसे ही रुपये और फ़ायदे जुड़ते जाना ही अक्रू है।",
+      "text_caption": "Trick: A + CREW! Jaise ek-ek member judkar crew bada hota hai, waise hi interest = accrue.",
+      "callouts": [
+        { "label": "PILE UP SLOWLY", "color": "gold", "from": [540, 1080], "to": [540, 960] }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "etymology",
+      "name": "Etymology",
+      "topicPill": "• VOCAB POWER • ACCRUE",
+      "heroMode": "svg",
+      "visual": "Vault brass root diagram: Latin ad- (to) + crescere (to grow) -> French accroître -> accrue.",
+      "text_devanagari": "इसकी जड़ें वही लैटिन परिवार हैं। ऐड यानी की ओर, और क्रेसेरे यानी बढ़ना। इसी से फ्रेंच शब्द और फिर अंग्रेज़ी शब्द बना अक्रू, मतलब जुड़-जुड़कर बड़ा होना।",
+      "text_caption": "Latin ad- (to) + crescere (to grow) → French accroître → accrue.",
+      "callouts": [
+        { "label": "ad- = to", "color": "mint", "from": [230, 680], "to": [360, 820] },
+        { "label": "crescere = grow", "color": "gold", "from": [840, 680], "to": [720, 820] }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "syn-ant",
+      "name": "Synonyms & Antonyms",
+      "topicPill": "• VOCAB POWER • ACCRUE",
+      "heroMode": "svg",
+      "visual": "Open dual-column comparison: Synonyms (accumulate, collect, amass, gather) vs Antonyms (spend, lose, shrink, dwindle).",
+      "text_devanagari": "इसके सिनोनिम्स हैं, एक्यूमुलेट, कलेक्ट, अमास, और गैदर, जो जमा करने और बढ़ने का भाव देते हैं। वहीं इसके उल्टे एंटोनिम्स हैं, स्पेंड, लूज़, श्रिंक, और ड्विंडल, यानी ख़र्च होना या घट जाना।",
+      "text_caption": "Synonyms: accumulate, collect, amass, gather. Antonyms: spend, lose, shrink, dwindle.",
+      "compareCards": [
+        { "badge": "SYNONYMS", "title": "Accumulate", "desc": "accumulate • collect • amass • gather" },
+        { "badge": "ANTONYMS", "title": "Spend / Shrink", "desc": "spend • lose • shrink • dwindle" }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "example",
+      "name": "Example Sentence",
+      "topicPill": "• VOCAB POWER • ACCRUE",
+      "heroMode": "svg",
+      "visual": "Modern glass savings vault with rotating brass gear dial and rising emerald bar columns topped with golden coins.",
+      "text_devanagari": "असली वाक्य देखो। सेविंग्स प्लेस्ड इन अ फ़िक्स्ड डिपॉज़िट स्टेडिली अक्रू इंटरेस्ट एवरी सिंगल मंथ। हिंदी मतलब है, फ़िक्स्ड डिपॉज़िट में रखी बचत पर हर महीने लगातार ब्याज जमा होकर बढ़ता है।",
+      "text_caption": "Savings placed in a fixed deposit steadily accrue interest every single month."
+    },
+    {
+      "index": 7,
+      "id": "recap",
+      "name": "Quick Recap / Self-Check",
+      "topicPill": "• VOCAB POWER • ACCRUE",
+      "heroMode": "svg",
+      "visual": "Reuse Scene 1 botanical coin vault hero enlarged above Quick Recap.",
+      "text_devanagari": "चलो क्विक रीकैप करते हैं। अक्रू, याद रखो अ क्रू की तरह बढ़ना, मतलब समय के साथ जमा होना। अब अपने दिमाग़ में इसका एक वाक्य बनाइए।",
+      "text_caption": "Quick recap: accrue (verb) — dheere-dheere jama hona. Ab dimaag mein ek sentence banao.",
+      "recapCard": {
+        "heading": "QUICK RECAP",
+        "word": "accrue (verb)",
+        "meaning": "accumulate • jama hona",
+        "mnemonic": "A + CREW = steady growth over time",
+        "prompt": "Ab apne dimaag mein iska ek sentence banao"
+      }
+    }
+  ]
+}

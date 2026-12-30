@@ -8,48 +8,55 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="11.880" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="11.88" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#4ADE80" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#FDE047" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABSOLVE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABSOLVE</span>
       </div>
     </div>
 
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="absolve-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#4ADE80" stop-opacity="0.34"/><stop offset="100%" stop-color="#0A140F" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
-    <g id="hero-float">
-      <path d="M440 130 L610 198 L586 382 Q552 486 440 540 Q328 486 294 382 L270 198 Z" fill="#1C382B" stroke="#4ADE80" stroke-width="8"/>
-      <path d="M368 334 L420 388 L522 276" stroke="#34D399" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-      <path d="M180 280 C130 280 130 370 190 370 L236 370" stroke="#FACC15" stroke-width="12" stroke-linecap="round" fill="none" stroke-dasharray="28 18"/>
-      <path d="M700 280 C750 280 750 370 690 370 L644 370" stroke="#FACC15" stroke-width="12" stroke-linecap="round" fill="none" stroke-dasharray="28 18"/>
-    </g>
-          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
-          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+            <radialGradient id="s1Aura" cx="50%" cy="48%" r="48%">
+              <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#0A140F" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse id="s1-aura" cx="510" cy="480" rx="410" ry="340" fill="url(#s1Aura)" />
+          <g id="s1-art">
+      <g id="shield-hero">
+        <path d="M510 150 L746 244 L710 510 Q662 676 510 760 Q358 676 310 510 L274 244 Z" fill="#183326" stroke="#4ADE80" stroke-width="10"/>
+        <path d="M510 198 L698 272 L670 492 Q630 628 510 700 Q390 628 350 492 L322 272 Z" fill="#11261C" stroke="#FACC15" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="10 10"/>
+        <path d="M402 456 L478 536 L628 370" stroke="#34D399" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+      <!-- Snapped golden chain halves -->
+      <g id="chain-l" stroke="#FACC15" stroke-width="18" fill="none" stroke-linecap="round">
+        <rect x="86" y="422" width="126" height="68" rx="34"/>
+        <path d="M214 456 L264 428"/>
+      </g>
+      <g id="chain-r" stroke="#FACC15" stroke-width="18" fill="none" stroke-linecap="round">
+        <rect x="808" y="422" width="126" height="68" rx="34"/>
+        <path d="M806 456 L756 428"/>
+      </g></g>
         </svg>
-        <div id="co-main" class="callout-pill mint" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          FREED FROM BLAME
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="callout-layer">
+      <div id="co-drops" class="callout-pill mint" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 780px; white-space: nowrap;">
+        ✓ FREED FROM ALL BLAME
+      </div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Kisi ko aarop, dosh ya zimmedari se azaad kar dena — word hai: absolve!"></div>
     </div>
   </div>
@@ -57,14 +64,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("absolve-scene-01", 11.880, function (tl, ctx) {
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
-      ctx.ambient.pulse(tl, "#hero-aura", 11.880, 1.09, 3.0);
-      ctx.ambient.float(tl, "#hero-float", 11.880, -8, 3.4);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 11.880, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("absolve-scene-01", 11.88, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#absolve-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.06);
+      tl.from("#co-drops", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#s1-art", dur, -16, 2.8);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.6, "510px 480px");
+      const dash1 = document.querySelector("#absolve-hero-svg [stroke-dasharray]");
+      if (dash1) ctx.ambient.strokeDash(tl, dash1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

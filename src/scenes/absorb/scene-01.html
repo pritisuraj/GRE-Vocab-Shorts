@@ -8,57 +8,62 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="12.160" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="12.16" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#38BDF8" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#34D399" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABSORB</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABSORB</span>
       </div>
     </div>
 
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="absorb-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/><stop offset="100%" stop-color="#07111F" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
-    <g id="hero-float">
-      <rect x="280" y="210" width="320" height="250" rx="58" fill="#173152" stroke="#38BDF8" stroke-width="7"/>
-      <circle cx="360" cy="292" r="22" fill="#10243D" stroke="#34D399" stroke-width="3"/>
-      <circle cx="470" cy="278" r="28" fill="#10243D" stroke="#38BDF8" stroke-width="3"/>
-      <circle cx="534" cy="368" r="20" fill="#10243D" stroke="#34D399" stroke-width="3"/>
-      <circle cx="394" cy="388" r="26" fill="#10243D" stroke="#38BDF8" stroke-width="3"/>
-      <circle cx="442" cy="340" r="14" fill="#38BDF8" opacity="0.6"/>
-      <g fill="#38BDF8">
-        <path d="M170 260 Q192 230 214 260 Q214 282 192 282 Q170 282 170 260 Z"/>
-        <path d="M674 238 Q694 210 714 238 Q714 258 694 258 Q674 258 674 238 Z"/>
-        <path d="M210 430 Q226 408 242 430 Q242 446 226 446 Q210 446 210 430 Z"/>
-        <path d="M652 406 Q668 384 684 406 Q684 422 668 422 Q652 422 652 406 Z"/>
+            <radialGradient id="s1Aura" cx="50%" cy="48%" r="48%">
+              <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#07111F" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse id="s1-aura" cx="510" cy="480" rx="410" ry="340" fill="url(#s1Aura)" />
+          <g id="s1-art">
+      <defs>
+        <linearGradient id="spongeG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#0369A1"/></linearGradient>
+      </defs>
+      <g id="hero-sponge">
+        <rect x="270" y="290" width="480" height="360" rx="84" fill="#0C2A4A" transform="translate(0,20)"/>
+        <rect x="270" y="290" width="480" height="360" rx="84" fill="url(#spongeG)" stroke="#BAE6FD" stroke-width="7"/>
+        <circle cx="384" cy="404" r="38" fill="#0B223D" stroke="#7DD3FC" stroke-width="4"/>
+        <circle cx="534" cy="382" r="46" fill="#0B223D" stroke="#7DD3FC" stroke-width="4"/>
+        <circle cx="628" cy="516" r="34" fill="#0B223D" stroke="#7DD3FC" stroke-width="4"/>
+        <circle cx="430" cy="542" r="44" fill="#0B223D" stroke="#7DD3FC" stroke-width="4"/>
+        <circle cx="520" cy="492" r="22" fill="#34D399" opacity="0.75"/>
       </g>
-      <path d="M234 276 L272 296 M646 254 L608 278" stroke="#FACC15" stroke-width="5" stroke-dasharray="6 6" stroke-linecap="round"/>
-    </g>
-          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
-          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+      <!-- Incoming liquid droplets -->
+      <g id="drops-in" fill="#FACC15">
+        <path d="M126 360 Q158 310 190 360 Q190 398 158 398 Q126 398 126 360 Z" fill="#38BDF8"/>
+        <path d="M830 330 Q862 280 894 330 Q894 368 862 368 Q830 368 830 330 Z" fill="#34D399"/>
+        <path d="M478 138 Q510 90 542 138 Q542 174 510 174 Q478 174 478 138 Z" fill="#38BDF8"/>
+        <path d="M168 620 Q194 584 220 620 Q220 648 194 648 Q168 648 168 620 Z" fill="#34D399"/>
+        <path d="M794 610 Q820 574 846 610 Q846 638 820 638 Q794 638 794 610 Z" fill="#38BDF8"/>
+      </g>
+      <path id="in-arrows" d="M210 384 L264 416 M810 356 L756 398 M510 190 L510 278" stroke="#FACC15" stroke-width="9" stroke-dasharray="12 10" stroke-linecap="round"/></g>
         </svg>
-        <div id="co-main" class="callout-pill cyan" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          SOAK IT IN
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="callout-layer">
+      <div id="co-drops" class="callout-pill cyan" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 780px; white-space: nowrap;">
+        ◉ SOAK IT ALL IN
+      </div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Paani, roshni ya nayi jaankari ko andar sokh lena — word hai: absorb!"></div>
     </div>
   </div>
@@ -66,14 +71,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("absorb-scene-01", 12.160, function (tl, ctx) {
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
-      ctx.ambient.pulse(tl, "#hero-aura", 12.160, 1.09, 3.0);
-      ctx.ambient.float(tl, "#hero-float", 12.160, -8, 3.4);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 12.160, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("absorb-scene-01", 12.16, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#absorb-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.06);
+      tl.from("#co-drops", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#s1-art", dur, -16, 2.8);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.6, "510px 480px");
+      const dash1 = document.querySelector("#absorb-hero-svg [stroke-dasharray]");
+      if (dash1) ctx.ambient.strokeDash(tl, dash1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

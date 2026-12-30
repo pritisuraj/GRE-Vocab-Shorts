@@ -3,47 +3,73 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>abrogate — Quick Recap / Self-Check</title>
+  <title>abrogate — Quick Recap</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="7" data-duration="11.250" data-hero-mode="svg">
+  <div class="stage" data-scene="7" data-duration="11.25" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#F43F5E" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#FB923C" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABROGATE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABROGATE</span>
       </div>
     </div>
 
-    <div class="hero-stage">
-      <div class="recap-card" id="recap-card">
-        <div class="recap-badge">✓ QUICK RECAP</div>
-        <div class="recap-word">abrogate <span>(v.)</span></div>
-        <div id="rc-meaning" class="recap-row">
-          <div class="recap-row-label">MEANING</div>
-          <div class="recap-row-value">kanoon ya samjhauta radd karna</div>
-        </div>
-        <div id="rc-hook" class="recap-row" style="border-color: #F43F5E77;">
-          <div class="recap-row-label" style="color:#F43F5E;">MEMORY HOOK</div>
-          <div class="recap-row-value">AB-RO-GATE = stop and cancel an old law</div>
-        </div>
+    <div class="recap-stage">
+      <div class="recap-hero">
+        <svg id="abrogate-recap-svg" class="hero-svg" viewBox="70 80 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
+          <g id="s7-art">
+      <defs>
+        <linearGradient id="scrollBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3F212B"/><stop offset="100%" stop-color="#1D0E14"/></linearGradient>
+        <linearGradient id="waxSeal" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FB7185"/><stop offset="100%" stop-color="#9F1239"/></linearGradient>
+      </defs>
+      <!-- Parliament columns backdrop -->
+      <g opacity="0.28" fill="#4C2230">
+        <rect x="130" y="130" width="52" height="620" rx="14"/>
+        <rect x="838" y="130" width="52" height="620" rx="14"/>
+        <polygon points="90,150 510,60 930,150"/>
+      </g>
+      <!-- Official Law Scroll -->
+      <g id="hero-scroll">
+        <rect x="256" y="198" width="508" height="530" rx="34" fill="url(#scrollBg)" stroke="#FACC15" stroke-width="5"/>
+        <rect x="224" y="176" width="572" height="54" rx="27" fill="#522634" stroke="#FACC15" stroke-width="4.5"/>
+        <rect x="224" y="698" width="572" height="54" rx="27" fill="#522634" stroke="#FACC15" stroke-width="4.5"/>
+        <text x="510" y="302" text-anchor="middle" style="font-size:38px;fill:#FACC15" font-size="38" font-weight="900" letter-spacing="5">OLD TREATY</text>
+        <rect x="326" y="346" width="368" height="16" rx="8" fill="#FFF1F2" opacity="0.48"/>
+        <rect x="326" y="392" width="318" height="16" rx="8" fill="#FFF1F2" opacity="0.38"/>
+        <rect x="326" y="438" width="346" height="16" rx="8" fill="#FFF1F2" opacity="0.34"/>
+        <rect x="326" y="484" width="286" height="16" rx="8" fill="#FFF1F2" opacity="0.3"/>
+        <rect x="326" y="530" width="330" height="16" rx="8" fill="#FFF1F2" opacity="0.26"/>
+      </g>
+      <!-- Bold Crimson Repeal Seal & X Stamp -->
+      <g id="repeal-stamp">
+        <circle cx="510" cy="468" r="144" fill="url(#waxSeal)" fill-opacity="0.28" stroke="#F43F5E" stroke-width="11"/>
+        <path d="M430 388 L590 548 M590 388 L430 548" stroke="#F43F5E" stroke-width="26" stroke-linecap="round"/>
+      </g>
+      <!-- Floating broken wax shards -->
+      <g id="wax-shards" fill="#FB923C">
+        <polygon points="184,420 220,398 212,442"/>
+        <polygon points="814,380 854,404 812,430"/>
+        <polygon points="790,564 824,548 818,588"/>
+      </g></g>
+        </svg>
+      </div>
+
+      <div class="recap-zone">
+        <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
+        <div id="rc-mean" class="recap-line"><strong>abrogate (verb)</strong> — kanoon ya samjhauta radd karna</div>
+        <div id="rc-hook" class="recap-line" style="color:#FEF08A;">AB-RO-GATE = stop and cancel an old law</div>
         <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Quick recap: abrogate — kanoon ya samjhauta radd karna. Ab apne dimaag mein iska ek sentence banao."></div>
     </div>
   </div>
@@ -51,14 +77,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abrogate-scene-07", 11.250, function (tl, ctx) {
-      tl.from("#recap-card", { scale: 0.9, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
-      tl.from("#rc-meaning", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
-      tl.from("#rc-hook", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 1.0);
-      tl.from("#rc-prompt", { scale: 0.85, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.5);
-      ctx.ambient.pulse(tl, "#rc-prompt", 11.250, 1.035, 2.8);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 11.250, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("abrogate-scene-07", 11.25, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#abrogate-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
+      tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+      tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#s7-art", dur, -14, 2.8);
+      ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

@@ -3,47 +3,57 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>absolute — Quick Recap / Self-Check</title>
+  <title>absolute — Quick Recap</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="7" data-duration="10.160" data-hero-mode="svg">
+  <div class="stage" data-scene="7" data-duration="10.16" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#A855F7" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABSOLUTE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABSOLUTE</span>
       </div>
     </div>
 
-    <div class="hero-stage">
-      <div class="recap-card" id="recap-card">
-        <div class="recap-badge">✓ QUICK RECAP</div>
-        <div class="recap-word">absolute <span>(adj.)</span></div>
-        <div id="rc-meaning" class="recap-row">
-          <div class="recap-row-label">MEANING</div>
-          <div class="recap-row-value">poorna • bina kisi shart ya seema ke</div>
-        </div>
-        <div id="rc-hook" class="recap-row" style="border-color: #A855F777;">
-          <div class="recap-row-label" style="color:#A855F7;">MEMORY HOOK</div>
-          <div class="recap-row-value">100% pure &amp; unrestricted (like SALUTE)</div>
-        </div>
+    <div class="recap-stage">
+      <div class="recap-hero">
+        <svg id="absolute-recap-svg" class="hero-svg" viewBox="70 80 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
+          <g id="s7-art">
+      <defs>
+        <linearGradient id="ringAbs" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#A855F7"/><stop offset="100%" stop-color="#38BDF8"/></linearGradient>
+      </defs>
+      <g id="abs-dial">
+        <circle cx="510" cy="480" r="290" fill="#1C1333" stroke="#A855F7" stroke-width="10"/>
+        <circle id="abs-arc" cx="510" cy="480" r="244" fill="none" stroke="url(#ringAbs)" stroke-width="42"/>
+        <circle id="abs-dash" cx="510" cy="480" r="196" fill="none" stroke="#FACC15" stroke-width="6" stroke-dasharray="16 14"/>
+        <text x="510" y="502" text-anchor="middle" style="font-size:128px;fill:#FAF5FF" font-size="128" font-weight="900">100%</text>
+        <text x="510" y="576" text-anchor="middle" style="font-size:34px;fill:#FACC15" font-size="34" font-weight="900" letter-spacing="5">ZERO LIMITS</text>
+      </g>
+      <!-- Corner precision nodes -->
+      <g id="abs-nodes">
+        <circle cx="510" cy="146" r="18" fill="#FACC15"/>
+        <circle cx="844" cy="480" r="18" fill="#38BDF8"/>
+        <circle cx="510" cy="814" r="18" fill="#34D399"/>
+        <circle cx="176" cy="480" r="18" fill="#A855F7"/>
+      </g></g>
+        </svg>
+      </div>
+
+      <div class="recap-zone">
+        <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
+        <div id="rc-mean" class="recap-line"><strong>absolute (adjective)</strong> — poorna • bina kisi shart ya seema ke</div>
+        <div id="rc-hook" class="recap-line" style="color:#FEF08A;">100% pure &amp; unrestricted (like SALUTE)</div>
         <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Quick recap: absolute — poorna aur nishchit (100%). Ab apne dimaag mein iska ek sentence banao."></div>
     </div>
   </div>
@@ -51,14 +61,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("absolute-scene-07", 10.160, function (tl, ctx) {
-      tl.from("#recap-card", { scale: 0.9, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
-      tl.from("#rc-meaning", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
-      tl.from("#rc-hook", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 1.0);
-      tl.from("#rc-prompt", { scale: 0.85, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.5);
-      ctx.ambient.pulse(tl, "#rc-prompt", 10.160, 1.035, 2.8);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 10.160, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("absolute-scene-07", 10.16, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#absolute-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
+      tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+      tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#s7-art", dur, -14, 2.8);
+      ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

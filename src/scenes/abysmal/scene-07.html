@@ -3,47 +3,52 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>abysmal — Quick Recap / Self-Check</title>
+  <title>abysmal — Quick Recap</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="7" data-duration="12.780" data-hero-mode="svg">
+  <div class="stage" data-scene="7" data-duration="12.78" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#64748B" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABYSMAL</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABYSMAL</span>
       </div>
     </div>
 
-    <div class="hero-stage">
-      <div class="recap-card" id="recap-card">
-        <div class="recap-badge">✓ QUICK RECAP</div>
-        <div class="recap-word">abysmal <span>(adj.)</span></div>
-        <div id="rc-meaning" class="recap-row">
-          <div class="recap-row-label">MEANING</div>
-          <div class="recap-row-value">behad kharab • athah gehra</div>
-        </div>
-        <div id="rc-hook" class="recap-row" style="border-color: #64748B77;">
-          <div class="recap-row-label" style="color:#64748B;">MEMORY HOOK</div>
-          <div class="recap-row-value">ABYSS + MAL = dropped into a deep pit</div>
-        </div>
+    <div class="recap-stage">
+      <div class="recap-hero">
+        <svg id="abysmal-recap-svg" class="hero-svg" viewBox="70 80 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
+          <g id="s7-art">
+      <g id="chart-hero">
+        <rect x="130" y="190" width="760" height="560" rx="40" fill="#111724" stroke="#64748B" stroke-width="6"/>
+        <g stroke="#334155" stroke-width="3" stroke-dasharray="10 10">
+          <line x1="190" y1="330" x2="830" y2="330"/>
+          <line x1="190" y1="470" x2="830" y2="470"/>
+          <line x1="190" y1="610" x2="830" y2="610"/>
+        </g>
+        <polyline id="plunge-line" points="210,276 340,320 460,440 590,566 746,690" fill="none" stroke="#38BDF8" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+        <polygon id="plunge-tip" points="768,708 692,698 746,632" fill="#FACC15"/>
+        <circle cx="210" cy="276" r="18" fill="#F8FAFC"/>
+        <text x="690" y="294" text-anchor="middle" style="font-size:68px;fill:#FACC15" font-size="68" font-weight="900">-99%</text>
+      </g></g>
+        </svg>
+      </div>
+
+      <div class="recap-zone">
+        <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
+        <div id="rc-mean" class="recap-line"><strong>abysmal (adjective)</strong> — behad kharab • athah gehra</div>
+        <div id="rc-hook" class="recap-line" style="color:#FEF08A;">ABYSS + MAL = dropped into a deep pit</div>
         <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Quick recap: abysmal — behad kharab ya athah gehra. Ab apne dimaag mein iska ek sentence banao."></div>
     </div>
   </div>
@@ -51,14 +56,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abysmal-scene-07", 12.780, function (tl, ctx) {
-      tl.from("#recap-card", { scale: 0.9, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
-      tl.from("#rc-meaning", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
-      tl.from("#rc-hook", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 1.0);
-      tl.from("#rc-prompt", { scale: 0.85, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.5);
-      ctx.ambient.pulse(tl, "#rc-prompt", 12.780, 1.035, 2.8);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 12.780, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("abysmal-scene-07", 12.78, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#abysmal-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
+      tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+      tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#s7-art", dur, -14, 2.8);
+      ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

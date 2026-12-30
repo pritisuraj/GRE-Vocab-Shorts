@@ -3,50 +3,49 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>accelerate — Example Sentence</title>
+  <title>accelerate — Real-World Example</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="6" data-duration="17.430" data-hero-mode="svg">
+  <div class="stage" data-scene="6" data-duration="17.43" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#F43F5E" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ACCELERATE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCELERATE</span>
       </div>
     </div>
 
-    <div class="hero-stage" style="align-items: flex-start; padding-top: 70px;">
-      <div class="sentence-card" id="sent-card">
-        <div class="sentence-eyebrow">• IN A REAL SENTENCE •</div>
-        <div class="sentence-en">“Better digital tools helped the small studio <span id="glow-target" class="glow-word">accelerate</span> its animation projects.”</div>
-        <div class="sentence-divider"></div>
-        <div class="sentence-hi">Behtar digital tools ne chhote studio ko apne animation projects ki gati badhane mein madad ki.</div>
+    <div class="example-text-zone">
+      <div class="example-eyebrow">EXAMPLE SENTENCE</div>
+      <div class="example-sentence">
+        “Better digital tools helped the small studio <span id="glow-target" class="example-highlight">accelerate</span> its animation projects.”
+      </div>
+      <div class="example-hi">
+        Behtar digital tools ne chhote studio ko apne animation projects ki gati badhane mein madad ki.
       </div>
     </div>
-    <svg class="leader-layer" id="loupe-svg" viewBox="0 0 1080 1920" fill="none"></svg>
-    <div class="loupe-wrap" id="loupe-wrap" style="right: 78px; bottom: 370px;">
-      <div class="loupe-circle" style="width: 268px; height: 268px; background: radial-gradient(circle at 50% 45%, #33291A 0%, #120F0A 88%);">
-        <svg viewBox="0 0 268 268" width="268" height="268" fill="none">
-          <text x="134" y="122" text-anchor="middle" fill="#FFFBEB" font-size="34" font-weight="900">accelerate</text>
-          <text x="134" y="168" text-anchor="middle" fill="#FACC15" font-size="22" font-weight="800">V.</text>
+
+    <div class="hero-stage" style="top: 868px; height: 700px;">
+      <div class="hero-camera">
+        <svg class="hero-svg" viewBox="0 0 1020 640" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:1020px;height:640px;">
+          <g id="s6-art">
+      <!-- Animation timeline speeding forward with digital tools -->
+      <rect x="116" y="160" width="788" height="290" rx="34" fill="#261F14" stroke="#F59E0B" stroke-width="5"/>
+      <rect x="180" y="256" width="660" height="34" rx="17" fill="#120F0A"/>
+      <rect id="s6-prog" x="180" y="256" width="520" height="34" rx="17" fill="#FACC15"/>
+      <text x="510" y="388" text-anchor="middle" style="font-size:44px;fill:#FEF08A" font-size="44" font-weight="900" letter-spacing="4">2× FASTER DELIVERY</text>
+      <text x="510" y="576" text-anchor="middle" style="font-size:32px;fill:#FDE68A" font-size="32" font-weight="900" letter-spacing="4">TOOLS ACCELERATE STUDIO PROJECTS</text></g>
         </svg>
       </div>
-      <div class="loupe-label">zoom karke dekho</div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Better digital tools helped the small studio accelerate its animation projects."></div>
     </div>
   </div>
@@ -54,15 +53,16 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("accelerate-scene-06", 17.430, function (tl, ctx) {
-      tl.from("#sent-card", { y: 30, opacity: 0, duration: 0.55, ease: "power2.out" }, 0.15);
-      tl.from("#glow-target", { scale: 0.85, duration: 0.45, ease: "back.out(2)" }, 0.85);
-      tl.from("#loupe-wrap", { scale: 0.5, opacity: 0, duration: 0.55, ease: "back.out(1.6)" }, 1.25);
-      window.renderLoupeConnector(document.getElementById("loupe-svg"), 560, 580, 810, 1290, tl, 1.35);
-      ctx.ambient.pulse(tl, "#glow-target", 17.430, 1.05, 2.6);
-      ctx.ambient.float(tl, "#loupe-wrap", 17.430, -8, 3.2);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 17.430, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("accelerate-scene-06", 17.43, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".example-text-zone", { y: -22, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.1);
+      tl.from("#s6-art", { y: 40, opacity: 0, duration: 0.65, ease: "back.out(1.4)" }, 0.35);
+      ctx.ambient.pulse(tl, "#glow-target", dur, 1.06, 2.2);
+      ctx.ambient.float(tl, "#s6-art", dur, -10, 2.8);
+      const dash6 = document.querySelector("#s6-art [stroke-dasharray]");
+      if (dash6) ctx.ambient.strokeDash(tl, dash6, dur, -36 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

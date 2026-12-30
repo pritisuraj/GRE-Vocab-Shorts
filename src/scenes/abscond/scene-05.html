@@ -8,49 +8,60 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="5" data-duration="21.000" data-hero-mode="svg">
+  <div class="stage" data-scene="5" data-duration="21.00" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#2DD4BF" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#FBBF24" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABSCOND</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABSCOND</span>
       </div>
     </div>
+
+    <div class="realm-divider"></div>
 
     <div class="compare-grid">
-      <div class="compare-card syn-card" id="syn-card">
-        <div class="compare-badge">SYNONYMS</div>
-        <div class="compare-title">Flee / Escape</div>
-        <div class="word-chip-list">
-          <div class="word-chip syn-chip">flee</div>
-          <div class="word-chip syn-chip">escape</div>
-          <div class="word-chip syn-chip">bolt</div>
-          <div class="word-chip syn-chip">decamp</div>
+      <div id="syn-col" class="compare-col left">
+        <span class="compare-badge">SYNONYMS ≈</span>
+        <div class="compare-media" style="width:210px;height:210px;">
+          <svg viewBox="0 0 210 210" width="210" height="210" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle id="syn-ring" cx="105" cy="105" r="84" stroke="#2DD4BF" stroke-width="5" stroke-dasharray="16 12" />
+            <circle cx="105" cy="105" r="64" fill="#183636" stroke="#2DD4BF" stroke-width="3" />
+            <path id="syn-arrow" d="M66 105 L100 138 L148 76" stroke="#34D399" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="compare-title" style="color:#F0FDFA;">Flee</div>
+        <div class="open-word-list">
+          <div class="open-word-item">flee</div>
+          <div class="open-word-item">escape</div>
+          <div class="open-word-item">bolt</div>
+          <div class="open-word-item">decamp</div>
         </div>
       </div>
-      <div class="compare-card ant-card" id="ant-card">
-        <div class="compare-badge">ANTONYMS</div>
-        <div class="compare-title">Stay / Surrender</div>
-        <div class="word-chip-list">
-          <div class="word-chip ant-chip">stay</div>
-          <div class="word-chip ant-chip">remain</div>
-          <div class="word-chip ant-chip">surrender</div>
-          <div class="word-chip ant-chip">appear</div>
+
+      <div id="ant-col" class="compare-col right">
+        <span class="compare-badge">ANTONYMS ≠</span>
+        <div class="compare-media" style="width:210px;height:210px;">
+          <svg viewBox="0 0 210 210" width="210" height="210" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle id="ant-ring" cx="105" cy="105" r="84" stroke="#FBBF24" stroke-width="5" stroke-dasharray="16 12" />
+            <circle cx="105" cy="105" r="64" fill="#112929" stroke="#FBBF24" stroke-width="3" />
+            <path id="ant-arrow" d="M76 76 L134 134 M134 76 L76 134" stroke="#FBBF24" stroke-width="14" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div class="compare-title" style="color:#F0FDFA;">Stay</div>
+        <div class="open-word-list">
+          <div class="open-word-item">stay</div>
+          <div class="open-word-item">remain</div>
+          <div class="open-word-item">surrender</div>
+          <div class="open-word-item">appear</div>
         </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Synonyms: flee, escape, bolt, decamp. Antonyms: stay, remain, surrender, appear."></div>
     </div>
   </div>
@@ -58,15 +69,18 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abscond-scene-05", 21.000, function (tl, ctx) {
-      tl.from("#syn-card", { x: -48, opacity: 0, duration: 0.55, ease: "back.out(1.4)" }, 0.2);
-      tl.from(".syn-chip", { y: 18, opacity: 0, duration: 0.35, stagger: 0.25, ease: "power2.out" }, 0.7);
-      tl.from("#ant-card", { x: 48, opacity: 0, duration: 0.55, ease: "back.out(1.4)" }, 3.2);
-      tl.from(".ant-chip", { y: 18, opacity: 0, duration: 0.35, stagger: 0.25, ease: "power2.out" }, 3.7);
-      ctx.ambient.float(tl, "#syn-card", 21.000, 6, 3.6);
-      ctx.ambient.float(tl, "#ant-card", 21.000, -6, 3.6);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 21.000, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("abscond-scene-05", 21.00, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#syn-col", { x: -46, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
+      tl.from("#ant-col", { x: 46, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.55);
+      tl.from("#syn-col .open-word-item", { y: 22, opacity: 0, duration: 0.4, stagger: 0.45, ease: "power2.out" }, 0.9);
+      tl.from("#ant-col .open-word-item", { y: 22, opacity: 0, duration: 0.4, stagger: 0.45, ease: "power2.out" }, 3.8);
+      ctx.ambient.float(tl, "#syn-arrow", dur, -10, 1.8);
+      ctx.ambient.float(tl, "#ant-arrow", dur, 10, 1.8);
+      tl.to("#syn-ring", { rotation: -14 * dur, duration: dur, ease: "none", svgOrigin: "105 105" }, 0);
+      tl.to("#ant-ring", { rotation: 14 * dur, duration: dur, ease: "none", svgOrigin: "105 105" }, 0);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

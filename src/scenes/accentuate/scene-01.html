@@ -8,50 +8,52 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="11.560" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="11.56" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#C084FC" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#FB7185" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ACCENTUATE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCENTUATE</span>
       </div>
     </div>
 
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="accentuate-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#C084FC" stop-opacity="0.34"/><stop offset="100%" stop-color="#130916" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
-    <g id="hero-float">
-      <polygon points="440,110 210,500 670,500" fill="#FACC15" fill-opacity="0.16"/>
-      <rect x="190" y="340" width="90" height="90" rx="18" fill="#33183A" opacity="0.45"/>
-      <rect x="600" y="340" width="90" height="90" rx="18" fill="#33183A" opacity="0.45"/>
-      <polygon points="440,210 538,340 440,470 342,340" fill="#C084FC" stroke="#FACC15" stroke-width="8"/>
-      <circle cx="440" cy="340" r="28" fill="#FAF5FF"/>
-      <circle cx="440" cy="110" r="18" fill="#FACC15"/>
-    </g>
-          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
-          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+            <radialGradient id="s1Aura" cx="50%" cy="48%" r="48%">
+              <stop offset="0%" stop-color="#C084FC" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#130916" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse id="s1-aura" cx="510" cy="480" rx="410" ry="340" fill="url(#s1Aura)" />
+          <g id="s1-art">
+      <g id="spot-beam">
+        <polygon points="510,90 140,760 880,760" fill="#FACC15" fill-opacity="0.18"/>
+        <circle cx="510" cy="90" r="28" fill="#FACC15"/>
+      </g>
+      <!-- Dimmed side shapes vs illuminated center diamond -->
+      <rect x="170" y="490" width="130" height="130" rx="28" fill="#33183A" opacity="0.48"/>
+      <rect x="720" y="490" width="130" height="130" rx="28" fill="#33183A" opacity="0.48"/>
+      <g id="hero-gem">
+        <polygon points="510,270 670,480 510,690 350,480" fill="#C084FC" stroke="#FACC15" stroke-width="11"/>
+        <circle cx="510" cy="480" r="46" fill="#FAF5FF"/>
+      </g></g>
         </svg>
-        <div id="co-main" class="callout-pill coral" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          SPOTLIGHT IT
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="callout-layer">
+      <div id="co-drops" class="callout-pill coral" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 780px; white-space: nowrap;">
+        ✦ SPOTLIGHT &amp; HIGHLIGHT
+      </div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Kisi khas khoobi ya baat ko roshni mein ubharna — word hai: accentuate!"></div>
     </div>
   </div>
@@ -59,14 +61,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("accentuate-scene-01", 11.560, function (tl, ctx) {
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
-      ctx.ambient.pulse(tl, "#hero-aura", 11.560, 1.09, 3.0);
-      ctx.ambient.float(tl, "#hero-float", 11.560, -8, 3.4);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 11.560, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("accentuate-scene-01", 11.56, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#accentuate-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.06);
+      tl.from("#co-drops", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#s1-art", dur, -16, 2.8);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.6, "510px 480px");
+      const dash1 = document.querySelector("#accentuate-hero-svg [stroke-dasharray]");
+      if (dash1) ctx.ambient.strokeDash(tl, dash1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

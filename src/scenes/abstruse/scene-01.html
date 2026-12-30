@@ -8,49 +8,48 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="10.140" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="10.14" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#818CF8" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#2DD4BF" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABSTRUSE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABSTRUSE</span>
       </div>
     </div>
 
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="abstruse-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#818CF8" stop-opacity="0.34"/><stop offset="100%" stop-color="#080D1B" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
-    <g id="hero-float">
-      <circle cx="440" cy="330" r="200" fill="#1A284D" stroke="#818CF8" stroke-width="6"/>
-      <circle cx="440" cy="330" r="154" fill="none" stroke="#2DD4BF" stroke-width="8" stroke-dasharray="90 36"/>
-      <circle cx="440" cy="330" r="108" fill="none" stroke="#FACC15" stroke-width="8" stroke-dasharray="60 32"/>
-      <circle cx="440" cy="330" r="62" fill="none" stroke="#818CF8" stroke-width="8" stroke-dasharray="36 22"/>
-      <text x="440" y="352" text-anchor="middle" fill="#EEF2FF" font-size="72" font-weight="900">?</text>
-    </g>
-          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
-          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+            <radialGradient id="s1Aura" cx="50%" cy="48%" r="48%">
+              <stop offset="0%" stop-color="#818CF8" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#080D1B" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse id="s1-aura" cx="510" cy="480" rx="410" ry="340" fill="url(#s1Aura)" />
+          <g id="s1-art">
+      <g id="maze-hero">
+        <circle cx="510" cy="476" r="290" fill="#121C38" stroke="#818CF8" stroke-width="8"/>
+        <circle id="mz-1" cx="510" cy="476" r="228" fill="none" stroke="#2DD4BF" stroke-width="12" stroke-dasharray="140 50"/>
+        <circle id="mz-2" cx="510" cy="476" r="164" fill="none" stroke="#FACC15" stroke-width="12" stroke-dasharray="100 44"/>
+        <circle id="mz-3" cx="510" cy="476" r="100" fill="none" stroke="#818CF8" stroke-width="12" stroke-dasharray="62 34"/>
+        <text x="510" y="514" text-anchor="middle" style="font-size:118px;fill:#EEF2FF" font-size="118" font-weight="900">?</text>
+      </g></g>
         </svg>
-        <div id="co-main" class="callout-pill cyan" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          HARD TO GRASP
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="callout-layer">
+      <div id="co-drops" class="callout-pill cyan" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 780px; white-space: nowrap;">
+        ? HARD TO UNDERSTAND
+      </div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Itni kathin aur gehri baat jise samajhna mushkil ho — word hai: abstruse!"></div>
     </div>
   </div>
@@ -58,14 +57,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abstruse-scene-01", 10.140, function (tl, ctx) {
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
-      ctx.ambient.pulse(tl, "#hero-aura", 10.140, 1.09, 3.0);
-      ctx.ambient.float(tl, "#hero-float", 10.140, -8, 3.4);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 10.140, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("abstruse-scene-01", 10.14, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#abstruse-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.06);
+      tl.from("#co-drops", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#s1-art", dur, -16, 2.8);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.6, "510px 480px");
+      const dash1 = document.querySelector("#abstruse-hero-svg [stroke-dasharray]");
+      if (dash1) ctx.ambient.strokeDash(tl, dash1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

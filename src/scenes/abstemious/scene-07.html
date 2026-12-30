@@ -3,47 +3,56 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>abstemious — Quick Recap / Self-Check</title>
+  <title>abstemious — Quick Recap</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="7" data-duration="10.600" data-hero-mode="svg">
+  <div class="stage" data-scene="7" data-duration="10.60" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#A3E635" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABSTEMIOUS</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABSTEMIOUS</span>
       </div>
     </div>
 
-    <div class="hero-stage">
-      <div class="recap-card" id="recap-card">
-        <div class="recap-badge">✓ QUICK RECAP</div>
-        <div class="recap-word">abstemious <span>(adj.)</span></div>
-        <div id="rc-meaning" class="recap-row">
-          <div class="recap-row-label">MEANING</div>
-          <div class="recap-row-value">sanyami • napaa-tula khane-peene wala</div>
-        </div>
-        <div id="rc-hook" class="recap-row" style="border-color: #A3E63577;">
-          <div class="recap-row-label" style="color:#A3E635;">MEMORY HOOK</div>
-          <div class="recap-row-value">AB + STEAM = light, disciplined diet</div>
-        </div>
+    <div class="recap-stage">
+      <div class="recap-hero">
+        <svg id="abstemious-recap-svg" class="hero-svg" viewBox="70 80 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
+          <g id="s7-art">
+      <!-- Modest olive bowl with rising steam -->
+      <g id="bowl-hero">
+        <path d="M210 470 L810 470 L744 684 Q712 752 510 752 Q308 752 276 684 Z" fill="#2E331B" stroke="#A3E635" stroke-width="9"/>
+        <ellipse cx="510" cy="470" rx="300" ry="56" fill="#232614" stroke="#A3E635" stroke-width="6"/>
+        <g fill="#A3E635" opacity="0.88">
+          <ellipse cx="420" cy="462" rx="68" ry="26"/>
+          <ellipse cx="580" cy="456" rx="74" ry="28"/>
+          <circle cx="508" cy="442" r="24" fill="#FACC15"/>
+        </g>
+      </g>
+      <g id="steam-curls" fill="none" stroke-width="11" stroke-linecap="round">
+        <path d="M398 372 Q434 290 398 210" stroke="#FACC15"/>
+        <path d="M510 348 Q552 252 510 162" stroke="#34D399"/>
+        <path d="M622 372 Q658 290 622 210" stroke="#FACC15"/>
+      </g>
+      <rect x="150" y="778" width="720" height="24" rx="12" fill="#F59E0B" opacity="0.8"/></g>
+        </svg>
+      </div>
+
+      <div class="recap-zone">
+        <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
+        <div id="rc-mean" class="recap-line"><strong>abstemious (adjective)</strong> — sanyami • napaa-tula khane-peene wala</div>
+        <div id="rc-hook" class="recap-line" style="color:#FEF08A;">AB + STEAM = light, disciplined diet</div>
         <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Quick recap: abstemious — sanyami aur napaa-tula. Ab apne dimaag mein iska ek sentence banao."></div>
     </div>
   </div>
@@ -51,14 +60,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abstemious-scene-07", 10.600, function (tl, ctx) {
-      tl.from("#recap-card", { scale: 0.9, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
-      tl.from("#rc-meaning", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
-      tl.from("#rc-hook", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 1.0);
-      tl.from("#rc-prompt", { scale: 0.85, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.5);
-      ctx.ambient.pulse(tl, "#rc-prompt", 10.600, 1.035, 2.8);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 10.600, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("abstemious-scene-07", 10.60, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#abstemious-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
+      tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+      tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#s7-art", dur, -14, 2.8);
+      ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

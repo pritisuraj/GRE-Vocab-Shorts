@@ -8,49 +8,52 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="9.980" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="9.98" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#E879F9" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#22D3EE" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABSTRACT</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABSTRACT</span>
       </div>
     </div>
 
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="abstract-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#E879F9" stop-opacity="0.34"/><stop offset="100%" stop-color="#160A18" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
-    <g id="hero-float">
-      <polygon points="440,120 620,270 550,480 330,480 260,270" fill="#381B3E" stroke="#E879F9" stroke-width="6"/>
-      <polygon points="440,180 560,300 440,420 320,300" fill="#22D3EE" fill-opacity="0.22" stroke="#22D3EE" stroke-width="5"/>
-      <circle cx="440" cy="300" r="54" fill="#FACC15" fill-opacity="0.28" stroke="#FACC15" stroke-width="5"/>
-      <circle cx="240" cy="210" r="24" fill="#E879F9" opacity="0.6"/>
-      <rect x="610" y="390" width="54" height="54" rx="14" transform="rotate(24 637 417)" fill="#22D3EE" opacity="0.65"/>
-    </g>
-          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
-          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+            <radialGradient id="s1Aura" cx="50%" cy="48%" r="48%">
+              <stop offset="0%" stop-color="#E879F9" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#160A18" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse id="s1-aura" cx="510" cy="480" rx="410" ry="340" fill="url(#s1Aura)" />
+          <g id="s1-art">
+      <g id="prism-hero">
+        <polygon points="510,140 778,340 676,680 344,680 242,340" fill="#2B1430" stroke="#E879F9" stroke-width="8"/>
+        <polygon id="inner-dia" points="510,236 692,418 510,600 328,418" fill="#22D3EE" fill-opacity="0.24" stroke="#22D3EE" stroke-width="6"/>
+        <circle cx="510" cy="418" r="82" fill="#FACC15" fill-opacity="0.28" stroke="#FACC15" stroke-width="6"/>
+        <text x="510" y="432" text-anchor="middle" style="font-size:40px;fill:#FDF4FF" font-size="40" font-weight="900">IDEA</text>
+      </g>
+      <g id="float-shapes">
+        <circle cx="196" cy="260" r="34" fill="#E879F9" opacity="0.65"/>
+        <rect x="780" y="540" width="76" height="76" rx="18" transform="rotate(24 818 578)" fill="#22D3EE" opacity="0.65"/>
+        <polygon points="210,640 264,610 250,676" fill="#FACC15" opacity="0.72"/>
+      </g></g>
         </svg>
-        <div id="co-main" class="callout-pill cyan" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          PURE IDEA
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="callout-layer">
+      <div id="co-drops" class="callout-pill cyan" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 780px; white-space: nowrap;">
+        ◇ PURE IDEA, NOT PHYSICAL
+      </div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Jo cheez kewal vicharon mein ho, chhui na ja sake — word hai: abstract!"></div>
     </div>
   </div>
@@ -58,14 +61,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abstract-scene-01", 9.980, function (tl, ctx) {
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
-      ctx.ambient.pulse(tl, "#hero-aura", 9.980, 1.09, 3.0);
-      ctx.ambient.float(tl, "#hero-float", 9.980, -8, 3.4);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 9.980, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("abstract-scene-01", 9.98, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#abstract-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.06);
+      tl.from("#co-drops", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#s1-art", dur, -16, 2.8);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.6, "510px 480px");
+      const dash1 = document.querySelector("#abstract-hero-svg [stroke-dasharray]");
+      if (dash1) ctx.ambient.strokeDash(tl, dash1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

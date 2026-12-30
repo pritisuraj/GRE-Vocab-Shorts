@@ -3,47 +3,47 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>abstruse — Quick Recap / Self-Check</title>
+  <title>abstruse — Quick Recap</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="7" data-duration="12.150" data-hero-mode="svg">
+  <div class="stage" data-scene="7" data-duration="12.15" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#818CF8" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#2DD4BF" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABSTRUSE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABSTRUSE</span>
       </div>
     </div>
 
-    <div class="hero-stage">
-      <div class="recap-card" id="recap-card">
-        <div class="recap-badge">✓ QUICK RECAP</div>
-        <div class="recap-word">abstruse <span>(adj.)</span></div>
-        <div id="rc-meaning" class="recap-row">
-          <div class="recap-row-label">MEANING</div>
-          <div class="recap-row-value">gud • behad kathin aur pechida</div>
-        </div>
-        <div id="rc-hook" class="recap-row" style="border-color: #818CF877;">
-          <div class="recap-row-label" style="color:#818CF8;">MEMORY HOOK</div>
-          <div class="recap-row-value">ABSTRUSE rhymes with CONFUSE</div>
-        </div>
+    <div class="recap-stage">
+      <div class="recap-hero">
+        <svg id="abstruse-recap-svg" class="hero-svg" viewBox="70 80 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
+          <g id="s7-art">
+      <g id="maze-hero">
+        <circle cx="510" cy="476" r="290" fill="#121C38" stroke="#818CF8" stroke-width="8"/>
+        <circle id="mz-1" cx="510" cy="476" r="228" fill="none" stroke="#2DD4BF" stroke-width="12" stroke-dasharray="140 50"/>
+        <circle id="mz-2" cx="510" cy="476" r="164" fill="none" stroke="#FACC15" stroke-width="12" stroke-dasharray="100 44"/>
+        <circle id="mz-3" cx="510" cy="476" r="100" fill="none" stroke="#818CF8" stroke-width="12" stroke-dasharray="62 34"/>
+        <text x="510" y="514" text-anchor="middle" style="font-size:118px;fill:#EEF2FF" font-size="118" font-weight="900">?</text>
+      </g></g>
+        </svg>
+      </div>
+
+      <div class="recap-zone">
+        <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
+        <div id="rc-mean" class="recap-line"><strong>abstruse (adjective)</strong> — gud • behad kathin aur pechida</div>
+        <div id="rc-hook" class="recap-line" style="color:#FEF08A;">ABSTRUSE rhymes with CONFUSE</div>
         <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Quick recap: abstruse — gud aur kathin (rhymes with CONFUSE). Ab apne dimaag mein iska ek sentence banao."></div>
     </div>
   </div>
@@ -51,14 +51,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abstruse-scene-07", 12.150, function (tl, ctx) {
-      tl.from("#recap-card", { scale: 0.9, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
-      tl.from("#rc-meaning", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
-      tl.from("#rc-hook", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 1.0);
-      tl.from("#rc-prompt", { scale: 0.85, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.5);
-      ctx.ambient.pulse(tl, "#rc-prompt", 12.150, 1.035, 2.8);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 12.150, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("abstruse-scene-07", 12.15, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#abstruse-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
+      tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+      tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#s7-art", dur, -14, 2.8);
+      ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

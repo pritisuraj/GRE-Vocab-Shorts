@@ -8,52 +8,58 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="12.900" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="12.90" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#A855F7" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABSOLUTE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABSOLUTE</span>
       </div>
     </div>
 
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="absolute-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#A855F7" stop-opacity="0.34"/><stop offset="100%" stop-color="#100B1C" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
-    <g id="hero-float">
-      <circle cx="440" cy="330" r="196" fill="#2B1E4A" stroke="#A855F7" stroke-width="6"/>
-      <circle cx="440" cy="330" r="168" fill="#211638" stroke="#38BDF8" stroke-width="14" stroke-dasharray="1055" stroke-dashoffset="0"/>
-      <text x="440" y="346" text-anchor="middle" fill="#FAF5FF" font-size="96" font-weight="900">100%</text>
-      <text x="440" y="400" text-anchor="middle" fill="#FACC15" font-size="26" font-weight="800" letter-spacing="4">PURE CERTAINTY</text>
-      <circle cx="440" cy="112" r="12" fill="#FACC15"/>
-      <circle cx="658" cy="330" r="12" fill="#38BDF8"/>
-      <circle cx="440" cy="548" r="12" fill="#34D399"/>
-      <circle cx="222" cy="330" r="12" fill="#A855F7"/>
-    </g>
-          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
-          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+            <radialGradient id="s1Aura" cx="50%" cy="48%" r="48%">
+              <stop offset="0%" stop-color="#A855F7" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#100B1C" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse id="s1-aura" cx="510" cy="480" rx="410" ry="340" fill="url(#s1Aura)" />
+          <g id="s1-art">
+      <defs>
+        <linearGradient id="ringAbs" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#A855F7"/><stop offset="100%" stop-color="#38BDF8"/></linearGradient>
+      </defs>
+      <g id="abs-dial">
+        <circle cx="510" cy="480" r="290" fill="#1C1333" stroke="#A855F7" stroke-width="10"/>
+        <circle id="abs-arc" cx="510" cy="480" r="244" fill="none" stroke="url(#ringAbs)" stroke-width="42"/>
+        <circle id="abs-dash" cx="510" cy="480" r="196" fill="none" stroke="#FACC15" stroke-width="6" stroke-dasharray="16 14"/>
+        <text x="510" y="502" text-anchor="middle" style="font-size:128px;fill:#FAF5FF" font-size="128" font-weight="900">100%</text>
+        <text x="510" y="576" text-anchor="middle" style="font-size:34px;fill:#FACC15" font-size="34" font-weight="900" letter-spacing="5">ZERO LIMITS</text>
+      </g>
+      <!-- Corner precision nodes -->
+      <g id="abs-nodes">
+        <circle cx="510" cy="146" r="18" fill="#FACC15"/>
+        <circle cx="844" cy="480" r="18" fill="#38BDF8"/>
+        <circle cx="510" cy="814" r="18" fill="#34D399"/>
+        <circle cx="176" cy="480" r="18" fill="#A855F7"/>
+      </g></g>
         </svg>
-        <div id="co-main" class="callout-pill cyan" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          100% COMPLETE
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="callout-layer">
+      <div id="co-drops" class="callout-pill cyan" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 780px; white-space: nowrap;">
+        ★ 100% TOTAL &amp; COMPLETE
+      </div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Poora sau pratishat, bina kisi shart ya shaq ke — word hai: absolute!"></div>
     </div>
   </div>
@@ -61,14 +67,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("absolute-scene-01", 12.900, function (tl, ctx) {
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
-      ctx.ambient.pulse(tl, "#hero-aura", 12.900, 1.09, 3.0);
-      ctx.ambient.float(tl, "#hero-float", 12.900, -8, 3.4);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 12.900, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("absolute-scene-01", 12.90, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#absolute-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.06);
+      tl.from("#co-drops", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#s1-art", dur, -16, 2.8);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.6, "510px 480px");
+      const dash1 = document.querySelector("#absolute-hero-svg [stroke-dasharray]");
+      if (dash1) ctx.ambient.strokeDash(tl, dash1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

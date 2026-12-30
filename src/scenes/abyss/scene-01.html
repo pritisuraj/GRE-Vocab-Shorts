@@ -8,50 +8,49 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="12.400" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="12.40" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#06B6D4" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#A78BFA" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABYSS</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABYSS</span>
       </div>
     </div>
 
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="abyss-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#06B6D4" stop-opacity="0.34"/><stop offset="100%" stop-color="#050C14" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
-    <g id="hero-float">
-      <ellipse cx="440" cy="210" rx="260" ry="74" fill="#122B42" stroke="#06B6D4" stroke-width="6"/>
-      <ellipse cx="440" cy="282" rx="206" ry="58" fill="#0C1E30" stroke="#A78BFA" stroke-width="5" opacity="0.88"/>
-      <ellipse cx="440" cy="348" rx="154" ry="44" fill="#050C14" stroke="#06B6D4" stroke-width="4" opacity="0.78"/>
-      <ellipse cx="440" cy="408" rx="106" ry="30" fill="#000" stroke="#A78BFA" stroke-width="3" opacity="0.72"/>
-      <ellipse cx="440" cy="462" rx="64" ry="18" fill="#000" stroke="#FACC15" stroke-width="3" opacity="0.65"/>
-      <circle cx="440" cy="500" r="10" fill="#FACC15"/>
-    </g>
-          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
-          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+            <radialGradient id="s1Aura" cx="50%" cy="48%" r="48%">
+              <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#050C14" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse id="s1-aura" cx="510" cy="480" rx="410" ry="340" fill="url(#s1Aura)" />
+          <g id="s1-art">
+      <g id="trench-rings">
+        <ellipse cx="510" cy="240" rx="350" ry="96" fill="#0C1E30" stroke="#06B6D4" stroke-width="8"/>
+        <ellipse cx="510" cy="348" rx="284" ry="78" fill="#081626" stroke="#A78BFA" stroke-width="7" opacity="0.9"/>
+        <ellipse cx="510" cy="448" rx="220" ry="60" fill="#06101B" stroke="#06B6D4" stroke-width="6" opacity="0.82"/>
+        <ellipse cx="510" cy="542" rx="158" ry="44" fill="#03080E" stroke="#A78BFA" stroke-width="5" opacity="0.74"/>
+        <ellipse cx="510" cy="628" rx="100" ry="28" fill="#000000" stroke="#FACC15" stroke-width="4" opacity="0.68"/>
+        <circle id="sonar-dot" cx="510" cy="708" r="18" fill="#FACC15"/>
+      </g></g>
         </svg>
-        <div id="co-main" class="callout-pill cyan" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          BOTTOMLESS GULF
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="callout-layer">
+      <div id="co-drops" class="callout-pill cyan" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 780px; white-space: nowrap;">
+        ▼ BOTTOMLESS CHASM
+      </div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Aisi andheri aur athah khaai jiski koi tali na dikhe — word hai: abyss!"></div>
     </div>
   </div>
@@ -59,14 +58,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abyss-scene-01", 12.400, function (tl, ctx) {
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
-      ctx.ambient.pulse(tl, "#hero-aura", 12.400, 1.09, 3.0);
-      ctx.ambient.float(tl, "#hero-float", 12.400, -8, 3.4);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 12.400, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("abyss-scene-01", 12.40, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#abyss-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.06);
+      tl.from("#co-drops", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#s1-art", dur, -16, 2.8);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.6, "510px 480px");
+      const dash1 = document.querySelector("#abyss-hero-svg [stroke-dasharray]");
+      if (dash1) ctx.ambient.strokeDash(tl, dash1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

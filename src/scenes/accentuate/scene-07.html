@@ -3,47 +3,51 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>accentuate — Quick Recap / Self-Check</title>
+  <title>accentuate — Quick Recap</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="7" data-duration="11.930" data-hero-mode="svg">
+  <div class="stage" data-scene="7" data-duration="11.93" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#C084FC" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#FB7185" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ACCENTUATE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCENTUATE</span>
       </div>
     </div>
 
-    <div class="hero-stage">
-      <div class="recap-card" id="recap-card">
-        <div class="recap-badge">✓ QUICK RECAP</div>
-        <div class="recap-word">accentuate <span>(v.)</span></div>
-        <div id="rc-meaning" class="recap-row">
-          <div class="recap-row-label">MEANING</div>
-          <div class="recap-row-value">ubharna • kisi baat par zor dena</div>
-        </div>
-        <div id="rc-hook" class="recap-row" style="border-color: #C084FC77;">
-          <div class="recap-row-label" style="color:#C084FC;">MEMORY HOOK</div>
-          <div class="recap-row-value">ACCENT + -UATE = spotlight a key detail</div>
-        </div>
+    <div class="recap-stage">
+      <div class="recap-hero">
+        <svg id="accentuate-recap-svg" class="hero-svg" viewBox="70 80 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
+          <g id="s7-art">
+      <g id="spot-beam">
+        <polygon points="510,90 140,760 880,760" fill="#FACC15" fill-opacity="0.18"/>
+        <circle cx="510" cy="90" r="28" fill="#FACC15"/>
+      </g>
+      <!-- Dimmed side shapes vs illuminated center diamond -->
+      <rect x="170" y="490" width="130" height="130" rx="28" fill="#33183A" opacity="0.48"/>
+      <rect x="720" y="490" width="130" height="130" rx="28" fill="#33183A" opacity="0.48"/>
+      <g id="hero-gem">
+        <polygon points="510,270 670,480 510,690 350,480" fill="#C084FC" stroke="#FACC15" stroke-width="11"/>
+        <circle cx="510" cy="480" r="46" fill="#FAF5FF"/>
+      </g></g>
+        </svg>
+      </div>
+
+      <div class="recap-zone">
+        <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
+        <div id="rc-mean" class="recap-line"><strong>accentuate (verb)</strong> — ubharna • kisi baat par zor dena</div>
+        <div id="rc-hook" class="recap-line" style="color:#FEF08A;">ACCENT + -UATE = spotlight a key detail</div>
         <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Quick recap: accentuate — ubharna ya highlight karna. Ab apne dimaag mein iska ek sentence banao."></div>
     </div>
   </div>
@@ -51,14 +55,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("accentuate-scene-07", 11.930, function (tl, ctx) {
-      tl.from("#recap-card", { scale: 0.9, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
-      tl.from("#rc-meaning", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
-      tl.from("#rc-hook", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 1.0);
-      tl.from("#rc-prompt", { scale: 0.85, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.5);
-      ctx.ambient.pulse(tl, "#rc-prompt", 11.930, 1.035, 2.8);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 11.930, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("accentuate-scene-07", 11.93, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#accentuate-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
+      tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+      tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#s7-art", dur, -14, 2.8);
+      ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

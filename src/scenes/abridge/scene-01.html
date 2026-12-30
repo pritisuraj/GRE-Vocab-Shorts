@@ -8,59 +8,87 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="15.340" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="15.34" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#60A5FA" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#C084FC" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABRIDGE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABRIDGE</span>
       </div>
     </div>
 
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="abridge-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#60A5FA" stop-opacity="0.34"/><stop offset="100%" stop-color="#0D111A" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
-    <g id="hero-float">
-      <rect x="130" y="210" width="210" height="240" rx="22" fill="#222C45" stroke="#60A5FA" stroke-width="5"/>
-      <line x1="168" y1="264" x2="302" y2="264" stroke="#EFF6FF" stroke-opacity="0.65" stroke-width="6" stroke-linecap="round"/>
-      <line x1="168" y1="302" x2="302" y2="302" stroke="#EFF6FF" stroke-opacity="0.5" stroke-width="6" stroke-linecap="round"/>
-      <line x1="168" y1="340" x2="280" y2="340" stroke="#EFF6FF" stroke-opacity="0.5" stroke-width="6" stroke-linecap="round"/>
-      <line x1="168" y1="378" x2="296" y2="378" stroke="#EFF6FF" stroke-opacity="0.5" stroke-width="6" stroke-linecap="round"/>
-      <text x="235" y="426" text-anchor="middle" fill="#FACC15" font-size="22" font-weight="900">500 PG</text>
-      <path d="M352 330 Q440 245 528 330" stroke="#FACC15" stroke-width="8" fill="none" stroke-linecap="round"/>
-      <line x1="392" y1="300" x2="392" y2="352" stroke="#C084FC" stroke-width="4"/>
-      <line x1="440" y1="286" x2="440" y2="352" stroke="#C084FC" stroke-width="4"/>
-      <line x1="488" y1="300" x2="488" y2="352" stroke="#C084FC" stroke-width="4"/>
-      <path d="M348 352 L532 352" stroke="#60A5FA" stroke-width="6" stroke-linecap="round"/>
-      <rect x="550" y="255" width="180" height="150" rx="22" fill="#1A2236" stroke="#34D399" stroke-width="5"/>
-      <line x1="582" y1="304" x2="698" y2="304" stroke="#EFF6FF" stroke-width="6" stroke-linecap="round"/>
-      <line x1="582" y1="340" x2="672" y2="340" stroke="#34D399" stroke-width="6" stroke-linecap="round"/>
-      <text x="640" y="384" text-anchor="middle" fill="#34D399" font-size="22" font-weight="900">50 PG</text>
-    </g>
-          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
-          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+            <radialGradient id="s1Aura" cx="50%" cy="48%" r="48%">
+              <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#0D111A" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse id="s1-aura" cx="510" cy="480" rx="410" ry="340" fill="url(#s1Aura)" />
+          <g id="s1-art">
+      <defs>
+        <linearGradient id="brDeck" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#C084FC"/></linearGradient>
+        <linearGradient id="riverG" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1E3A5F"/><stop offset="100%" stop-color="#0D111A"/></linearGradient>
+        <linearGradient id="bookL" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1E3A8A"/></linearGradient>
+        <linearGradient id="bookR" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#34D399"/><stop offset="100%" stop-color="#065F46"/></linearGradient>
+      </defs>
+      <!-- River & soft distant hills -->
+      <path d="M80 760 Q280 650 510 730 T940 710 L940 840 L80 840 Z" fill="url(#riverG)" opacity="0.9"/>
+      <path d="M120 790 Q240 760 360 790 T600 790 T880 790" stroke="#60A5FA" stroke-width="5" stroke-opacity="0.45" fill="none" stroke-dasharray="18 14" id="wave-line"/>
+      <!-- Giant 500-page book on left -->
+      <g id="hero-book-big">
+        <rect x="110" y="250" width="250" height="390" rx="26" fill="#0F1D36" transform="translate(0,18)"/>
+        <rect x="110" y="250" width="250" height="390" rx="26" fill="url(#bookL)" stroke="#BFDBFE" stroke-width="4.5"/>
+        <rect x="134" y="272" width="26" height="346" rx="13" fill="#FFFFFF" opacity="0.18"/>
+        <rect x="180" y="308" width="144" height="14" rx="7" fill="#EFF6FF" opacity="0.85"/>
+        <rect x="180" y="346" width="144" height="14" rx="7" fill="#EFF6FF" opacity="0.65"/>
+        <rect x="180" y="384" width="112" height="14" rx="7" fill="#EFF6FF" opacity="0.55"/>
+        <rect x="180" y="422" width="132" height="14" rx="7" fill="#EFF6FF" opacity="0.45"/>
+        <rect x="180" y="460" width="98" height="14" rx="7" fill="#EFF6FF" opacity="0.45"/>
+        <text x="235" y="576" text-anchor="middle" style="font-size:38px;fill:#FEF08A" font-size="38" font-weight="900">500 PG</text>
+      </g>
+      <!-- Suspension bridge arch linking books -->
+      <g id="bridge-arch">
+        <path d="M342 548 Q510 318 678 548" stroke="#FACC15" stroke-width="14" fill="none" stroke-linecap="round"/>
+        <line x1="406" y1="478" x2="406" y2="554" stroke="#C084FC" stroke-width="5"/>
+        <line x1="458" y1="438" x2="458" y2="554" stroke="#C084FC" stroke-width="5"/>
+        <line x1="510" y1="424" x2="510" y2="554" stroke="#C084FC" stroke-width="5"/>
+        <line x1="562" y1="438" x2="562" y2="554" stroke="#C084FC" stroke-width="5"/>
+        <line x1="614" y1="478" x2="614" y2="554" stroke="#C084FC" stroke-width="5"/>
+        <rect x="332" y="544" width="356" height="24" rx="12" fill="url(#brDeck)" stroke="#EFF6FF" stroke-width="2.5"/>
+        <path id="compress-arrow" d="M388 300 C460 250, 560 250, 632 300" stroke="#FACC15" stroke-width="10" stroke-dasharray="16 12" stroke-linecap="round" fill="none"/>
+        <polygon points="658,318 614,312 636,274" fill="#FACC15"/>
+      </g>
+      <!-- Sleek 50-page summary on right -->
+      <g id="hero-book-small">
+        <rect x="668" y="390" width="230" height="248" rx="26" fill="#064E3B" transform="translate(0,16)"/>
+        <rect x="668" y="390" width="230" height="248" rx="26" fill="url(#bookR)" stroke="#A7F3D0" stroke-width="4.5"/>
+        <rect x="690" y="410" width="22" height="208" rx="11" fill="#FFFFFF" opacity="0.2"/>
+        <rect x="732" y="452" width="128" height="14" rx="7" fill="#ECFDF5" opacity="0.9"/>
+        <rect x="732" y="492" width="98" height="14" rx="7" fill="#ECFDF5" opacity="0.72"/>
+        <text x="783" y="590" text-anchor="middle" style="font-size:38px;fill:#FEF08A" font-size="38" font-weight="900">50 PG</text>
+      </g>
+      <!-- Scissors accent -->
+      <g id="scissor-mark">
+        <text x="510" y="210" text-anchor="middle" style="font-size:36px;fill:#FACC15" font-size="36" font-weight="900" letter-spacing="5">CONDENSE</text>
+      </g></g>
         </svg>
-        <div id="co-main" class="callout-pill cyan" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          SHORTEN SMARTLY
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="callout-layer">
+      <div id="co-drops" class="callout-pill cyan" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 780px; white-space: nowrap;">
+        ✂ SHORTEN WITHOUT LOSING MEANING
+      </div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Paanch sau panno ki kitaab ko bina matlab khoye chhota karna — word hai: abridge!"></div>
     </div>
   </div>
@@ -68,14 +96,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abridge-scene-01", 15.340, function (tl, ctx) {
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
-      ctx.ambient.pulse(tl, "#hero-aura", 15.340, 1.09, 3.0);
-      ctx.ambient.float(tl, "#hero-float", 15.340, -8, 3.4);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 15.340, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("abridge-scene-01", 15.34, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#abridge-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.06);
+      tl.from("#co-drops", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#s1-art", dur, -16, 2.8);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.6, "510px 480px");
+      const dash1 = document.querySelector("#abridge-hero-svg [stroke-dasharray]");
+      if (dash1) ctx.ambient.strokeDash(tl, dash1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

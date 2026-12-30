@@ -3,50 +3,53 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>accede — Example Sentence</title>
+  <title>accede — Real-World Example</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="6" data-duration="16.790" data-hero-mode="svg">
+  <div class="stage" data-scene="6" data-duration="16.79" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#10B981" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#60A5FA" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ACCEDE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCEDE</span>
       </div>
     </div>
 
-    <div class="hero-stage" style="align-items: flex-start; padding-top: 70px;">
-      <div class="sentence-card" id="sent-card">
-        <div class="sentence-eyebrow">• IN A REAL SENTENCE •</div>
-        <div class="sentence-en">“After reviewing the safety report, the director agreed to <span id="glow-target" class="glow-word">accede</span> to the workers' request.”</div>
-        <div class="sentence-divider"></div>
-        <div class="sentence-hi">Safety report dekhne ke baad, director mazdooron ki maang ko sweekar karne par razi ho gaye.</div>
+    <div class="example-text-zone">
+      <div class="example-eyebrow">EXAMPLE SENTENCE</div>
+      <div class="example-sentence">
+        “After reviewing the safety report, the director agreed to <span id="glow-target" class="example-highlight">accede</span> to the workers' request.”
+      </div>
+      <div class="example-hi">
+        Safety report dekhne ke baad, director mazdooron ki maang ko sweekar karne par razi ho gaye.
       </div>
     </div>
-    <svg class="leader-layer" id="loupe-svg" viewBox="0 0 1080 1920" fill="none"></svg>
-    <div class="loupe-wrap" id="loupe-wrap" style="right: 78px; bottom: 370px;">
-      <div class="loupe-circle" style="width: 268px; height: 268px; background: radial-gradient(circle at 50% 45%, #19382D 0%, #091410 88%);">
-        <svg viewBox="0 0 268 268" width="268" height="268" fill="none">
-          <text x="134" y="122" text-anchor="middle" fill="#ECFDF5" font-size="44" font-weight="900">accede</text>
-          <text x="134" y="168" text-anchor="middle" fill="#FACC15" font-size="22" font-weight="800">V.</text>
+
+    <div class="hero-stage" style="top: 868px; height: 700px;">
+      <div class="hero-camera">
+        <svg class="hero-svg" viewBox="0 0 1020 640" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:1020px;height:640px;">
+          <g id="s6-art">
+      <!-- Safety report signed & approved by director -->
+      <rect x="160" y="140" width="440" height="330" rx="28" fill="#122921" stroke="#10B981" stroke-width="5"/>
+      <text x="380" y="226" text-anchor="middle" style="font-size:36px;fill:#FACC15" font-size="36" font-weight="900" letter-spacing="3">SAFETY REPORT</text>
+      <rect x="220" y="274" width="320" height="16" rx="8" fill="#ECFDF5" opacity="0.45"/>
+      <rect x="220" y="320" width="260" height="16" rx="8" fill="#ECFDF5" opacity="0.35"/>
+      <g id="s6-ok">
+        <circle cx="760" cy="306" r="118" fill="#19382D" stroke="#34D399" stroke-width="8"/>
+        <path d="M694 306 L740 354 L832 256" stroke="#34D399" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+      <text x="510" y="576" text-anchor="middle" style="font-size:32px;fill:#A7F3D0" font-size="32" font-weight="900" letter-spacing="4">DIRECTOR AGREED TO REQUEST</text></g>
         </svg>
       </div>
-      <div class="loupe-label">zoom karke dekho</div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="After reviewing the safety report, the director agreed to accede to the workers' request."></div>
     </div>
   </div>
@@ -54,15 +57,16 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("accede-scene-06", 16.790, function (tl, ctx) {
-      tl.from("#sent-card", { y: 30, opacity: 0, duration: 0.55, ease: "power2.out" }, 0.15);
-      tl.from("#glow-target", { scale: 0.85, duration: 0.45, ease: "back.out(2)" }, 0.85);
-      tl.from("#loupe-wrap", { scale: 0.5, opacity: 0, duration: 0.55, ease: "back.out(1.6)" }, 1.25);
-      window.renderLoupeConnector(document.getElementById("loupe-svg"), 560, 580, 810, 1290, tl, 1.35);
-      ctx.ambient.pulse(tl, "#glow-target", 16.790, 1.05, 2.6);
-      ctx.ambient.float(tl, "#loupe-wrap", 16.790, -8, 3.2);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 16.790, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("accede-scene-06", 16.79, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".example-text-zone", { y: -22, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.1);
+      tl.from("#s6-art", { y: 40, opacity: 0, duration: 0.65, ease: "back.out(1.4)" }, 0.35);
+      ctx.ambient.pulse(tl, "#glow-target", dur, 1.06, 2.2);
+      ctx.ambient.float(tl, "#s6-art", dur, -10, 2.8);
+      const dash6 = document.querySelector("#s6-art [stroke-dasharray]");
+      if (dash6) ctx.ambient.strokeDash(tl, dash6, dur, -36 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

@@ -3,60 +3,77 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>abysmal — Mnemonic</title>
+  <title>abysmal — Memory Trick</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="3" data-duration="17.810" data-hero-mode="svg">
+  <div class="stage" data-scene="3" data-duration="17.81" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#64748B" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABYSMAL</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABYSMAL</span>
       </div>
     </div>
 
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg viewBox="0 0 880 760" width="880" height="760" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <text x="440" y="68" text-anchor="middle" fill="#FACC15" font-size="28" font-weight="800" letter-spacing="4">• MEMORY TRICK •</text>
-          <g id="blk-1" transform="translate(88, 128)">
-            <rect width="310" height="156" rx="30" fill="#111724" stroke="#FACC15" stroke-width="4" />
-            <text x="155" y="92" text-anchor="middle" fill="#FEF08A" font-size="30" font-weight="900">ABYSS = pit</text>
+      <div class="hero-camera">
+        <svg class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="blkL" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#64748B" /><stop offset="100%" stop-color="#111724" />
+            </linearGradient>
+            <linearGradient id="blkR" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#38BDF8" /><stop offset="100%" stop-color="#111724" />
+            </linearGradient>
+            <radialGradient id="mnemAura" cx="50%" cy="62%" r="48%">
+              <stop offset="0%" stop-color="#64748B" stop-opacity="0.28" /><stop offset="100%" stop-color="#07090F" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse id="mnem-aura" cx="510" cy="600" rx="400" ry="260" fill="url(#mnemAura)" />
+          <text x="510" y="96" text-anchor="middle" style="fill:#FACC15;font-size:36px" font-weight="900" letter-spacing="5">MEMORY TRICK • ABYSS + MAL</text>
+
+          <!-- Chunky Tactile 3D Sound-Alike Blocks -->
+          <g id="blk-a-group">
+            <rect x="116" y="150" width="330" height="170" rx="34" fill="#07090F" transform="translate(0,16)" />
+            <rect x="116" y="150" width="330" height="170" rx="34" fill="url(#blkL)" stroke="#F8FAFC" stroke-opacity="0.7" stroke-width="4" />
+            <rect x="142" y="168" width="160" height="14" rx="7" fill="#FFFFFF" opacity="0.26" />
+            <text x="281" y="258" text-anchor="middle" style="fill:#F8FAFC;font-size:74px" font-weight="900" letter-spacing="2">ABYSS</text>
           </g>
-          <text x="440" y="224" text-anchor="middle" fill="#64748B" font-size="60" font-weight="900">+</text>
-          <g id="blk-2" transform="translate(482, 128)">
-            <rect width="310" height="156" rx="30" fill="#111724" stroke="#64748B" stroke-width="4" />
-            <text x="155" y="92" text-anchor="middle" fill="#F8FAFC" font-size="30" font-weight="900">MAL = bad</text>
+
+          <text x="510" y="262" text-anchor="middle" style="fill:#FACC15;font-size:78px" font-weight="900">+</text>
+
+          <g id="blk-b-group">
+            <rect x="574" y="150" width="330" height="170" rx="34" fill="#07090F" transform="translate(0,16)" />
+            <rect x="574" y="150" width="330" height="170" rx="34" fill="url(#blkR)" stroke="#F8FAFC" stroke-opacity="0.7" stroke-width="4" />
+            <rect x="600" y="168" width="160" height="14" rx="7" fill="#FFFFFF" opacity="0.26" />
+            <text x="739" y="258" text-anchor="middle" style="fill:#F8FAFC;font-size:74px" font-weight="900" letter-spacing="2">MAL</text>
           </g>
-          <path d="M440 296 L440 356 M424 340 L440 360 L456 340" stroke="#34D399" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-          <g id="mnem-box" transform="translate(88, 372)">
-            <rect width="704" height="230" rx="36" fill="#111724" stroke="#38BDF888" stroke-width="3.5" />
-            <foreignObject x="40" y="30" width="624" height="170">
-              <div xmlns="http://www.w3.org/1999/xhtml" style="display:flex;align-items:center;justify-content:center;height:100%;text-align:center;color:#F8FAFC;font-family:Inter,system-ui,sans-serif;font-size:34px;line-height:1.35;font-weight:800;">
-                ABYSS + -MAL = performance or quality that falls straight into a bottomless pit
-              </div>
-            </foreignObject>
-          </g>
+
+          <!-- Bespoke Literal Mnemonic Illustration -->
+          <g id="mnem-art">
+      <!-- Golden Rating Star plunging into dark pit -->
+      <path d="M160 660 L340 660 L430 850 L590 850 L680 660 L860 660" fill="#07090F" stroke="#64748B" stroke-width="8" stroke-linejoin="round"/>
+      <g id="falling-star">
+        <polygon points="510,410 538,488 622,488 554,536 580,614 510,566 440,614 466,536 398,488 482,488" fill="#FACC15" stroke="#FFFBEB" stroke-width="5"/>
+      </g>
+      <text x="510" y="756" text-anchor="middle" style="font-size:38px;fill:#93C5FD" font-size="38" font-weight="900" letter-spacing="4">ABYSS + BAD</text></g>
         </svg>
-        <div id="co-hook" class="callout-pill mint" style="bottom: 44px; left: 50%; transform: translateX(-50%);">
-          ABYSMAL LOCKED
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="callout-layer">
+      <div id="co-trick" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1384px; max-width: 780px; white-space: nowrap;">
+        fell straight into a deep pit
+      </div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Easy trick: ABYSS (gehri khaai) + MAL (bura)! Itna kharab ki khaai mein gir jaye = abysmal."></div>
     </div>
   </div>
@@ -64,14 +81,20 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abysmal-scene-03", 17.810, function (tl, ctx) {
-      tl.from("#blk-1", { x: -40, opacity: 0, duration: 0.5, ease: "back.out(1.6)" }, 0.3);
-      tl.from("#blk-2", { x: 40, opacity: 0, duration: 0.5, ease: "back.out(1.6)" }, 0.75);
-      tl.from("#mnem-box", { scale: 0.9, opacity: 0, duration: 0.55, ease: "back.out(1.4)" }, 1.25);
-      tl.from("#co-hook", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.9);
-      ctx.ambient.pulse(tl, "#mnem-box", 17.810, 1.02, 3.0);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 17.810, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("abysmal-scene-03", 17.81, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#blk-a-group", { x: -70, opacity: 0, duration: 0.55, ease: "back.out(1.6)" }, 0.1);
+      tl.from("#blk-b-group", { x: 70, opacity: 0, duration: 0.55, ease: "back.out(1.6)" }, 0.3);
+      tl.from("#mnem-art", { scale: 0.88, opacity: 0, duration: 0.65, ease: "back.out(1.4)", svgOrigin: "510 600" }, 0.65);
+      tl.from("#co-trick", { y: 24, opacity: 0, duration: 0.45, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#blk-a-group", dur, -10, 2.8);
+      ctx.ambient.float(tl, "#blk-b-group", dur, 10, 2.4, 0.8);
+      ctx.ambient.float(tl, "#mnem-art", dur, -12, 3.0);
+      ctx.ambient.pulse(tl, "#mnem-aura", dur, 1.14, 2.4, "510px 600px");
+      const dash3 = document.querySelector("#mnem-art [stroke-dasharray]");
+      if (dash3) ctx.ambient.strokeDash(tl, dash3, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

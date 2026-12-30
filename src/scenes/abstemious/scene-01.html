@@ -8,50 +8,57 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="12.140" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="12.14" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#A3E635" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABSTEMIOUS</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABSTEMIOUS</span>
       </div>
     </div>
 
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="abstemious-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#A3E635" stop-opacity="0.34"/><stop offset="100%" stop-color="#12130B" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
-    <g id="hero-float">
-      <path d="M240 340 L640 340 L600 470 Q580 510 440 510 Q300 510 280 470 Z" fill="#2E331B" stroke="#A3E635" stroke-width="7"/>
-      <ellipse cx="440" cy="340" rx="200" ry="38" fill="#232614" stroke="#A3E635" stroke-width="5"/>
-      <path d="M368 278 Q390 236 368 194" stroke="#FACC15" stroke-width="8" fill="none" stroke-linecap="round"/>
-      <path d="M440 264 Q464 218 440 168" stroke="#34D399" stroke-width="8" fill="none" stroke-linecap="round"/>
-      <path d="M512 278 Q534 236 512 194" stroke="#FACC15" stroke-width="8" fill="none" stroke-linecap="round"/>
-      <line x1="210" y1="536" x2="670" y2="536" stroke="#F59E0B" stroke-width="8" stroke-linecap="round"/>
-    </g>
-          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
-          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+            <radialGradient id="s1Aura" cx="50%" cy="48%" r="48%">
+              <stop offset="0%" stop-color="#A3E635" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#12130B" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse id="s1-aura" cx="510" cy="480" rx="410" ry="340" fill="url(#s1Aura)" />
+          <g id="s1-art">
+      <!-- Modest olive bowl with rising steam -->
+      <g id="bowl-hero">
+        <path d="M210 470 L810 470 L744 684 Q712 752 510 752 Q308 752 276 684 Z" fill="#2E331B" stroke="#A3E635" stroke-width="9"/>
+        <ellipse cx="510" cy="470" rx="300" ry="56" fill="#232614" stroke="#A3E635" stroke-width="6"/>
+        <g fill="#A3E635" opacity="0.88">
+          <ellipse cx="420" cy="462" rx="68" ry="26"/>
+          <ellipse cx="580" cy="456" rx="74" ry="28"/>
+          <circle cx="508" cy="442" r="24" fill="#FACC15"/>
+        </g>
+      </g>
+      <g id="steam-curls" fill="none" stroke-width="11" stroke-linecap="round">
+        <path d="M398 372 Q434 290 398 210" stroke="#FACC15"/>
+        <path d="M510 348 Q552 252 510 162" stroke="#34D399"/>
+        <path d="M622 372 Q658 290 622 210" stroke="#FACC15"/>
+      </g>
+      <rect x="150" y="778" width="720" height="24" rx="12" fill="#F59E0B" opacity="0.8"/></g>
         </svg>
-        <div id="co-main" class="callout-pill mint" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          SELF-RESTRAINED
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="callout-layer">
+      <div id="co-drops" class="callout-pill mint" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 780px; white-space: nowrap;">
+        ✦ MODERATE &amp; SELF-RESTRAINED
+      </div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Khane-peene aur shauq mein sanyami aur napaa-tula rehna — word hai: abstemious!"></div>
     </div>
   </div>
@@ -59,14 +66,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abstemious-scene-01", 12.140, function (tl, ctx) {
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
-      ctx.ambient.pulse(tl, "#hero-aura", 12.140, 1.09, 3.0);
-      ctx.ambient.float(tl, "#hero-float", 12.140, -8, 3.4);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 12.140, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("abstemious-scene-01", 12.14, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#abstemious-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.06);
+      tl.from("#co-drops", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#s1-art", dur, -16, 2.8);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.6, "510px 480px");
+      const dash1 = document.querySelector("#abstemious-hero-svg [stroke-dasharray]");
+      if (dash1) ctx.ambient.strokeDash(tl, dash1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

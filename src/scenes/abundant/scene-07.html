@@ -3,47 +3,53 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>abundant — Quick Recap / Self-Check</title>
+  <title>abundant — Quick Recap</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="7" data-duration="9.190" data-hero-mode="svg">
+  <div class="stage" data-scene="7" data-duration="9.19" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#22C55E" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#FACC15" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABUNDANT</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABUNDANT</span>
       </div>
     </div>
 
-    <div class="hero-stage">
-      <div class="recap-card" id="recap-card">
-        <div class="recap-badge">✓ QUICK RECAP</div>
-        <div class="recap-word">abundant <span>(adj.)</span></div>
-        <div id="rc-meaning" class="recap-row">
-          <div class="recap-row-label">MEANING</div>
-          <div class="recap-row-value">prachur matra • bharpoor, dher saara</div>
-        </div>
-        <div id="rc-hook" class="recap-row" style="border-color: #22C55E77;">
-          <div class="recap-row-label" style="color:#22C55E;">MEMORY HOOK</div>
-          <div class="recap-row-value">A BUNDLE overflowing in waves</div>
-        </div>
+    <div class="recap-stage">
+      <div class="recap-hero">
+        <svg id="abundant-recap-svg" class="hero-svg" viewBox="70 80 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
+          <g id="s7-art">
+      <g id="harvest-bowl">
+        <path d="M180 470 L840 470 L772 690 Q738 756 510 756 Q282 756 248 690 Z" fill="#1B381E" stroke="#22C55E" stroke-width="9"/>
+        <ellipse cx="510" cy="470" rx="330" ry="52" fill="#142916" stroke="#22C55E" stroke-width="5"/>
+      </g>
+      <g id="golden-heap" fill="#FACC15">
+        <circle cx="318" cy="414" r="56"/><circle cx="430" cy="368" r="64"/><circle cx="560" cy="356" r="68"/>
+        <circle cx="688" cy="402" r="58"/><circle cx="496" cy="426" r="54"/><circle cx="614" cy="436" r="50"/>
+        <circle cx="490" cy="276" r="46"/><circle cx="598" cy="264" r="40"/>
+      </g>
+      <g id="spark-leaves" fill="#34D399">
+        <circle cx="206" cy="264" r="20"/><circle cx="806" cy="252" r="24"/>
+        <circle cx="350" cy="184" r="18"/><circle cx="684" cy="176" r="18"/>
+      </g></g>
+        </svg>
+      </div>
+
+      <div class="recap-zone">
+        <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
+        <div id="rc-mean" class="recap-line"><strong>abundant (adjective)</strong> — prachur matra • bharpoor, dher saara</div>
+        <div id="rc-hook" class="recap-line" style="color:#FEF08A;">A BUNDLE overflowing in waves</div>
         <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Quick recap: abundant — prachur aur bharpoor (like A BUNDLE). Ab apne dimaag mein iska ek sentence banao."></div>
     </div>
   </div>
@@ -51,14 +57,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abundant-scene-07", 9.190, function (tl, ctx) {
-      tl.from("#recap-card", { scale: 0.9, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
-      tl.from("#rc-meaning", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
-      tl.from("#rc-hook", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 1.0);
-      tl.from("#rc-prompt", { scale: 0.85, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.5);
-      ctx.ambient.pulse(tl, "#rc-prompt", 9.190, 1.035, 2.8);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 9.190, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("abundant-scene-07", 9.19, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from("#abundant-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
+      tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+      tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#s7-art", dur, -14, 2.8);
+      ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

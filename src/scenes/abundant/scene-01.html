@@ -8,54 +8,54 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="11.530" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="11.53" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#22C55E" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#FACC15" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABUNDANT</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABUNDANT</span>
       </div>
     </div>
 
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="abundant-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#22C55E" stop-opacity="0.34"/><stop offset="100%" stop-color="#0A140B" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
-    <g id="hero-float">
-      <path d="M220 340 L660 340 L612 490 Q590 526 440 526 Q290 526 268 490 Z" fill="#1B381E" stroke="#22C55E" stroke-width="7"/>
-      <g fill="#FACC15">
-        <circle cx="310" cy="306" r="34"/><circle cx="384" cy="276" r="38"/><circle cx="468" cy="264" r="42"/>
-        <circle cx="552" cy="296" r="36"/><circle cx="440" cy="322" r="36"/><circle cx="516" cy="326" r="32"/>
-        <circle cx="352" cy="330" r="30"/><circle cx="420" cy="212" r="24"/><circle cx="496" cy="204" r="22"/>
+            <radialGradient id="s1Aura" cx="50%" cy="48%" r="48%">
+              <stop offset="0%" stop-color="#22C55E" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#0A140B" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse id="s1-aura" cx="510" cy="480" rx="410" ry="340" fill="url(#s1Aura)" />
+          <g id="s1-art">
+      <g id="harvest-bowl">
+        <path d="M180 470 L840 470 L772 690 Q738 756 510 756 Q282 756 248 690 Z" fill="#1B381E" stroke="#22C55E" stroke-width="9"/>
+        <ellipse cx="510" cy="470" rx="330" ry="52" fill="#142916" stroke="#22C55E" stroke-width="5"/>
       </g>
-      <g fill="#34D399">
-        <circle cx="230" cy="220" r="14"/><circle cx="654" cy="214" r="16"/><circle cx="330" cy="166" r="12"/>
-        <circle cx="574" cy="168" r="12"/>
+      <g id="golden-heap" fill="#FACC15">
+        <circle cx="318" cy="414" r="56"/><circle cx="430" cy="368" r="64"/><circle cx="560" cy="356" r="68"/>
+        <circle cx="688" cy="402" r="58"/><circle cx="496" cy="426" r="54"/><circle cx="614" cy="436" r="50"/>
+        <circle cx="490" cy="276" r="46"/><circle cx="598" cy="264" r="40"/>
       </g>
-    </g>
-          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
-          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+      <g id="spark-leaves" fill="#34D399">
+        <circle cx="206" cy="264" r="20"/><circle cx="806" cy="252" r="24"/>
+        <circle cx="350" cy="184" r="18"/><circle cx="684" cy="176" r="18"/>
+      </g></g>
         </svg>
-        <div id="co-main" class="callout-pill mint" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          OVERFLOWING
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="callout-layer">
+      <div id="co-drops" class="callout-pill mint" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 780px; white-space: nowrap;">
+        ✦ PLENTIFUL &amp; OVERFLOWING
+      </div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Zaroorat se bhi zyada, bharpoor aur prachur matra mein — word hai: abundant!"></div>
     </div>
   </div>
@@ -63,14 +63,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abundant-scene-01", 11.530, function (tl, ctx) {
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
-      ctx.ambient.pulse(tl, "#hero-aura", 11.530, 1.09, 3.0);
-      ctx.ambient.float(tl, "#hero-float", 11.530, -8, 3.4);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 11.530, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("abundant-scene-01", 11.53, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#abundant-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.06);
+      tl.from("#co-drops", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#s1-art", dur, -16, 2.8);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.6, "510px 480px");
+      const dash1 = document.querySelector("#abundant-hero-svg [stroke-dasharray]");
+      if (dash1) ctx.ambient.strokeDash(tl, dash1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

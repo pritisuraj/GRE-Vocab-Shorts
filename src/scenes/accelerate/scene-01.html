@@ -8,50 +8,49 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="10.840" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="10.84" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#F43F5E" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ACCELERATE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ACCELERATE</span>
       </div>
     </div>
 
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="accelerate-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#F59E0B" stop-opacity="0.34"/><stop offset="100%" stop-color="#120F0A" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="330" r="285" fill="url(#aura)"/>
-    <g id="hero-float">
-      <path d="M200 440 A240 240 0 1 1 680 440" fill="none" stroke="#33291A" stroke-width="34" stroke-linecap="round"/>
-      <path d="M200 440 A240 240 0 0 1 612 256" fill="none" stroke="#F59E0B" stroke-width="34" stroke-linecap="round"/>
-      <path d="M612 256 A240 240 0 0 1 680 440" fill="none" stroke="#F43F5E" stroke-width="34" stroke-linecap="round"/>
-      <line x1="440" y1="430" x2="604" y2="278" stroke="#FACC15" stroke-width="14" stroke-linecap="round"/>
-      <circle cx="440" cy="430" r="28" fill="#FFFBEB"/>
-      <text x="440" y="510" text-anchor="middle" fill="#FACC15" font-size="34" font-weight="900" letter-spacing="4">TURBO</text>
-    </g>
-          <line x1="440" y1="538" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
-          <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+            <radialGradient id="s1Aura" cx="50%" cy="48%" r="48%">
+              <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#120F0A" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse id="s1-aura" cx="510" cy="480" rx="410" ry="340" fill="url(#s1Aura)" />
+          <g id="s1-art">
+      <g id="speedo-hero">
+        <path d="M180 610 A330 330 0 1 1 840 610" fill="none" stroke="#33291A" stroke-width="58" stroke-linecap="round"/>
+        <path d="M180 610 A330 330 0 0 1 686 300" fill="none" stroke="#F59E0B" stroke-width="58" stroke-linecap="round"/>
+        <path d="M686 300 A330 330 0 0 1 840 610" fill="none" stroke="#F43F5E" stroke-width="58" stroke-linecap="round"/>
+        <line id="acc-needle" x1="510" y1="600" x2="736" y2="394" stroke="#FACC15" stroke-width="22" stroke-linecap="round"/>
+        <circle cx="510" cy="600" r="46" fill="#261F14" stroke="#FACC15" stroke-width="10"/>
+        <text x="510" y="742" text-anchor="middle" style="font-size:56px;fill:#FACC15" font-size="56" font-weight="900" letter-spacing="6">TURBO</text>
+      </g></g>
         </svg>
-        <div id="co-main" class="callout-pill gold" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          BOOST SPEED
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="callout-layer">
+      <div id="co-drops" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 780px; white-space: nowrap;">
+        » BOOST SPEED &amp; MOMENTUM
+      </div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Raftar aur gati tezi se badhana — word hai: accelerate!"></div>
     </div>
   </div>
@@ -59,14 +58,17 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("accelerate-scene-01", 10.840, function (tl, ctx) {
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.4);
-      ctx.ambient.pulse(tl, "#hero-aura", 10.840, 1.09, 3.0);
-      ctx.ambient.float(tl, "#hero-float", 10.840, -8, 3.4);
-      ctx.ambient.pulse(tl, ".w-hero-badge", 10.840, 1.025, 3.6);
-    }, { heroMode: "svg" });
+    window.registerScene("accelerate-scene-01", 10.84, function (tl, ctx) {
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#accelerate-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.06);
+      tl.from("#co-drops", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      ctx.ambient.float(tl, "#s1-art", dur, -16, 2.8);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.6, "510px 480px");
+      const dash1 = document.querySelector("#accelerate-hero-svg [stroke-dasharray]");
+      if (dash1) ctx.ambient.strokeDash(tl, dash1, dur, -42 * dur);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

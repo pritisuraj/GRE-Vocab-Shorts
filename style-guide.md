@@ -11,27 +11,45 @@ These rules apply to every topic, every time. Do not skip or reorder steps.
 - Rounded vector shapes, glowing accents, crisp readable typography.
 - Format: 1080x1920, 30 fps.
 
-### 1. SVG-Only Visual Architecture (NO Manual Images)
+### 1. Full-Canvas Layout & Vertical Spacing (NO Card Containers)
+- **Kill the card system:** Do NOT wrap artwork in square/rounded card boxes. Let SVG illustrations float directly on the rich, atmospheric dark full-screen gradient background.
+- **Re-centered vertical layout (1080×1920):**
+  - Top-centered `• VOCAB POWER •` glowing word badge clean near the top (`top: 68px`).
+  - Main animated SVG hero stage centered in the middle zone (**`y: 22%` to `y: 78%`** → `top: 422px`, `height: 1076px`).
+  - Live caption bar neatly near the bottom (`bottom: 84px`, full width by default).
+
+### 2. SVG-Only Visual Architecture (Rich Multi-Layer Illustrations, NO PNGs)
 - Lock `heroMode: "svg"` across ALL scenes of EVERY vocab video.
 - Never ask the user to upload custom PNG/WebP assets, never suggest `heroMode: "image"`, and do NOT create `src/scenes/<word>/assets/` folders.
-- Every single scene must feature custom-coded, animated inline SVG vector graphics, illustrations, or visual metaphors — never plain text on a dark background.
+- **100% rich, detailed multi-layer SVG vector illustrations** (characters/objects/environments with gradients, shadows, highlights, and depth). Plain labeled rectangles or empty boxes are strictly banned.
+- Match every scene's visual literally to what is being spoken:
+  - **Scene 1 (Hook + Word Intro):** Bespoke, continuously animated illustration depicting the word's core visual hook/action.
+  - **Scene 3 (Memory Trick / Sound-alike):** Dedicated animated illustration of the exact mnemonic / sound-alike association.
+  - **Scene 4 (Root Word / Etymology):** Dedicated animated illustration depicting the root origin story (branching roots / origin icon / drawing paths).
+  - **Scene 6 (Real-world Example Sentence):** Dedicated animated illustration of the exact real-world scenario described in the sentence.
+  - **Scene 7 (Quick Recap + Prompt):** **Reuse & animate the exact Scene 1 hero illustration** cleanly for visual recall.
 
-### 2. Continuous Motion & Ambient Layer (No Static Slides)
-- Every scene background includes a **deterministic** seeded drifting star/particle field (zero `Math.random()` / `Date.now()`), breathing radial glow halo, subtle vignette, and slowly rotating concentric orbital rings.
-- Every hero element must have continuous GSAP micro-animations (rotate, pulse, float, dissolve, or live meter/pressure fills via `window.hfAmbient`).
+### 3. TRUE Continuous Live Animation (Never Freeze!)
+- Nothing may freeze after the initial 1–2s entrance.
+- Every scene background includes a **deterministic** seeded drifting star/particle/dust field (zero `Math.random()` / `Date.now()`), breathing radial glow halo, subtle vignette, and continuously rotating concentric orbital rings.
+- Use looping GSAP motion across each scene's **full duration** via `window.hfAmbient`: active object movement (`sway`, `slide`, `float`, `rotate`), pulsing glows (`pulse`), animated SVG stroke dashes (`strokeDash`), drifting particles/sparks, and subtle camera drift/scale (`.hero-camera`).
 
-### 3. Reusable v2 Infographic UI Components
-- **Top-Centered Hero Word Badge (All Scenes):** Keep a large, prominent, centered rounded badge at the top of every scene: a neutral label such as `• VOCAB POWER •` (or `• DAILY VOCAB •` / `• WORD OF THE DAY •`) in small bold uppercase tracking above the huge glowing gradient target word (e.g., `ABASE`, ~84px–96px, bold, uppercase, centered with soft radial glow) so learners immediately know which word is being taught. Keep this badge consistent across ALL scenes of a video.
-- **No "GRE" Mention Anywhere (Universal Vocab):** Do NOT mention "GRE", "GRE exam", or "GRE vocab" anywhere in `text_devanagari`, `text_caption`, or on-screen visuals/badges. These videos are for all competitive exams and general vocabulary learning.
+### 4. Reusable v2 Infographic UI Components & Bug-Fix Rules
+- **Top-Centered Hero Word Badge (All Scenes):** Clean centered badge near the top with `• VOCAB POWER •` (or `• DAILY VOCAB •` / `• WORD OF THE DAY •`) in small bold uppercase tracking above the huge glowing gradient target word (e.g., `ABASE`, ~84px–96px, bold, uppercase, centered with soft radial glow). Keep identical across ALL scenes.
+- **Full Part-of-Speech Labels:** ALWAYS format labels as full words — `(verb)`, `(adjective)`, `(noun)`, `(adverb)` — never truncated forms like `(ver.)`.
+- **No "GRE" Mention Anywhere (Universal Vocab):** Do NOT mention "GRE", "GRE exam", or "GRE vocab" anywhere in `text_devanagari`, `text_caption`, or on-screen visuals/badges.
 - **Zero Scene Counters:** NEVER display `Scene 1/7`, `SCENE X •`, or any scene number badge anywhere on screen.
-- **Color-Coded Callout Pills + Dashed Leader Lines:** `.callout-pill` (`.cyan`, `.coral`, `.gold`, `.mint`) connected by thin dashed SVG leader lines pointing directly to visual features.
-- **Circular Zoom-In Loupe (`zoom karke dekho`):** `.loupe-target` + `.loupe-wrap` with yellow dashed ring and dashed yellow connector line (`renderLoupeConnector`) to highlight micro-details.
-- **Side-by-Side Comparison / Analogy Cards:** `.compare-grid` / `.compare-card` for 2-column visual metaphors.
-- **No Dotted Progress Bar:** Do NOT include any dotted progress bar (`.dot-progress`) above captions.
-- **Roman Hinglish Captions:** `.caption-v2` bottom captions with active-word gold/yellow (`#FACC15`) highlight driven by `renderTimedCaptions`. **Max 2 short lines on screen at any time** (rolling word chunks — never wrap to 3 lines).
-- **Ending Quick Recap / Self-Check Card (App-Ready — Zero Social CTAs):** These videos live inside our own learning app, NOT just social media. NEVER include "comment mein likho", "A ya B comment karo", "follow karo", "subscribe karo", or any social media engagement prompt in the voiceover or on-screen UI. Replace any binary comment prompt with a clean **Quick Recap / Self-Check** card (Word + Meaning + Mnemonic + one-line mental check like *"Ab apne dimaag mein iska ek sentence banao"* or a simple visual recap badge).
+- **Accurate Element-Anchored Connectors:** Use `window.anchorConnector(svgEl, fromEl, toEl, tl, opts)` (or element-based `renderLoupeConnector`) so dashed SVG leader/zoom lines anchor directly to actual rendered target coordinates — never hardcoded or misplaced coordinates.
+- **Prevent Text Box Overflow:** Use wrapping (`overflow-wrap: break-word`), generous padding, and `window.fitText(el)` so labels/captions never clip or touch borders.
+- **Open Comparison Layout (Synonyms & Antonyms):** Use `.compare-grid` / `.compare-col` (open atmospheric columns with top accent lines — NO heavy square/rounded card boxes).
+- **No Dotted Progress Bar:** Do NOT include any dotted progress bar (`.dot-progress`).
+- **Live Whisper Captions (Never Freeze):** `.caption-v2` bottom captions update dynamically word-by-word / phrase-by-phrase using the real per-word timestamps saved in `vocab/<LETTER>/sound/<word>.sync.json` (auto-injected by `scripts/render.mjs` as `window.__HF_SCENE_SYNC__`). Never lock a single static caption line for an entire 15–20s scene. **Max 2 short lines on screen at any time.**
+- **Ending Quick Recap / Self-Check (App-Ready — Zero Social CTAs):** NEVER include "comment mein likho", "A ya B comment karo", "follow karo", "subscribe karo", or any social media engagement prompt. Reuse the Scene 1 hero illustration + clean `.recap-zone` (Word + Meaning + Mnemonic + one-line mental check like *"Ab apne dimaag mein iska ek sentence banao"*).
 
-### 4. Mobile-First Typography Minimums (1080x1920)
+### 5. Dedicated 0.1s Thumbnail Tail
+- Append a dedicated **0.1s (3-frame) thumbnail frame** at the very end of every rendered MP4: a clean, high-impact 1080×1920 title card using the Scene 1 hero SVG illustration + glowing target word + `• VOCAB POWER •` (auto-generated by `scripts/render.mjs` if no custom `src/thumbnails/<word>.html` exists).
+
+### 6. Mobile-First Typography Minimums (1080x1920)
 All v2 UI text uses generous mobile-first sizing so shorts stay crisp and readable on small screens without overflow:
 - `.caption-v2`: **72px** (`62px` compact), `line-height: 1.18`, max 2 lines
 - `.topic-pill`: `• VOCAB POWER •` (or `• DAILY VOCAB •` / `• WORD OF THE DAY •`) eyebrow (small bold uppercase tracking — never "GRE VOCAB") above the glowing gradient target word (**84px–96px**, bold uppercase, centered with soft radial glow)

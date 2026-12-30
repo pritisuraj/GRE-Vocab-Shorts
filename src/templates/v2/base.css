@@ -1,22 +1,28 @@
 /* ============================================================================
-   HyperFrames-Shorts — Global v2 Base Stylesheet
-   Visual Standard: Konark Wheel Motion-Graphics Reference
+   GRE-Vocab-Shorts (Universal Vocab) — Global Full-Canvas v2 Base Stylesheet
    Format: 1080x1920 vertical, 30 fps, deterministic GSAP rendering
-   Usage: Link from src/scenes/<topic>/scene-XX.html via
+   Visual Rules:
+     - Full-canvas atmospheric dark gradient (NO card containers around artwork)
+     - Hero visual centered in middle zone (y: 22% to 78% -> top 422px..1498px)
+     - 100% rich multi-layer SVG illustrations (NO external PNGs)
+     - Top-centered • VOCAB POWER • glowing gradient target word badge
+     - Zero "GRE" mentions, zero social CTAs, zero scene counters
+     - Live Whisper word-by-word captions near bottom with overflow protection
+   Usage: Link from src/scenes/<word>/scene-XX.html via
           <link rel="stylesheet" href="../../templates/v2/base.css" />
-          and override ONLY the :root palette tokens per topic.
+          and override ONLY the :root palette tokens per word.
    ============================================================================ */
 
 :root {
-  /* Per-topic palette tokens (override in topic scene or local theme.css) */
+  /* Per-word palette tokens (override in theme.css or scene <style>) */
   --ground: #06181F;
   --ground-inner: #0B2D38;
   --surface: #0F313D;
   --surface-hi: #164352;
-  --border: rgba(56, 189, 248, 0.32);
+  --border: rgba(56, 189, 248, 0.34);
 
   --ink: #F8FAFC;
-  --muted: #8FB2BD;
+  --muted: #9CC0CC;
   --deep-ink: #041319;
 
   /* Accent tokens */
@@ -26,7 +32,7 @@
   --mint: #34D399;
   --glow-warm: rgba(250, 204, 21, 0.24);
   --glow-warm-soft: rgba(245, 158, 11, 0.14);
-  --glow-cool: rgba(56, 189, 248, 0.14);
+  --glow-cool: rgba(56, 189, 248, 0.16);
 
   /* Typography */
   --font-sans: "Segoe UI", "Nirmala UI", "Inter", system-ui, Arial, sans-serif;
@@ -52,7 +58,7 @@ body {
 }
 
 /* ----------------------------------------------------------------------------
-   1. Ambient Background Layer (No Static Slides)
+   1. Full-Canvas Atmospheric Background Layer (No Static Slides)
    ---------------------------------------------------------------------------- */
 .sky {
   position: absolute;
@@ -60,23 +66,23 @@ body {
   pointer-events: none;
   z-index: 0;
   background:
-    radial-gradient(640px 580px at 66% 36%, var(--glow-warm) 0%, transparent 64%),
-    radial-gradient(680px 620px at 18% 66%, var(--glow-cool) 0%, transparent 68%),
-    radial-gradient(1280px 1180px at 50% 42%, var(--ground-inner) 0%, var(--ground) 78%);
+    radial-gradient(760px 680px at 66% 42%, var(--glow-warm) 0%, transparent 66%),
+    radial-gradient(760px 700px at 20% 68%, var(--glow-cool) 0%, transparent 68%),
+    radial-gradient(1320px 1240px at 50% 48%, var(--ground-inner) 0%, var(--ground) 78%);
 }
 
 .ambient-halo {
   position: absolute;
   z-index: 1;
   left: 50%;
-  top: 760px;
-  width: 820px;
-  height: 820px;
-  margin-left: -410px;
-  margin-top: -410px;
+  top: 960px; /* Centered at y = 50% of 1920px */
+  width: 900px;
+  height: 900px;
+  margin-left: -450px;
+  margin-top: -450px;
   border-radius: 50%;
   pointer-events: none;
-  background: radial-gradient(circle, var(--glow-warm) 0%, var(--glow-warm-soft) 36%, transparent 70%);
+  background: radial-gradient(circle, var(--glow-warm) 0%, var(--glow-warm-soft) 38%, transparent 72%);
   transform-origin: center center;
 }
 
@@ -87,7 +93,7 @@ body {
   width: 1080px;
   height: 1920px;
   pointer-events: none;
-  opacity: 0.42;
+  opacity: 0.38;
 }
 
 .starfield {
@@ -119,116 +125,158 @@ body {
   z-index: 2;
   inset: 0;
   pointer-events: none;
-  background: radial-gradient(112% 88% at 50% 42%, transparent 46%, rgba(2, 9, 13, 0.72) 100%);
+  background: radial-gradient(112% 88% at 50% 48%, transparent 46%, rgba(2, 9, 13, 0.72) 100%);
 }
 
 /* ----------------------------------------------------------------------------
-   2. Clean Top Topic Pill (NO "SCENE X •" prefix)
+   2. Top-Centered Hero Word Badge (All Scenes, Zero Scene Counters)
+      • VOCAB POWER • eyebrow above the huge glowing gradient target word.
    ---------------------------------------------------------------------------- */
 .topbar-v2 {
   position: absolute;
   z-index: 6;
-  top: 78px;
-  left: 60px;
-  right: 60px;
+  top: 68px;
+  left: 56px;
+  right: 56px;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 10px;
+  text-align: center;
 }
 
+.hero-badge {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 20px 54px 24px;
+  border-radius: 40px;
+  max-width: 968px;
+  background: rgba(8, 24, 32, 0.68);
+  border: 2px solid var(--border);
+  box-shadow:
+    0 16px 40px rgba(0, 0, 0, 0.42),
+    0 0 42px var(--glow-cool),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.badge-eyebrow {
+  font-size: 24px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--cyan);
+  text-shadow: 0 0 18px var(--glow-cool);
+  white-space: nowrap;
+}
+
+.hero-word {
+  font-size: 92px;
+  line-height: 1.04;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  max-width: 880px;
+  overflow-wrap: break-word;
+  background: linear-gradient(135deg, var(--ink) 0%, var(--cyan) 50%, var(--gold) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter:
+    drop-shadow(0 0 28px var(--glow-warm))
+    drop-shadow(0 8px 20px rgba(0, 0, 0, 0.55));
+}
+
+.pos-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 24px;
+  border-radius: 999px;
+  font-size: 28px;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: var(--gold);
+  background: rgba(250, 204, 21, 0.12);
+  border: 1.5px solid rgba(250, 204, 21, 0.45);
+}
+
+/* Backwards-compatible pill class for existing scenes */
 .topic-pill {
   display: inline-flex;
   align-items: center;
-  gap: 20px;
-  padding: 22px 48px 22px 38px;
+  gap: 18px;
+  padding: 18px 44px;
   border-radius: 999px;
-  background: rgba(9, 28, 36, 0.88);
-  border: 2.5px solid rgba(56, 189, 248, 0.55);
-  box-shadow:
-    0 12px 30px rgba(0, 0, 0, 0.42),
-    0 0 28px rgba(56, 189, 248, 0.14),
-    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  max-width: 968px;
+  background: rgba(9, 28, 36, 0.82);
+  border: 2px solid var(--border);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.42), 0 0 28px var(--glow-cool);
   font-size: 46px;
   line-height: 1.08;
   font-weight: 800;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--ink);
-  white-space: nowrap;
+  text-align: center;
+  overflow-wrap: break-word;
 }
-
-.topic-pill::before {
-  content: "";
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  flex: none;
-  background: var(--coral);
-  box-shadow: 0 0 18px rgba(255, 107, 87, 0.92);
-}
-
-/* Optional subtle accent modifiers for the pill dot/border */
-.topic-pill.accent-gold { border-color: rgba(250, 204, 21, 0.6); }
-.topic-pill.accent-gold::before { background: var(--gold); box-shadow: 0 0 18px rgba(250, 204, 21, 0.9); }
-.topic-pill.accent-mint { border-color: rgba(52, 211, 153, 0.6); }
-.topic-pill.accent-mint::before { background: var(--mint); box-shadow: 0 0 18px rgba(52, 211, 153, 0.9); }
 
 /* ----------------------------------------------------------------------------
-   3. Dual-Mode Hero Stage (data-hero-mode="image" | "svg")
+   3. Full-Canvas SVG Hero Stage (NO Card Containers)
+      Centered middle zone: y = 22% (422px) to y = 78% (1498px) -> height 1076px
    ---------------------------------------------------------------------------- */
 .hero-stage {
   position: absolute;
   z-index: 3;
   left: 0;
-  top: 250px;
+  top: 422px;     /* 22% of 1920 */
   width: 1080px;
-  height: 980px;
+  height: 1076px; /* 56% of 1920 -> ends at y = 1498px (78%) */
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  pointer-events: none;
+  background: none;
+  border: none;
+  box-shadow: none;
+  transform-origin: center center;
 }
 
-.hero-img-wrap {
-  position: relative;
-  width: 900px;
-  height: 900px;
-  display: none;
+.hero-camera {
+  width: 100%;
+  height: 100%;
+  display: flex;
   align-items: center;
   justify-content: center;
   transform-origin: center center;
 }
 
-.hero-img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  display: block;
-  filter: drop-shadow(0 28px 46px rgba(0, 0, 0, 0.55));
-}
-
 .hero-svg {
   display: block;
-  width: 1080px;
-  height: 980px;
+  width: 1020px;
+  height: 1020px;
+  max-width: 100%;
+  max-height: 100%;
   overflow: visible;
   font-family: var(--font-sans);
+  filter: drop-shadow(0 26px 48px rgba(0, 0, 0, 0.45));
 }
 
-.hero-svg text { fill: var(--ink); font-size: 30px; font-weight: 700; }
-.hero-svg .svg-label { font-size: 34px; font-weight: 800; letter-spacing: 0.4px; }
+.hero-svg text { fill: var(--ink); font-size: 32px; font-weight: 700; }
+.hero-svg .svg-label { font-size: 36px; font-weight: 800; letter-spacing: 0.4px; }
 .hero-svg .svg-sublabel { font-size: 26px; font-weight: 600; fill: var(--muted); }
 .mono { font-family: var(--font-mono); }
 .pop, .spin { transform-box: fill-box; transform-origin: center; }
 .hl { transform-box: fill-box; transform-origin: left center; }
 
-/* Visibility controlled by motion.js via data-hero-mode on .stage */
-.stage[data-hero-mode="image"] .hero-img-wrap { display: flex; }
-.stage[data-hero-mode="image"] .hero-svg-fallback { display: none; }
-.stage[data-hero-mode="svg"] .hero-img-wrap { display: none; }
-.stage[data-hero-mode="svg"] .hero-svg-fallback { display: block; }
-
 /* ----------------------------------------------------------------------------
-   4. Color-Coded Callout Pills + Dashed Leader Lines
+   4. Floating Callout Pills + Accurate Anchored Leader Lines
    ---------------------------------------------------------------------------- */
 .leader-layer {
   position: absolute;
@@ -250,26 +298,29 @@ body {
   position: absolute;
   display: inline-flex;
   align-items: center;
-  gap: 16px;
-  padding: 18px 32px 18px 26px;
+  gap: 14px;
+  padding: 16px 30px;
   border-radius: 999px;
-  background: rgba(8, 25, 32, 0.92);
+  max-width: 480px;
+  background: rgba(8, 25, 32, 0.88);
   border: 2.5px solid var(--cyan);
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
-  font-size: 36px;
-  line-height: 1.12;
+  font-size: 34px;
+  line-height: 1.18;
   font-weight: 700;
   letter-spacing: 0.2px;
   color: var(--ink);
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: break-word;
 }
 
 .callout-pill .callout-sub {
   display: block;
-  font-size: 26px;
+  font-size: 24px;
   font-weight: 600;
   color: var(--muted);
-  line-height: 1.2;
+  line-height: 1.22;
 }
 
 .callout-pill::before {
@@ -284,18 +335,15 @@ body {
 
 .callout-pill.cyan { border-color: var(--cyan); }
 .callout-pill.cyan::before { background: var(--cyan); box-shadow: 0 0 12px rgba(56, 189, 248, 0.85); }
-
 .callout-pill.coral { border-color: var(--coral); }
 .callout-pill.coral::before { background: var(--coral); box-shadow: 0 0 12px rgba(255, 107, 87, 0.85); }
-
 .callout-pill.gold { border-color: var(--gold); }
 .callout-pill.gold::before { background: var(--gold); box-shadow: 0 0 12px rgba(250, 204, 21, 0.85); }
-
 .callout-pill.mint { border-color: var(--mint); }
 .callout-pill.mint::before { background: var(--mint); box-shadow: 0 0 12px rgba(52, 211, 153, 0.85); }
 
 /* ----------------------------------------------------------------------------
-   5. Circular Zoom-In Loupe ("zoom karke dekho")
+   5. Circular Zoom-In Loupe (Optional Micro-Detail Callout)
    ---------------------------------------------------------------------------- */
 .loupe-target {
   position: absolute;
@@ -317,11 +365,11 @@ body {
 
 .loupe-circle {
   position: relative;
-  width: 320px;
-  height: 320px;
+  width: 300px;
+  height: 300px;
   border-radius: 50%;
   overflow: hidden;
-  background: radial-gradient(circle at 50% 45%, #163C4A 0%, #06181F 85%);
+  background: radial-gradient(circle at 50% 45%, var(--surface-hi) 0%, var(--ground) 85%);
   border: 5px dashed var(--gold);
   box-shadow:
     0 20px 44px rgba(0, 0, 0, 0.62),
@@ -331,28 +379,28 @@ body {
   justify-content: center;
 }
 
-.loupe-circle img,
 .loupe-circle svg {
   width: 100%;
   height: 100%;
-  object-fit: cover;
   display: block;
 }
 
 .loupe-label {
   display: inline-flex;
   align-items: center;
-  gap: 14px;
-  padding: 14px 30px;
+  gap: 12px;
+  padding: 14px 28px;
   border-radius: 999px;
-  background: rgba(8, 25, 32, 0.94);
+  max-width: 380px;
+  background: rgba(8, 25, 32, 0.92);
   border: 2.5px solid var(--gold);
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
-  font-size: 32px;
-  line-height: 1.12;
+  font-size: 30px;
+  line-height: 1.16;
   font-weight: 800;
   color: var(--ink);
-  white-space: nowrap;
+  text-align: center;
+  overflow-wrap: break-word;
 }
 
 .loupe-label::before {
@@ -366,45 +414,55 @@ body {
 }
 
 /* ----------------------------------------------------------------------------
-   6. Side-by-Side Comparison / Analogy Cards
+   6. Open Atmospheric Comparison Layout (NO Square/Rounded Card Boxes)
    ---------------------------------------------------------------------------- */
 .compare-grid {
   position: absolute;
   z-index: 5;
   left: 64px;
   right: 64px;
-  top: 400px;
+  top: 460px;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 28px;
+  gap: 44px;
+  align-items: start;
 }
 
+.compare-col,
 .compare-card {
-  border-radius: 34px;
-  padding: 40px 30px;
-  background: rgba(12, 37, 46, 0.9);
-  border: 2.5px solid var(--border);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  padding: 20px 16px;
+  background: none;
+  border: none;
+  border-top: 3px solid var(--border);
+  box-shadow: none;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 22px;
+  gap: 20px;
+  overflow-wrap: break-word;
+  word-break: break-word;
 }
 
-.compare-card.left { border-color: rgba(56, 189, 248, 0.62); }
-.compare-card.right { border-color: rgba(255, 107, 87, 0.62); }
+.compare-col.left,
+.compare-card.left { border-top-color: var(--cyan); }
+.compare-col.right,
+.compare-card.right { border-top-color: var(--coral); }
 
 .compare-badge {
-  padding: 11px 26px;
+  padding: 10px 24px;
   border-radius: 999px;
   font-size: 27px;
-  line-height: 1.1;
+  line-height: 1.15;
   font-weight: 800;
   letter-spacing: 1.6px;
   text-transform: uppercase;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
+.compare-col.left .compare-badge,
 .compare-card.left .compare-badge { background: rgba(56, 189, 248, 0.16); color: var(--cyan); }
+.compare-col.right .compare-badge,
 .compare-card.right .compare-badge { background: rgba(255, 107, 87, 0.16); color: var(--coral); }
 
 .compare-media {
@@ -416,20 +474,24 @@ body {
 }
 
 .compare-title {
-  font-size: 44px;
+  font-size: 42px;
   font-weight: 800;
-  line-height: 1.14;
+  line-height: 1.18;
   color: var(--ink);
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
 
 .compare-desc {
-  font-size: 32px;
+  font-size: 30px;
   font-weight: 600;
-  line-height: 1.3;
+  line-height: 1.32;
   color: var(--muted);
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
 
-/* Live meter / pressure bar helper inside cards or hero */
+/* Live meter / pressure bar helper */
 .meter-bar {
   width: 100%;
   height: 16px;
@@ -447,48 +509,101 @@ body {
 }
 
 /* ----------------------------------------------------------------------------
-   7. Bottom Roman Hinglish Captions (Max 2 Short Lines, Gold Active Word)
-   Note: Dotted progress bar (.dot-progress) is permanently removed in v2.
+   7. Scene 7 Quick Recap / Self-Check (App-Ready — Zero Social CTAs)
+   ---------------------------------------------------------------------------- */
+.recap-zone {
+  position: absolute;
+  z-index: 6;
+  left: 72px;
+  right: 72px;
+  bottom: 290px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.recap-heading {
+  font-size: 44px;
+  line-height: 1.18;
+  font-weight: 800;
+  color: var(--gold);
+  text-shadow: 0 0 24px var(--glow-warm);
+}
+
+.recap-line {
+  font-size: 34px;
+  line-height: 1.28;
+  font-weight: 700;
+  color: var(--ink);
+  max-width: 920px;
+  overflow-wrap: break-word;
+}
+
+.recap-prompt {
+  display: inline-block;
+  padding: 16px 34px;
+  border-radius: 999px;
+  max-width: 920px;
+  background: rgba(250, 204, 21, 0.12);
+  border: 2px solid rgba(250, 204, 21, 0.55);
+  color: var(--gold);
+  font-size: 30px;
+  line-height: 1.24;
+  font-weight: 700;
+  overflow-wrap: break-word;
+}
+
+/* ----------------------------------------------------------------------------
+   8. Live Whisper Captions (Bottom Zone, Max 2 Short Lines, Overflow Safe)
    ---------------------------------------------------------------------------- */
 .caption-zone {
   position: absolute;
-  z-index: 6;
-  left: 68px;
-  right: 430px; /* Leaves clean breathing room when loupe sits bottom-right */
-  bottom: 180px;
-  padding: 20px 0;
+  z-index: 7;
+  left: 56px;
+  right: 56px;
+  bottom: 84px;
+  padding: 20px 28px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  gap: 14px;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  pointer-events: none;
 }
 
-.caption-zone.full-width {
-  right: 68px;
+.caption-zone.with-loupe {
+  right: 400px;
+  align-items: flex-start;
+  text-align: left;
 }
 
 .caption-v2 {
-  font-size: 72px;
-  line-height: 1.18;
+  font-size: var(--caption-size, 64px);
+  line-height: 1.2;
   font-weight: 800;
-  letter-spacing: -1.4px;
+  letter-spacing: -1px;
   color: var(--ink);
-  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
-  max-height: calc(72px * 1.18 * 2 + 12px);
+  text-shadow: 0 6px 18px rgba(0, 0, 0, 0.72);
+  max-width: 100%;
+  max-height: calc(var(--caption-size, 64px) * 1.2 * 2 + 24px);
   overflow: hidden;
+  overflow-wrap: break-word;
+  word-break: break-word;
   text-wrap: balance;
 }
 
 .caption-v2.compact {
-  font-size: 62px;
-  line-height: 1.18;
-  max-height: calc(62px * 1.18 * 2 + 12px);
+  --caption-size: 56px;
 }
 
 .caption-v2 .word {
   display: inline-block;
   margin-right: 0.22em;
-  color: rgba(143, 178, 189, 0.72);
+  color: rgba(156, 192, 204, 0.72);
+  transition: none;
 }
 
 .caption-v2 .word.done {
@@ -498,85 +613,6 @@ body {
 .caption-v2 .word.active {
   color: var(--gold);
   text-shadow:
-    0 4px 14px rgba(0, 0, 0, 0.65),
-    0 0 26px rgba(250, 204, 21, 0.42);
-}
-
-/* ----------------------------------------------------------------------------
-   8. Ending Binary-Choice CTA (Comment Driver)
-   ---------------------------------------------------------------------------- */
-.cta-binary {
-  position: absolute;
-  z-index: 7;
-  left: 64px;
-  right: 64px;
-  bottom: 120px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 28px;
-}
-
-.cta-question {
-  font-size: 48px;
-  line-height: 1.16;
-  font-weight: 800;
-  text-align: center;
-  color: var(--ink);
-  letter-spacing: -0.6px;
-}
-
-.cta-options {
-  width: 100%;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 24px;
-}
-
-.cta-option {
-  padding: 32px 28px;
-  border-radius: 30px;
-  text-align: center;
-  font-size: 38px;
-  line-height: 1.15;
-  font-weight: 800;
-  background: rgba(12, 37, 46, 0.94);
-  border: 3px solid var(--cyan);
-  color: var(--ink);
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
-}
-
-.cta-option.b {
-  border-color: var(--coral);
-}
-
-.cta-option .opt-key {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 54px;
-  height: 54px;
-  border-radius: 50%;
-  margin-right: 14px;
-  font-size: 30px;
-  font-weight: 900;
-  color: var(--deep-ink);
-  background: var(--cyan);
-}
-
-.cta-option.b .opt-key {
-  background: var(--coral);
-}
-
-.cta-comment-hint {
-  padding: 16px 34px;
-  border-radius: 999px;
-  background: rgba(250, 204, 21, 0.14);
-  border: 2.5px solid rgba(250, 204, 21, 0.65);
-  color: var(--gold);
-  font-size: 32px;
-  line-height: 1.1;
-  font-weight: 800;
-  letter-spacing: 1.6px;
-  text-transform: uppercase;
+    0 4px 14px rgba(0, 0, 0, 0.72),
+    0 0 28px rgba(250, 204, 21, 0.5);
 }

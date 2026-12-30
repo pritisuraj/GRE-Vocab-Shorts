@@ -1,50 +1,45 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "HyperFrames-Shorts v2 Scene Configuration",
-  "description": "Schema for per-scene v2 fields inside topics/<topic>.json (primary source) and optional src/scenes/<topic>/scene.json overrides.",
+  "title": "Vocab Power Full-Canvas v2 Scene Configuration",
+  "description": "Schema for universal vocab videos inside topics/<word>.json (SVG-only, zero GRE mentions, zero social CTAs, live Whisper captions).",
   "type": "object",
   "properties": {
-    "topicPill": {
+    "badgeEyebrow": {
       "type": "string",
-      "description": "Clean uppercase top pill title with NO 'SCENE X •' prefix (e.g., 'KONARK KA PAHIYA')."
+      "default": "• VOCAB POWER •",
+      "description": "Neutral top eyebrow label above the glowing target word (never mention 'GRE')."
+    },
+    "word": {
+      "type": "string",
+      "description": "Target vocabulary word displayed in the top-centered glowing badge (uppercase)."
+    },
+    "partOfSpeech": {
+      "type": "string",
+      "enum": ["verb", "adjective", "noun", "adverb", "preposition", "conjunction"],
+      "description": "Full part-of-speech label rendered as (verb), (adjective), (noun), or (adverb) — never truncated."
     },
     "heroMode": {
       "type": "string",
-      "enum": ["image", "svg"],
+      "enum": ["svg"],
       "default": "svg",
-      "description": "'image' loads a custom transparent PNG/WebP from ./assets/ with ambient float/zoom & warm halo (falls back to inline SVG if missing). 'svg' renders animated inline SVG directly."
-    },
-    "heroAsset": {
-      "type": "string",
-      "description": "Relative path to transparent PNG/WebP asset when heroMode is 'image' (e.g., './assets/hero-01.png')."
+      "description": "Locked to 'svg' across all scenes. External PNG/WebP assets are not used."
     },
     "callouts": {
       "type": "array",
-      "description": "Color-coded callout pills with dashed leader lines pointing to hero features.",
+      "description": "Floating color-coded callout pills connected via element-anchored dashed SVG leader lines.",
       "items": {
         "type": "object",
         "required": ["label", "color"],
         "properties": {
           "label": { "type": "string" },
           "color": { "type": "string", "enum": ["cyan", "coral", "gold", "mint"] },
-          "from": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 },
-          "to": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 }
+          "targetId": { "type": "string", "description": "DOM/SVG id of the highlighted target element." }
         }
       }
     },
-    "loupe": {
-      "type": "object",
-      "description": "Circular zoom-in loupe highlighting a micro-detail with yellow dashed ring & connector.",
-      "properties": {
-        "enabled": { "type": "boolean" },
-        "label": { "type": "string", "default": "zoom karke dekho" },
-        "asset": { "type": "string" },
-        "target": { "type": "array", "items": { "type": "number" }, "minItems": 2, "maxItems": 2 }
-      }
-    },
-    "compareCards": {
+    "compareColumns": {
       "type": "array",
-      "description": "Optional side-by-side comparison / analogy cards.",
+      "description": "Open atmospheric 2-column comparison layout (no card boxes) for synonyms & antonyms.",
       "maxItems": 2,
       "items": {
         "type": "object",
@@ -55,14 +50,26 @@
         }
       }
     },
-    "ctaBinary": {
+    "recap": {
       "type": "object",
-      "description": "Ending binary-choice prompt to drive comments.",
+      "description": "Scene 7 Quick Recap / Self-Check (zero social CTAs).",
       "properties": {
-        "question": { "type": "string" },
-        "optionA": { "type": "string" },
-        "optionB": { "type": "string" },
-        "hint": { "type": "string", "default": "COMMENT A YA B" }
+        "meaning": { "type": "string" },
+        "mnemonic": { "type": "string" },
+        "prompt": { "type": "string", "default": "Ab apne dimaag mein iska ek sentence banao" }
+      }
+    },
+    "wordTimings": {
+      "type": "array",
+      "description": "Per-word timestamps injected from vocab/<LETTER>/sound/<word>.sync.json.",
+      "items": {
+        "type": "object",
+        "required": ["word", "start", "end"],
+        "properties": {
+          "word": { "type": "string" },
+          "start": { "type": "number" },
+          "end": { "type": "number" }
+        }
       }
     }
   }

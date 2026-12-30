@@ -80,7 +80,9 @@ Every vocabulary video is **universal & app-ready**:
 - **No "GRE" mentions** anywhere in voiceover, captions, or badges (use a neutral top-centered badge like `• VOCAB POWER •`, `• DAILY VOCAB •`, or `• WORD OF THE DAY •` above the ~84px–96px glowing target word).
 - **No social CTAs** (no comment/like/follow/subscribe prompts) — end with a clean **Quick Recap / Self-Check** card.
 - **Minimum 90 seconds** (~210–250 Devanagari words) across 7 scenes: Hook → Word & Meaning → Mnemonic → Etymology → Synonyms & Antonyms → Example Sentence → Quick Recap / Self-Check.
-- **SVG-only & clean screen:** `heroMode: "svg"` locked on all scenes, no manual PNGs or `assets/` folders, zero scene counters, and letter-based audio at `vocab/<LETTER>/sound/<word>.mp3` (or `.wav`) with `<word>.sync.json`.
+- **Full-canvas SVG-only & live motion:** No card containers around artwork; rich multi-layer inline SVGs float in the middle zone (`y: 22%`–`78%`) with continuous looping GSAP animation across the full scene duration (Scene 7 reuses Scene 1's hero SVG). `heroMode: "svg"` locked, no manual PNGs or `assets/` folders, zero scene counters.
+- **Live Whisper captions & bug-free layout:** `scripts/audio-sync.mjs` writes real per-word Whisper timestamps into `vocab/<LETTER>/sound/<word>.sync.json`, and `scripts/render.mjs` auto-injects them for live word-by-word captions. Full part-of-speech labels only (`(verb)`, `(adjective)`, `(noun)`, `(adverb)`), element-anchored dashed connectors (`window.anchorConnector`), and overflow-safe sizing (`window.fitText`).
+- **0.1s thumbnail tail:** `scripts/render.mjs` appends a dedicated 0.1s high-impact title card using Scene 1's hero SVG + glowing word + `• VOCAB POWER •`.
 
 Every word goes through two steps, with a hard stop for human approval in between:
 

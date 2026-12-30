@@ -242,12 +242,12 @@ try {
 
   let alignment = { method: "proportional" };
   let boundaries = [];
+  let whisper = null;
 
   if (scenes.length > 1) {
     const expected = expectedBoundaries(weights, duration);
     const texts = sceneTexts(topicData);
     let resolved = false;
-    let whisper = null;
 
     if (alignMode !== "silence") {
       whisper = await whisperWords(audio, whisperModel);
@@ -296,7 +296,30 @@ try {
     }
   }
 
-  const syncScenes = scenes.length ? scenesFromBoundaries(boundaries, duration) : [];
+  const whisperWordList = whisper && whisper.ok && Array.isArray(whisper.words)
+    ? whisper.words.map((w) => ({
+        word: String(w.word || "").trim(),
+        start: +Number(w.start || 0).toFixed(3),
+        end: +Number(w.end || 0).toFixed(3),
+      })).filter((w) => w.word)
+    : [];
+
+  const syncScenes = scenes.length
+    ? scenesFromBoundaries(boundaries, duration).map((sc) => {
+        if (!whisperWordList.length) return sc;
+        const sceneWords = whisperWordList
+          .filter((w) => {
+            const mid = (w.start + w.end) / 2;
+            return mid >= sc.start && (sc.index === scenes.length ? mid <= sc.end + 0.25 : mid < sc.end);
+          })
+          .map((w) => ({
+            word: w.word,
+            start: +Math.max(0, w.start - sc.start).toFixed(3),
+            end: +Math.min(sc.duration, Math.max(0.05, w.end - sc.start)).toFixed(3),
+          }));
+        return sceneWords.length ? { ...sc, words: sceneWords } : sc;
+      })
+    : [];
 
   const result = {
     ok: true,
@@ -308,6 +331,7 @@ try {
     alignment,
     sceneCount: syncScenes.length,
     scenes: syncScenes,
+    wordsCount: whisperWordList.length,
     syncFile: syncScenes.length ? rel(p.syncFile) : null,
   };
 
@@ -321,6 +345,7 @@ try {
       generatedAt: new Date().toISOString(),
       alignment,
       scenes: syncScenes,
+      ...(whisperWordList.length ? { words: whisperWordList } : {}),
     });
   }
 

@@ -56,20 +56,31 @@ function isCompletePng(file) {
   } catch { return false; }
 }
 
-function planScenes(topicData, duration) {
-  const scenes = sceneList(topicData);
-  if (!scenes.length) throw new Error("Topic JSON has no scenes[] - add scenes before rendering.");
+function loadSyncData(topicData, duration) {
   const syncFile = paths(topicData.topic).syncFile;
   if (fs.existsSync(syncFile)) {
     try {
       const sync = readJson(syncFile);
-      if (Array.isArray(sync.scenes) && sync.scenes.length === scenes.length &&
-          Math.abs((sync.duration ?? 0) - duration) < 0.1) {
-        return { plan: sync.scenes.map((s, i) => ({ ...s, index: i + 1 })), source: rel(syncFile) };
+      if (Array.isArray(sync.scenes) && sync.scenes.length) {
+        return { sync, source: rel(syncFile) };
       }
-    } catch { /* fall through to computed plan */ }
+    } catch { /* fall through */ }
   }
-  return { plan: distributeScenes(scenes, duration), source: "computed from scenes" };
+  return { sync: null, source: "none" };
+}
+
+function planScenes(topicData, duration) {
+  const scenes = sceneList(topicData);
+  if (!scenes.length) throw new Error("Topic JSON has no scenes[] - add scenes before rendering.");
+  const { sync, source } = loadSyncData(topicData, duration);
+  if (sync && sync.scenes.length === scenes.length && Math.abs((sync.duration ?? 0) - duration) < 0.1) {
+    return {
+      plan: sync.scenes.map((s, i) => ({ ...s, index: i + 1 })),
+      sync,
+      source,
+    };
+  }
+  return { plan: distributeScenes(scenes, duration), sync, source: "computed from scenes" };
 }
 
 async function seek(page, time) {
@@ -139,7 +150,7 @@ function fallbackSceneHtml(topicData, palette, sceneNo, sceneCount, plan) {
 </body></html>`;
 }
 
-async function renderFrames({ topicData, palette, plan, framesDir, totalFrames, resume = false }) {
+async function renderFrames({ topicData, palette, plan, sync, framesDir, totalFrames, resume = false }) {
   ensureDir(framesDir);
   const scenesDir = paths(topicData.topic).scenesDir;
   const browser = await puppeteer.launch({ headless: true, args: ["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage"] });
@@ -148,13 +159,27 @@ async function renderFrames({ topicData, palette, plan, framesDir, totalFrames, 
   try {
     const page = await browser.newPage();
     await page.setViewport({ width: WIDTH, height: HEIGHT, deviceScaleFactor: 1 });
+    const cdp = await page.createCDPSession();
     for (let i = 0; i < plan.length; i++) {
       const sc = plan[i];
       const file = sceneHtmlPath(scenesDir, i + 1);
-      if (file) {
-        await page.goto(pathToFileURL(file).href, { waitUntil: "load" });
-      } else {
-        await page.setContent(fallbackSceneHtml(topicData, palette, i + 1, plan.length, plan), { waitUntil: "load" });
+      // Inject real Whisper scene/word timestamps before scene scripts execute
+      const payload = JSON.stringify({
+        scene: sc,
+        words: Array.isArray(sc.words) ? sc.words : [],
+        allWords: sync && Array.isArray(sync.words) ? sync.words : [],
+      });
+      const { identifier } = await cdp.send("Page.addScriptToEvaluateOnNewDocument", {
+        source: `window.__HF_SCENE_SYNC__ = ${payload};`,
+      });
+      try {
+        if (file) {
+          await page.goto(pathToFileURL(file).href, { waitUntil: "load" });
+        } else {
+          await page.setContent(fallbackSceneHtml(topicData, palette, i + 1, plan.length, plan), { waitUntil: "load" });
+        }
+      } finally {
+        await cdp.send("Page.removeScriptToEvaluateOnNewDocument", { identifier }).catch(() => {});
       }
       await page.evaluate(() => document.fonts.ready.then(() => true));
       const startFrame = Math.round(sc.start * FPS);
@@ -188,8 +213,115 @@ async function encodeFrames(framesDir, outFile) {
   ]);
 }
 
-async function makeThumbnail({ topicData, videoFile, duration, outFile }) {
-  const htmlFile = path.join(paths(topicData.topic).thumbnailsDir, `${topicData.topic}.html`);
+function buildAutoThumbnailHtml(topicData, palette, heroSvgMarkup) {
+  const word = String(topicData.word || topicData.title || topicData.topic || "").toUpperCase();
+  const eyebrow = topicData.badgeEyebrow || "• VOCAB POWER •";
+  const pos = topicData.partOfSpeech || topicData.pos || "";
+  const fullPos = pos ? String(pos).replace(/^\((.+)\)$/, "$1").trim() : "";
+  const meaning = topicData.meaningShort || topicData.meaning || topicData.subtitle || "";
+  const safeWord = escapeHtml(word);
+  const safeEyebrow = escapeHtml(eyebrow);
+  const safePos = fullPos ? `(${escapeHtml(fullPos)})` : "";
+  const safeMeaning = escapeHtml(meaning);
+
+  return `<!doctype html>
+<html lang="en"><head><meta charset="utf-8" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: ${WIDTH}px; height: ${HEIGHT}px; overflow: hidden; }
+  body {
+    background: ${palette.ground};
+    color: ${palette.ink};
+    font-family: "Segoe UI", "Nirmala UI", Arial, sans-serif;
+  }
+  .thumb {
+    position: relative; width: 100%; height: 100%;
+    display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    padding: 130px 72px 150px;
+    background:
+      radial-gradient(860px 760px at 50% 46%, ${palette.accent}3d 0%, transparent 66%),
+      radial-gradient(760px 660px at 20% 78%, ${palette.accent2}2b 0%, transparent 68%),
+      radial-gradient(1280px 1180px at 50% 42%, ${palette.ground} 0%, #03070b 92%);
+  }
+  .rings { position: absolute; inset: 0; pointer-events: none; opacity: 0.34; }
+  .head { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center; }
+  .eyebrow {
+    font-size: 28px; font-weight: 800; letter-spacing: 5px; text-transform: uppercase;
+    color: ${palette.accent2};
+    text-shadow: 0 0 24px ${palette.glow}88;
+  }
+  .word {
+    font-size: 132px; line-height: 1.02; font-weight: 900; letter-spacing: 4px; text-transform: uppercase;
+    background: linear-gradient(135deg, ${palette.ink} 0%, ${palette.accent2} 48%, ${palette.accent} 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 0 42px ${palette.glow}88) drop-shadow(0 12px 28px rgba(0,0,0,0.65));
+  }
+  .hero {
+    position: relative; z-index: 2;
+    width: 920px; height: 920px;
+    display: flex; align-items: center; justify-content: center;
+    filter: drop-shadow(0 28px 54px rgba(0,0,0,0.58));
+  }
+  .hero svg { width: 100%; height: 100%; display: block; overflow: visible; }
+  .foot {
+    position: relative; z-index: 2;
+    display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center;
+    max-width: 900px;
+  }
+  .pos {
+    font-size: 32px; font-weight: 700; color: ${palette.accent}; letter-spacing: 1px;
+  }
+  .meaning {
+    font-size: 46px; font-weight: 800; line-height: 1.22; color: ${palette.ink};
+    text-wrap: balance;
+    text-shadow: 0 6px 20px rgba(0,0,0,0.65);
+  }
+</style></head>
+<body>
+  <div class="thumb">
+    <svg class="rings" viewBox="0 0 1080 1920" fill="none">
+      <circle cx="540" cy="940" r="480" stroke="${palette.accent2}" stroke-width="2" stroke-dasharray="10 18" opacity="0.5"/>
+      <circle cx="540" cy="940" r="390" stroke="${palette.ink}" stroke-width="1.2" opacity="0.3"/>
+      <circle cx="540" cy="940" r="590" stroke="${palette.accent}" stroke-width="1.4" stroke-dasharray="6 20" opacity="0.32"/>
+    </svg>
+    <div class="head">
+      <div class="eyebrow">${safeEyebrow}</div>
+      <div class="word">${safeWord}</div>
+    </div>
+    <div class="hero">${heroSvgMarkup}</div>
+    <div class="foot">
+      ${safePos ? `<div class="pos">${safePos}</div>` : ""}
+      ${safeMeaning ? `<div class="meaning">${safeMeaning}</div>` : ""}
+    </div>
+  </div>
+</body></html>`;
+}
+
+async function extractScene1HeroSvg(scenesDir) {
+  const scene1 = sceneHtmlPath(scenesDir, 1);
+  if (!scene1) return null;
+  const browser = await puppeteer.launch({ headless: true, args: ["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage"] });
+  try {
+    const page = await browser.newPage();
+    await page.setViewport({ width: WIDTH, height: HEIGHT, deviceScaleFactor: 1 });
+    await page.goto(pathToFileURL(scene1).href, { waitUntil: "load" });
+    await page.evaluate(() => document.fonts.ready.then(() => true));
+    // Seek to a settled hero pose (~2s into scene 1) and grab the SVG markup
+    await seek(page, 2.0);
+    return await page.evaluate(() => {
+      const svg = document.querySelector(".hero-stage svg, svg.hero-svg");
+      return svg ? svg.outerHTML : null;
+    });
+  } catch {
+    return null;
+  } finally {
+    await browser.close();
+  }
+}
+
+async function makeThumbnail({ topicData, palette, videoFile, duration, outFile }) {
+  const p = paths(topicData.topic);
+  const htmlFile = path.join(p.thumbnailsDir, `${topicData.topic}.html`);
   if (fs.existsSync(htmlFile)) {
     const browser = await puppeteer.launch({ headless: true, args: ["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage"] });
     try {
@@ -203,6 +335,24 @@ async function makeThumbnail({ topicData, videoFile, duration, outFile }) {
     }
     return;
   }
+
+  // Dedicated high-impact title card using Scene 1 hero SVG + glowing word + • VOCAB POWER •
+  const heroSvg = await extractScene1HeroSvg(p.scenesDir);
+  if (heroSvg) {
+    const html = buildAutoThumbnailHtml(topicData, palette, heroSvg);
+    const browser = await puppeteer.launch({ headless: true, args: ["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage"] });
+    try {
+      const page = await browser.newPage();
+      await page.setViewport({ width: WIDTH, height: HEIGHT, deviceScaleFactor: 1 });
+      await page.setContent(html, { waitUntil: "load" });
+      await page.evaluate(() => document.fonts.ready.then(() => true));
+      await page.screenshot({ path: outFile, type: "png" });
+    } finally {
+      await browser.close();
+    }
+    return;
+  }
+
   const at = Math.max(0, Math.min(1.5, duration - 0.2));
   await run("ffmpeg", ["-y", "-ss", String(at), "-i", videoFile, "-frames:v", "1", outFile]);
 }
@@ -347,7 +497,7 @@ try {
 
     const duration = await ffprobeDuration(audio);
     const totalFrames = Math.ceil(duration * FPS);
-    const { plan, source } = planScenes(topicData, duration);
+    const { plan, sync, source } = planScenes(topicData, duration);
     plan[plan.length - 1].end = +(totalFrames / FPS).toFixed(3);
     plan[plan.length - 1].duration = +(plan[plan.length - 1].end - plan[plan.length - 1].start).toFixed(3);
 
@@ -360,7 +510,7 @@ try {
     const framesDir = path.join(workDir, "frames");
 
     try {
-      const rendered = await renderFrames({ topicData, palette, plan, framesDir, totalFrames, resume });
+      const rendered = await renderFrames({ topicData, palette, plan, sync, framesDir, totalFrames, resume });
       if (rendered !== totalFrames) throw new Error(`Rendered ${rendered} of ${totalFrames} frames.`);
 
       log("  encoding video ...");
@@ -368,7 +518,7 @@ try {
       await encodeFrames(framesDir, videoOnly);
 
       log("  creating thumbnail ...");
-      await makeThumbnail({ topicData, videoFile: videoOnly, duration, outFile: thumbPng });
+      await makeThumbnail({ topicData, palette, videoFile: videoOnly, duration, outFile: thumbPng });
 
       log("  appending 0.1s thumbnail tail ...");
       const withTail = await appendThumbnailTail(videoOnly, thumbPng, workDir);

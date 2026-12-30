@@ -8,54 +8,44 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="NaN" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="16.42" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#67E8F9" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#F87171" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABOMINABLE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABOMINABLE</span>
       </div>
     </div>
 
     
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="abominable-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           
-    <defs>
-      <radialGradient id="aura" cx="50%" cy="44%" r="48%"><stop offset="0%" stop-color="#F87171" stop-opacity="0.32"/><stop offset="100%" stop-color="#091418" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="320" r="285" fill="url(#aura)"/>
-    <g transform="translate(110, 260)" fill="#18333D" stroke="#67E8F9" stroke-opacity="0.55" stroke-width="4">
-      <polygon points="0,260 156,64 312,260"/>
-      <polygon points="180,260 364,20 548,260"/>
-      <polygon points="396,260 538,88 660,260"/>
-    </g>
-    <g id="warn-tri" transform="translate(440, 232)">
-      <polygon points="0,-108 112,86 -112,86" fill="#091418" stroke="#F87171" stroke-width="8" stroke-linejoin="round"/>
-      <rect x="-10" y="-48" width="20" height="72" rx="10" fill="#FACC15"/>
-      <circle cx="0" cy="52" r="12" fill="#FACC15"/>
-    </g>
-    <line x1="440" y1="538" x2="440" y2="634" stroke="#F87171" stroke-width="4" stroke-dasharray="10 10"/>
-    <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+      <g transform="translate(80, 360)" fill="#18333D" stroke="#67E8F9" stroke-opacity="0.6" stroke-width="5">
+        <polygon points="0,420 220,90 440,420"/>
+        <polygon points="240,420 460,20 680,420"/>
+        <polygon points="500,420 710,130 860,420"/>
+      </g>
+      <g class="am-float" transform="translate(510, 310)">
+        <polygon points="0,-166 176,136 -176,136" fill="#091418" stroke="#F87171" stroke-width="11" stroke-linejoin="round"/>
+        <rect x="-16" y="-76" width="32" height="114" rx="16" fill="#FACC15"/>
+        <circle cx="0" cy="80" r="18" fill="#FACC15"/>
+      </g>
         </svg>
-        <div id="co-main" class="callout-pill coral" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          EXTREMELY AWFUL
-        </div>
+      </div>
+    </div>
+    <div class="callout-layer">
+      <div id="co-main" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1336px; max-width: 720px; white-space: nowrap;">
+        EXTREMELY AWFUL
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Behad buri, ghatiya ya bhayanak cheez ke liye English mein ek powerful word hai: abominable!"></div>
     </div>
   </div>
@@ -63,15 +53,41 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abominable-scene-01", NaN, function (tl, ctx) {
+    window.registerScene("abominable-scene-01", 16.42, function (tl, ctx) {
+      const dur = ctx.duration;
       
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.6);
-      ctx.ambient.pulse(tl, "#hero-aura", NaN, 1.09, 3.0);
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#abominable-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
+      tl.from("#co-main", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
   
-      ctx.ambient.pulse(tl, ".w-hero-badge", NaN, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      
+      function wrapAm(el) {
+        if (el.hasAttribute("transform")) {
+          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
+          w.setAttribute("transform", el.getAttribute("transform"));
+          el.removeAttribute("transform");
+          el.parentNode.insertBefore(w, el);
+          w.appendChild(el);
+        }
+        return el;
+      }
+      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
+        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
+      });
+      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
+      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
+      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
+      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
+      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
+      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
+      document.querySelectorAll(".am-shrink-x").forEach((el) => {
+        const ox = el.getAttribute("data-origin-x") || "0";
+        const oy = el.getAttribute("data-origin-y") || "0";
+        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
+      });
+
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

@@ -8,50 +8,59 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="5" data-duration="NaN" data-hero-mode="svg">
+  <div class="stage" data-scene="5" data-duration="20.72" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#FB923C" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#FACC15" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABET</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABET</span>
       </div>
     </div>
 
     
+    <div class="realm-divider"></div>
     <div class="compare-grid">
-      <div class="compare-card syn-card" id="syn-card">
-        <div class="compare-badge">SYNONYMS</div>
-        <div class="compare-title">Push On</div>
-        <div class="word-chip-list">
-          <div class="word-chip syn-chip">assist</div>
-          <div class="word-chip syn-chip">encourage</div>
-          <div class="word-chip syn-chip">incite</div>
-          <div class="word-chip syn-chip">back</div>
+      <div id="syn-col" class="compare-col left">
+        <span class="compare-badge">SYNONYMS</span>
+        <div class="compare-media" style="width:190px;height:190px;">
+          <svg viewBox="0 0 210 210" width="190" height="190" fill="none">
+            <circle cx="105" cy="105" r="84" stroke="#FB923C" stroke-width="6" stroke-dasharray="16 12" />
+            <circle cx="105" cy="105" r="62" fill="#352315" stroke="#FB923C" stroke-width="3" />
+            <path class="am-float-sm" d="M105 56 L105 144 M105 144 L72 110 M105 144 L138 110" stroke="#FB923C" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="compare-title" style="color:#FB923C;">Incite</div>
+        <div class="open-word-list">
+          <div class="open-word-item">assist</div>
+          <div class="open-word-item">encourage</div>
+          <div class="open-word-item">incite</div>
+          <div class="open-word-item">back</div>
         </div>
       </div>
-      <div class="compare-card ant-card" id="ant-card">
-        <div class="compare-badge">ANTONYMS</div>
-        <div class="compare-title">Stop / Block</div>
-        <div class="word-chip-list">
-          <div class="word-chip ant-chip">hinder</div>
-          <div class="word-chip ant-chip">deter</div>
-          <div class="word-chip ant-chip">discourage</div>
-          <div class="word-chip ant-chip">prevent</div>
+      <div id="ant-col" class="compare-col right">
+        <span class="compare-badge">ANTONYMS</span>
+        <div class="compare-media" style="width:190px;height:190px;">
+          <svg viewBox="0 0 210 210" width="190" height="190" fill="none">
+            <circle cx="105" cy="105" r="84" stroke="#FACC15" stroke-width="6" stroke-dasharray="16 12" />
+            <circle cx="105" cy="105" r="62" fill="#352315" stroke="#FACC15" stroke-width="3" />
+            <path class="am-float-sm" d="M105 154 L105 66 M105 66 L72 100 M105 66 L138 100" stroke="#FACC15" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="compare-title" style="color:#FACC15;">Deter</div>
+        <div class="open-word-list">
+          <div class="open-word-item">hinder</div>
+          <div class="open-word-item">deter</div>
+          <div class="open-word-item">discourage</div>
+          <div class="open-word-item">prevent</div>
         </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Synonyms: assist, encourage, incite, back. Antonyms: hinder, deter, discourage, prevent."></div>
     </div>
   </div>
@@ -59,17 +68,42 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abet-scene-05", NaN, function (tl, ctx) {
+    window.registerScene("abet-scene-05", 20.72, function (tl, ctx) {
+      const dur = ctx.duration;
       
-      tl.from("#syn-card", { x: -48, opacity: 0, duration: 0.55, ease: "back.out(1.4)" }, 0.2);
-      tl.from(".syn-chip", { y: 18, opacity: 0, duration: 0.35, stagger: 0.25, ease: "power2.out" }, 0.7);
-      tl.from("#ant-card", { x: 48, opacity: 0, duration: 0.55, ease: "back.out(1.4)" }, 3.2);
-      tl.from(".ant-chip", { y: 18, opacity: 0, duration: 0.35, stagger: 0.25, ease: "power2.out" }, 3.7);
-      ctx.ambient.float(tl, "#syn-card", NaN, 6, 3.6);
-      ctx.ambient.float(tl, "#ant-card", NaN, -6, 3.6);
+      tl.from("#syn-col", { x: -46, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
+      tl.from("#ant-col", { x: 46, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.55);
+      tl.from("#syn-col .open-word-item", { y: 22, opacity: 0, duration: 0.4, stagger: 0.45, ease: "power2.out" }, 0.9);
+      tl.from("#ant-col .open-word-item", { y: 22, opacity: 0, duration: 0.4, stagger: 0.45, ease: "power2.out" }, 3.4);
   
-      ctx.ambient.pulse(tl, ".w-hero-badge", NaN, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      
+      function wrapAm(el) {
+        if (el.hasAttribute("transform")) {
+          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
+          w.setAttribute("transform", el.getAttribute("transform"));
+          el.removeAttribute("transform");
+          el.parentNode.insertBefore(w, el);
+          w.appendChild(el);
+        }
+        return el;
+      }
+      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
+        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
+      });
+      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
+      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
+      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
+      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
+      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
+      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
+      document.querySelectorAll(".am-shrink-x").forEach((el) => {
+        const ox = el.getAttribute("data-origin-x") || "0";
+        const oy = el.getAttribute("data-origin-y") || "0";
+        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
+      });
+
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

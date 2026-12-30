@@ -8,56 +8,42 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="2" data-duration="NaN" data-hero-mode="svg">
+  <div class="stage" data-scene="2" data-duration="18.39" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#9CA3AF" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABORTIVE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABORTIVE</span>
       </div>
+      <span class="pos-badge">(adjective)</span>
     </div>
 
     
-    <div class="hero-stage">
-      <div class="scene-card" id="def-card" style="padding: 52px 54px; gap: 30px; justify-content: flex-start;">
-        <svg id="def-icon" viewBox="0 0 760 220" width="760" height="220" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect x="20" y="14" width="720" height="192" rx="34" fill="#2D1614" stroke="#F59E0B77" stroke-width="2.5" />
-          <g transform="translate(88, 110)">
-            <circle cx="0" cy="0" r="46" fill="#381D1A" stroke="#F59E0B" stroke-width="3.5" />
-            <text x="0" y="16" text-anchor="middle" fill="#FACC15" font-size="48" font-weight="900">A</text>
-          </g>
-          <text x="166" y="96" fill="#FFFBEB" font-size="64" font-weight="900" letter-spacing="1.5">abortive</text>
-          <text x="166" y="148" fill="#F59E0B" font-size="30" font-weight="700" font-family="Consolas, monospace">/əˈbɔːr.tɪv/</text>
-          <rect x="556" y="54" width="156" height="58" rx="29" fill="rgba(255,255,255,0.08)" stroke="#9CA3AF" stroke-width="2.5" />
-          <text x="634" y="92" text-anchor="middle" fill="#FFFBEB" font-size="24" font-weight="800" letter-spacing="1">ADJECTIVE</text>
-          <g id="sound-bars" transform="translate(592, 134)" fill="#34D399">
-            <rect x="0" y="10" width="8" height="20" rx="4" /><rect x="16" y="2" width="8" height="36" rx="4" />
-            <rect x="32" y="8" width="8" height="24" rx="4" /><rect x="48" y="0" width="8" height="40" rx="4" />
-            <rect x="64" y="12" width="8" height="16" rx="4" /><rect x="80" y="6" width="8" height="28" rx="4" />
-          </g>
+    <div class="hero-stage" style="top: 382px; height: 760px;">
+      <div class="hero-camera">
+        <svg class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:760px;height:760px;">
+          
+      <path d="M120 710 Q420 220 900 214" stroke="#C9B0A6" stroke-opacity="0.3" stroke-width="10" stroke-dasharray="20 18" fill="none"/>
+      <path class="am-dash" d="M120 710 Q280 410 490 340" stroke="#F59E0B" stroke-width="15" stroke-linecap="round" fill="none"/>
+      <g class="am-pulse" transform="translate(490, 340)">
+        <circle cx="0" cy="0" r="88" fill="#190C0B" stroke="#F59E0B" stroke-width="11"/>
+        <text x="0" y="14" text-anchor="middle" style="fill:#FACC15" font-size="38" font-weight="900">STOP</text>
+      </g>
+      <text x="880" y="176" text-anchor="end" style="fill:#C9B0A6" font-size="32" font-weight="800" letter-spacing="3">GOAL MISSED</text>
         </svg>
-        <div id="en-box" style="width:100%; padding: 34px 40px; border-radius: 34px; background: rgba(0,0,0,0.42); border: 2px solid #F59E0B66;">
-          <div style="font-size:24px; font-weight:800; letter-spacing:0.22em; color:#F59E0B; text-transform:uppercase; margin-bottom:14px;">ENGLISH MEANING</div>
-          <div style="font-size:42px; line-height:1.28; font-weight:800; color:#FFFBEB;">Failing to produce the intended result; unsuccessful or cut short.</div>
-        </div>
-        <div id="hi-box" style="width:100%; padding: 34px 40px; border-radius: 34px; background: rgba(255,255,255,0.06); border: 2px solid #9CA3AF88;">
-          <div style="font-size:24px; font-weight:800; letter-spacing:0.22em; color:#FACC15; text-transform:uppercase; margin-bottom:14px;">HINDI TRANSLATION</div>
-          <div style="font-size:40px; line-height:1.3; font-weight:800; color:#FFFBEB;">Asafal, adhoora reh jaane wala</div>
-        </div>
       </div>
     </div>
+    <div class="def-text-zone">
+      <div id="def-ipa" class="def-ipa">/əˈbɔːr.tɪv/</div>
+      <div id="def-en" class="def-en">Failing to produce the intended result; unsuccessful or cut short.</div>
+      <div id="def-hi" class="def-hi">Asafal, adhoora reh jaane wala</div>
+    </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Abortive ek adjective hai, uh-BOR-tiv. Meaning: failing to produce a result — asafal, nishfal."></div>
     </div>
   </div>
@@ -65,16 +51,42 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abortive-scene-02", NaN, function (tl, ctx) {
+    window.registerScene("abortive-scene-02", 18.39, function (tl, ctx) {
+      const dur = ctx.duration;
       
-      tl.from("#def-card", { scale: 0.92, opacity: 0, duration: 0.55, ease: "power2.out" }, 0.1);
-      tl.from("#def-icon", { y: -20, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.35);
-      tl.from("#en-box", { x: -30, opacity: 0, duration: 0.55, ease: "power2.out" }, 1.0);
-      tl.from("#hi-box", { x: 30, opacity: 0, duration: 0.55, ease: "power2.out" }, 2.2);
-      ctx.ambient.pulse(tl, "#sound-bars", NaN, 1.08, 1.8);
+      tl.from(".hero-stage svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#def-ipa", { scale: 0.85, opacity: 0, duration: 0.45, ease: "back.out(1.6)" }, 0.45);
+      tl.from("#def-en", { y: 24, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.8);
+      tl.from("#def-hi", { y: 24, opacity: 0, duration: 0.5, ease: "power2.out" }, 1.3);
   
-      ctx.ambient.pulse(tl, ".w-hero-badge", NaN, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      
+      function wrapAm(el) {
+        if (el.hasAttribute("transform")) {
+          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
+          w.setAttribute("transform", el.getAttribute("transform"));
+          el.removeAttribute("transform");
+          el.parentNode.insertBefore(w, el);
+          w.appendChild(el);
+        }
+        return el;
+      }
+      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
+        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
+      });
+      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
+      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
+      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
+      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
+      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
+      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
+      document.querySelectorAll(".am-shrink-x").forEach((el) => {
+        const ox = el.getAttribute("data-origin-x") || "0";
+        const oy = el.getAttribute("data-origin-y") || "0";
+        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
+      });
+
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

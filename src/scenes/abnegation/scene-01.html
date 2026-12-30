@@ -8,58 +8,49 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="NaN" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="15.90" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#E879F9" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#93C5FD" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABNEGATION</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABNEGATION</span>
       </div>
     </div>
 
     
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="abnegation-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           
-    <defs>
-      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#E879F9" stop-opacity="0.32"/><stop offset="100%" stop-color="#150C1F" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="340" r="285" fill="url(#aura)"/>
-    <g transform="translate(154, 240)" opacity="0.5">
-      <rect x="0" y="34" width="144" height="126" rx="22" fill="#301D47" stroke="#C4A6CF" stroke-width="3.5"/>
-      <line x1="72" y1="34" x2="72" y2="160" stroke="#C4A6CF" stroke-width="4"/>
-      <line x1="0" y1="96" x2="144" y2="96" stroke="#C4A6CF" stroke-width="4"/>
-      <line x1="16" y1="16" x2="128" y2="176" stroke="#E879F9" stroke-width="7" stroke-linecap="round"/>
-      <text x="72" y="218" text-anchor="middle" fill="#C4A6CF" font-size="22" font-weight="800">DESIRE</text>
-    </g>
-    <path d="M340 340 L438 340 M416 320 L442 340 L416 360" stroke="#FACC15" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <g id="lantern" transform="translate(520, 186)">
-      <circle cx="96" cy="154" r="108" fill="#E879F9" opacity="0.18"/>
-      <rect x="36" y="66" width="120" height="176" rx="34" fill="#301D47" stroke="#FACC15" stroke-width="5"/>
-      <circle cx="96" cy="154" r="34" fill="#FACC15"/>
-      <text x="96" y="290" text-anchor="middle" fill="#FDF4FF" font-size="24" font-weight="800">HIGHER GOOD</text>
-    </g>
-    <line x1="440" y1="538" x2="440" y2="634" stroke="#93C5FD" stroke-width="4" stroke-dasharray="10 10"/>
-    <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+      <g transform="translate(260, 480)" opacity="0.55">
+        <rect x="-106" y="-86" width="212" height="186" rx="30" fill="#301D47" stroke="#C4A6CF" stroke-width="5"/>
+        <line x1="0" y1="-86" x2="0" y2="100" stroke="#C4A6CF" stroke-width="6"/>
+        <line x1="-106" y1="6" x2="106" y2="6" stroke="#C4A6CF" stroke-width="6"/>
+        <line x1="-88" y1="-68" x2="88" y2="82" stroke="#E879F9" stroke-width="11" stroke-linecap="round"/>
+        <text x="0" y="160" text-anchor="middle" style="fill:#C4A6CF" font-size="32" font-weight="900">DESIRE</text>
+      </g>
+      <path class="am-dash" d="M396 480 L554 480" stroke="#FACC15" stroke-width="10" stroke-dasharray="16 12"/>
+      <polygon points="584,480 542,452 542,508" fill="#FACC15"/>
+      <g class="am-float" transform="translate(740, 440)">
+        <circle class="am-pulse" cx="0" cy="0" r="154" fill="#E879F9" opacity="0.18"/>
+        <rect x="-86" y="-124" width="172" height="248" rx="48" fill="#301D47" stroke="#FACC15" stroke-width="7"/>
+        <circle cx="0" cy="0" r="48" fill="#FACC15"/>
+        <text x="0" y="198" text-anchor="middle" style="fill:#FDF4FF" font-size="30" font-weight="900">HIGHER GOOD</text>
+      </g>
         </svg>
-        <div id="co-main" class="callout-pill cyan" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          SELF-DENIAL
-        </div>
+      </div>
+    </div>
+    <div class="callout-layer">
+      <div id="co-main" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1336px; max-width: 720px; white-space: nowrap;">
+        SELF-DENIAL
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Doosron ki bhalai ke liye apni khushi aur sukh tyag dena — word hai: abnegation!"></div>
     </div>
   </div>
@@ -67,15 +58,41 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abnegation-scene-01", NaN, function (tl, ctx) {
+    window.registerScene("abnegation-scene-01", 15.90, function (tl, ctx) {
+      const dur = ctx.duration;
       
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.6);
-      ctx.ambient.pulse(tl, "#hero-aura", NaN, 1.09, 3.0);
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#abnegation-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
+      tl.from("#co-main", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
   
-      ctx.ambient.pulse(tl, ".w-hero-badge", NaN, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      
+      function wrapAm(el) {
+        if (el.hasAttribute("transform")) {
+          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
+          w.setAttribute("transform", el.getAttribute("transform"));
+          el.removeAttribute("transform");
+          el.parentNode.insertBefore(w, el);
+          w.appendChild(el);
+        }
+        return el;
+      }
+      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
+        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
+      });
+      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
+      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
+      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
+      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
+      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
+      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
+      document.querySelectorAll(".am-shrink-x").forEach((el) => {
+        const ox = el.getAttribute("data-origin-x") || "0";
+        const oy = el.getAttribute("data-origin-y") || "0";
+        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
+      });
+
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

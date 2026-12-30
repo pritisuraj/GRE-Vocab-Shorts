@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>abash — Mnemonic</title>
+  <title>abash — Memory Trick</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
@@ -12,88 +12,70 @@
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="10 16" opacity="0.38" />
-        <circle cx="540" cy="740" r="590" stroke="#FF8A5B" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.3" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="abash-topbar">
-      <div class="abash-hero-badge">
-        <div class="abash-eyebrow">• VOCAB POWER •</div>
-        <div class="abash-word">ABASH</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABASH</span>
       </div>
     </div>
 
+    
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="abash-mnem-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-            <radialGradient id="impactGlow" cx="50%" cy="46%" r="36%">
-              <stop offset="0%" stop-color="#FACC15" stop-opacity="0.48" />
-              <stop offset="55%" stop-color="#FF8A5B" stop-opacity="0.18" />
-              <stop offset="100%" stop-color="#110E24" stop-opacity="0" />
-            </radialGradient>
+            <linearGradient id="blkAG" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FF8A5B"/><stop offset="100%" stop-color="#281F4B"/>
+            </linearGradient>
+            <linearGradient id="blkBG" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#67E8F9"/><stop offset="100%" stop-color="#20183D"/>
+            </linearGradient>
           </defs>
-
-          <text x="440" y="92" text-anchor="middle" fill="#FACC15" font-size="30" font-weight="800" letter-spacing="5">MEMORY TRICK</text>
-
-          <!-- Impact burst behind collision -->
-          <circle id="impact-glow" cx="440" cy="300" r="220" fill="url(#impactGlow)" />
-
-          <!-- Starburst shockwave rays around BASH -->
-          <g id="bash-sparks" stroke="#FACC15" stroke-width="6" stroke-linecap="round">
-            <line x1="440" y1="138" x2="440" y2="178" />
-            <line x1="654" y1="176" x2="624" y2="206" />
-            <line x1="744" y1="296" x2="704" y2="296" />
-            <line x1="686" y1="420" x2="656" y2="394" />
-            <line x1="364" y1="164" x2="386" y2="198" />
+          <text x="510" y="96" text-anchor="middle" style="fill:#FACC15; font-size:38px;" font-weight="900" letter-spacing="5">MEMORY TRICK</text>
+          <g id="blk-a-group" class="am-float-sm">
+            <rect x="116" y="156" width="256" height="176" rx="34" fill="#20183D" transform="translate(0,16)"/>
+            <rect x="116" y="156" width="256" height="176" rx="34" fill="url(#blkAG)" stroke="#FFF8F0" stroke-width="4.5"/>
+            <rect x="142" y="174" width="128" height="14" rx="7" fill="#FFFFFF" opacity="0.28"/>
+            <text x="244" y="276" text-anchor="middle" style="fill:#FFF8F0; font-size:104px;" font-weight="900">A</text>
           </g>
-
-          <!-- Block A -->
-          <g id="block-a">
-            <rect x="82" y="210" width="220" height="176" rx="38" fill="#181230" stroke="#67E8F9" stroke-width="6" />
-            <text x="192" y="328" text-anchor="middle" fill="#67E8F9" font-size="110" font-weight="900">A</text>
+          <text x="426" y="272" text-anchor="middle" style="fill:#FACC15; font-size:82px;" font-weight="900">+</text>
+          <g id="blk-b-group" class="am-float-sm">
+            <rect x="480" y="156" width="424" height="176" rx="34" fill="#20183D" transform="translate(0,16)"/>
+            <rect x="480" y="156" width="424" height="176" rx="34" fill="url(#blkBG)" stroke="#FFF8F0" stroke-width="4.5"/>
+            <rect x="510" y="174" width="204" height="14" rx="7" fill="#FFFFFF" opacity="0.26"/>
+            <text x="692" y="274" text-anchor="middle" style="fill:#FFF8F0; font-size:94px;" font-weight="900" letter-spacing="4">BASH</text>
           </g>
-
-          <!-- Plus sign -->
-          <text id="plus-sign" x="346" y="324" text-anchor="middle" fill="#FACC15" font-size="76" font-weight="900">+</text>
-
-          <!-- Block BASH (colliding!) -->
-          <g id="block-bash">
-            <rect x="392" y="198" width="404" height="200" rx="42" fill="#3B1D36" stroke="#FF8A5B" stroke-width="7" />
-            <text x="594" y="330" text-anchor="middle" fill="#FED7AA" font-size="108" font-weight="900" letter-spacing="4">BASH</text>
+          
+      <g transform="translate(510, 560)">
+        <g class="am-float-sm">
+          <ellipse cx="0" cy="196" rx="330" ry="34" fill="#281F4B" opacity="0.6"/>
+          <g transform="translate(-210, 12)">
+            <circle cx="0" cy="-38" r="46" fill="#67E8F9" stroke="#CFFAFE" stroke-width="4"/>
+            <path d="M-56 128 C-56 32 56 32 56 128 Z" fill="#281F4B" stroke="#67E8F9" stroke-width="5"/>
+            <path d="M68 -68 L188 30" stroke="#FACC15" stroke-width="14" stroke-linecap="round"/>
+            <polygon points="178,30 240,6 218,72" fill="#FF8A5B"/>
           </g>
-
-          <!-- Downward arrow to blunder blush metaphor -->
-          <path d="M440 426 L440 492" stroke="#FF8A5B" stroke-width="7" stroke-linecap="round" stroke-dasharray="10 10" />
-          <polygon points="440,514 420,482 460,482" fill="#FF8A5B" />
-
-          <!-- Bottom metaphor card -->
-          <g id="meta-card">
-            <rect x="86" y="532" width="708" height="148" rx="36" fill="rgba(255,138,91,0.14)" stroke="#FF8A5B" stroke-width="3.5" />
-            <!-- Tiny blushing face on left of metaphor card -->
-            <circle cx="176" cy="606" r="42" fill="#20183D" stroke="#FED7AA" stroke-width="4" />
-            <ellipse cx="156" cy="616" rx="11" ry="7" fill="#FF7A59" opacity="0.8" />
-            <ellipse cx="196" cy="616" rx="11" ry="7" fill="#FF7A59" opacity="0.8" />
-            <circle cx="162" cy="598" r="4" fill="#FFF8F0" />
-            <circle cx="190" cy="598" r="4" fill="#FFF8F0" />
-            <path d="M164 626 Q176 618 188 626" stroke="#FED7AA" stroke-width="3.5" stroke-linecap="round" fill="none" />
-
-            <text x="248" y="596" fill="#FFF8F0" font-size="34" font-weight="800">Loud "BASH" blunder in public</text>
-            <text x="248" y="642" fill="#FDBA74" font-size="28" font-weight="700">→ instant blush &amp; embarrassment</text>
+          <g transform="translate(170, 50)">
+            <circle cx="0" cy="-32" r="76" fill="#20183D" stroke="#FF8A5B" stroke-width="6"/>
+            <ellipse cx="-38" cy="-18" rx="22" ry="14" fill="#FF8A5B" opacity="0.85"/>
+            <ellipse cx="38" cy="-18" rx="22" ry="14" fill="#FF8A5B" opacity="0.85"/>
+            <path d="M-24 16 Q0 0 24 16" stroke="#FFF8F0" stroke-width="7" stroke-linecap="round" fill="none"/>
+            <text x="0" y="106" text-anchor="middle" style="fill:#FACC15; font-size:32px;" font-weight="900">BLUSHES!</text>
           </g>
+        </g>
+      </g>
         </svg>
-
-        <div id="co-ab" class="callout-pill gold" style="bottom: 36px; left: 50%; transform: translateX(-50%);">
-          A + BASH = AWKWARD BLUSH
-        </div>
+      </div>
+    </div>
+    <div class="callout-layer">
+      <div id="co-trick" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1384px; max-width: 780px; white-space: nowrap;">
+        blunder causes blush
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Trick suno: Abash ko todo, A + BASH. Sabke saamne ek bash blunder aur aap turant sharminda!"></div>
     </div>
   </div>
@@ -102,17 +84,40 @@
   <script src="../../templates/v2/motion.js"></script>
   <script>
     window.registerScene("abash-scene-03", 15.66, function (tl, ctx) {
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.1);
-      tl.from("#block-a", { x: -120, opacity: 0, duration: 0.65, ease: "back.out(1.6)" }, 0.45);
-      tl.from("#plus-sign", { scale: 0, opacity: 0, duration: 0.35, ease: "back.out(2)", transformOrigin: "346px 300px" }, 0.95);
-      tl.from("#block-bash", { x: 160, opacity: 0, duration: 0.55, ease: "back.out(1.8)" }, 1.15);
-      tl.from("#bash-sparks", { scale: 0.4, opacity: 0, duration: 0.4, ease: "power2.out", transformOrigin: "590px 296px" }, 1.58);
-      tl.from("#meta-card", { y: 36, opacity: 0, duration: 0.55, ease: "power2.out" }, 2.1);
-      tl.from("#co-ab", { y: 24, opacity: 0, duration: 0.45, ease: "back.out(1.6)" }, 2.5);
-      ctx.ambient.pulse(tl, "#impact-glow", 15.66, 1.14, 2.4);
-      ctx.ambient.float(tl, "#block-bash", 15.66, -6, 2.8);
-      ctx.ambient.pulse(tl, ".abash-hero-badge", 15.66, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      const dur = ctx.duration;
+      
+      tl.from("#blk-a-group", { x: -70, opacity: 0, duration: 0.55, ease: "back.out(1.6)" }, 0.1);
+      tl.from("#blk-b-group", { y: -110, opacity: 0, duration: 0.72, ease: "bounce.out" }, 0.35);
+      tl.from("#co-trick", { y: 24, opacity: 0, duration: 0.45, ease: "back.out(1.7)" }, 1.2);
+  
+      
+      function wrapAm(el) {
+        if (el.hasAttribute("transform")) {
+          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
+          w.setAttribute("transform", el.getAttribute("transform"));
+          el.removeAttribute("transform");
+          el.parentNode.insertBefore(w, el);
+          w.appendChild(el);
+        }
+        return el;
+      }
+      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
+        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
+      });
+      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
+      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
+      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
+      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
+      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
+      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
+      document.querySelectorAll(".am-shrink-x").forEach((el) => {
+        const ox = el.getAttribute("data-origin-x") || "0";
+        const oy = el.getAttribute("data-origin-y") || "0";
+        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
+      });
+
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

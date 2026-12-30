@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>abbreviate — Quick Recap & Self-Check</title>
+  <title>abbreviate — Quick Recap</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
@@ -12,43 +12,59 @@
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#4ADE80" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.38" />
-        <circle cx="540" cy="740" r="590" stroke="#FACC15" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.3" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="abbrev-topbar">
-      <div class="abbrev-hero-badge">
-        <div class="abbrev-eyebrow">• VOCAB POWER •</div>
-        <div class="abbrev-word">ABBREVIATE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABBREVIATE</span>
       </div>
     </div>
 
-    <div class="hero-stage">
-      <div class="recap-card" id="recap-card">
-        <div class="recap-badge">✓ QUICK RECAP</div>
-        <div class="recap-word">abbreviate <span>(v.)</span></div>
-
-        <div id="rc-meaning" class="recap-row">
-          <div class="recap-row-label">MEANING</div>
-          <div class="recap-row-value">chhota karna • sankshep mein likhna</div>
-        </div>
-
-        <div id="rc-hook" class="recap-row" style="border-color: rgba(74,222,128,0.46);">
-          <div class="recap-row-label" style="color:#4ADE80;">MEMORY HOOK</div>
-          <div class="recap-row-value">A + BRIEF (Brev) = make it short</div>
-        </div>
-
-        <div id="rc-prompt" class="recap-prompt">
-          Ab apne dimaag mein iska ek sentence banao
-        </div>
+    
+    <div class="recap-stage">
+      <div class="recap-hero">
+        <svg id="abbreviate-recap-svg" class="hero-svg" viewBox="70 80 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:860px;height:auto;">
+          
+      <g class="am-float-sm" transform="translate(510, 210)">
+        <rect x="-380" y="-86" width="760" height="172" rx="34" fill="#153329" stroke="#FACC15" stroke-width="5"/>
+        <text x="0" y="26" text-anchor="middle" style="fill:#FEF3C7" font-size="76" font-weight="900" letter-spacing="10">DOCTOR</text>
+        <line x1="-110" y1="-110" x2="-110" y2="110" stroke="#FACC15" stroke-width="6" stroke-dasharray="12 10"/>
+      </g>
+      <g class="am-sway" transform="translate(400, 396)">
+        <path d="M-46 -38 L54 44" stroke="#FACC15" stroke-width="14" stroke-linecap="round"/>
+        <path d="M-46 44 L54 -38" stroke="#FACC15" stroke-width="14" stroke-linecap="round"/>
+        <circle cx="-68" cy="-54" r="24" stroke="#4ADE80" stroke-width="8" fill="none"/>
+        <circle cx="-68" cy="60" r="24" stroke="#4ADE80" stroke-width="8" fill="none"/>
+      </g>
+      <g class="am-float" transform="translate(510, 620)">
+        <g transform="translate(-260, 0)">
+          <rect x="-118" y="-84" width="236" height="168" rx="34" fill="#102820" stroke="#4ADE80" stroke-width="6"/>
+          <text x="0" y="20" text-anchor="middle" style="fill:#F2FFF8" font-size="74" font-weight="900">Dr.</text>
+          <text x="0" y="64" text-anchor="middle" style="fill:#8FB8A5" font-size="24" font-weight="700">Doctor</text>
+        </g>
+        <g transform="translate(0, 0)">
+          <rect x="-118" y="-84" width="236" height="168" rx="34" fill="#102820" stroke="#A3E635" stroke-width="6"/>
+          <text x="0" y="20" text-anchor="middle" style="fill:#F2FFF8" font-size="74" font-weight="900">Mr.</text>
+          <text x="0" y="64" text-anchor="middle" style="fill:#8FB8A5" font-size="24" font-weight="700">Mister</text>
+        </g>
+        <g transform="translate(260, 0)">
+          <rect x="-118" y="-84" width="236" height="168" rx="34" fill="#102820" stroke="#FACC15" stroke-width="6"/>
+          <text x="0" y="20" text-anchor="middle" style="fill:#FACC15" font-size="68" font-weight="900">etc.</text>
+          <text x="0" y="64" text-anchor="middle" style="fill:#8FB8A5" font-size="24" font-weight="700">Et cetera</text>
+        </g>
+      </g>
+        </svg>
+      </div>
+      <div class="recap-zone">
+        <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
+        <div id="rc-mean" class="recap-line"><strong>abbreviate (verb)</strong> — chhota karna • sankshep mein likhna</div>
+        <div id="rc-hook" class="recap-line" style="color:#4ADE80;"><strong>A + BRIEF</strong> = brief / brev = short</div>
+        <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Quick recap: abbreviate, yaad rakho BRIEF — chhota karna. Ab apne dimaag mein iska ek sentence banao."></div>
     </div>
   </div>
@@ -57,13 +73,43 @@
   <script src="../../templates/v2/motion.js"></script>
   <script>
     window.registerScene("abbreviate-scene-07", 13.33, function (tl, ctx) {
-      tl.from("#recap-card", { scale: 0.9, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
-      tl.from("#rc-meaning", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
-      tl.from("#rc-hook", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 1.0);
-      tl.from("#rc-prompt", { scale: 0.85, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.5);
-      ctx.ambient.pulse(tl, "#rc-prompt", 13.33, 1.035, 2.8);
-      ctx.ambient.pulse(tl, ".abbrev-hero-badge", 13.33, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      const dur = ctx.duration;
+      
+      tl.from("#abbreviate-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
+      tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+      tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+  
+      
+      function wrapAm(el) {
+        if (el.hasAttribute("transform")) {
+          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
+          w.setAttribute("transform", el.getAttribute("transform"));
+          el.removeAttribute("transform");
+          el.parentNode.insertBefore(w, el);
+          w.appendChild(el);
+        }
+        return el;
+      }
+      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
+        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
+      });
+      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
+      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
+      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
+      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
+      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
+      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
+      document.querySelectorAll(".am-shrink-x").forEach((el) => {
+        const ox = el.getAttribute("data-origin-x") || "0";
+        const oy = el.getAttribute("data-origin-y") || "0";
+        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
+      });
+
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

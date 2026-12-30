@@ -1,344 +1,107 @@
 /* ============================================================================
-   Topic Theme Override: abbreviate (Deep Emerald-Obsidian + Mint Green + Amber Gold)
-   Inherits src/templates/v2/base.css — SVG-Only, Zero Scene Counters,
-   Universal Vocab Badge, App-Ready Quick Recap (Zero Social CTAs).
+   Topic Theme Override: abbreviate — Minimal Typography & Editorial Press Studio
+   Inherits src/templates/v2/base.css — Full-Canvas, ZERO Card Boxes,
+   NO cosmic stars/rings, Global Mobile-First Typography.
    ============================================================================ */
 
 :root {
   --ground: #081410;
   --ground-inner: #102820;
   --surface: #153329;
-  --surface-hi: #1D4538;
-  --border: rgba(216, 250, 232, 0.16);
-
+  --surface-hi: #153329;
+  --border: rgba(74, 222, 128, 0.45);
   --ink: #F2FFF8;
   --muted: #8FB8A5;
-  --deep-ink: #040D0A;
-
-  --cyan: #5EEAD4;
+  --deep-ink: #081410;
+  --cyan: #4ADE80;
   --coral: #FBBF24;
-  --coral-soft: #FDE68A;
-  --amber: #FBBF24;
   --gold: #FACC15;
-  --mint: #4ADE80;
-  --lime: #A3E635;
-
-  --glow-warm: rgba(251, 191, 36, 0.2);
-  --glow-warm-soft: rgba(163, 230, 53, 0.14);
-  --glow-cool: rgba(74, 222, 128, 0.22);
+  --mint: #A3E635;
+  --glow-warm: rgba(250, 204, 21, 0.22);
+  --glow-warm-soft: rgba(251, 191, 36, 0.14);
+  --glow-cool: rgba(74, 222, 128, 0.18);
 }
+
+.sky {
+  background:
+    radial-gradient(880px 720px at 50% 18%, rgba(250, 204, 21, 0.16) 0%, transparent 62%),
+    radial-gradient(760px 680px at 16% 68%, rgba(74, 222, 128, 0.17) 0%, transparent 66%),
+    radial-gradient(760px 680px at 84% 70%, rgba(251, 191, 36, 0.18) 0%, transparent 66%),
+    linear-gradient(180deg, #102820 0%, #153329 46%, #081410 100%);
+}
+
+/* Subtle atmospheric motes instead of space stars/crosses */
+.star-plus { display: none !important; }
+.star-dot { background: #FACC15 !important; opacity: 0.22; }
+.concentric-rings { display: none !important; }
 
 .vignette {
-  background: radial-gradient(112% 88% at 50% 42%, transparent 46%, rgba(3, 10, 8, 0.82) 100%);
+  background: radial-gradient(112% 88% at 50% 48%, transparent 48%, rgba(0, 0, 0, 0.74) 100%);
 }
 
-/* Top-Centered Glowing Hero Word Badge (NO scene counter, NO "GRE") */
-.abbrev-topbar {
-  position: absolute;
-  z-index: 8;
-  top: 76px;
-  left: 0;
-  right: 0;
-  display: flex;
-  justify-content: center;
-  pointer-events: none;
+.hero-badge {
+  background: linear-gradient(165deg, #153329E6 0%, #081410F2 100%);
+  border: 2.5px solid rgba(74, 222, 128, 0.58);
+  box-shadow: 0 18px 44px rgba(0,0,0,0.56), 0 0 54px rgba(74, 222, 128, 0.24), inset 0 1px 0 rgba(255,255,255,0.14);
+}
+.badge-eyebrow { color: var(--gold); text-shadow: 0 0 16px rgba(250, 204, 21, 0.45); }
+.hero-word {
+  font-size: 78px;
+  background: linear-gradient(125deg, #F2FFF8 0%, #FACC15 46%, #4ADE80 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 0 28px rgba(74, 222, 128, 0.42)) drop-shadow(0 8px 20px rgba(0,0,0,0.6));
 }
 
-.abbrev-hero-badge {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-  padding: 20px 64px 24px;
-  border-radius: 44px;
-  background: linear-gradient(165deg, rgba(21, 51, 41, 0.95) 0%, rgba(8, 20, 16, 0.97) 100%);
-  border: 2.5px solid rgba(74, 222, 128, 0.56);
-  box-shadow:
-    0 22px 64px rgba(0, 0, 0, 0.62),
-    0 0 84px rgba(74, 222, 128, 0.26),
-    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+.callout-pill { font-size: 36px; background: rgba(0,0,0,0.68); }
+.callout-pill.gold { background: rgba(250, 204, 21, 0.16); border-color: #FACC15; color: #FEF3C7; box-shadow: 0 14px 34px rgba(0,0,0,0.5), 0 0 30px rgba(250, 204, 21, 0.26); }
+.callout-pill.coral { background: rgba(251, 191, 36, 0.18); border-color: #FBBF24; color: #F2FFF8; box-shadow: 0 14px 34px rgba(0,0,0,0.5), 0 0 30px rgba(251, 191, 36, 0.28); }
+.callout-pill.cyan { background: rgba(74, 222, 128, 0.16); border-color: #4ADE80; color: #F2FFF8; box-shadow: 0 14px 34px rgba(0,0,0,0.5), 0 0 30px rgba(74, 222, 128, 0.28); }
+
+/* Scene 2 Open Definition Zone (NO Card Boxes) */
+.def-text-zone {
+  position: absolute; z-index: 6; left: 68px; right: 68px; bottom: 266px;
+  display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px;
+}
+.def-ipa {
+  display: inline-flex; align-items: center; gap: 16px; padding: 12px 36px; border-radius: 999px;
+  background: rgba(250, 204, 21, 0.14); border: 2.5px solid rgba(250, 204, 21, 0.64);
+  font-size: 38px; font-weight: 800; color: #FEF08A;
+}
+.def-en { font-size: 48px; line-height: 1.26; font-weight: 800; color: #F2FFF8; max-width: 940px; text-shadow: 0 6px 18px rgba(0,0,0,0.68); }
+.def-hi { font-size: 44px; line-height: 1.32; font-weight: 700; color: #A3E635; max-width: 930px; text-shadow: 0 4px 14px rgba(0,0,0,0.64); }
+
+/* Scene 5 Open Dual-Column Status Split (NO Card Boxes) */
+.compare-grid { top: 452px; left: 56px; right: 56px; gap: 64px; }
+.compare-col.left { border-top: 5px solid #4ADE80; }
+.compare-col.right { border-top: 5px solid #FBBF24; }
+.compare-col.left .compare-badge { background: rgba(74, 222, 128, 0.18); color: #F2FFF8; border: 2px solid rgba(74, 222, 128, 0.54); }
+.compare-col.right .compare-badge { background: rgba(251, 191, 36, 0.18); color: #F2FFF8; border: 2px solid rgba(251, 191, 36, 0.54); }
+.open-word-list { display: flex; flex-direction: column; gap: 20px; width: 100%; margin-top: 8px; }
+.open-word-item { font-size: 46px; font-weight: 800; line-height: 1.15; padding-bottom: 14px; border-bottom: 2px solid rgba(255,255,255,0.14); }
+.compare-col.left .open-word-item { color: #F2FFF8; }
+.compare-col.right .open-word-item { color: #F2FFF8; }
+.realm-divider {
+  position: absolute; z-index: 4; left: 50%; top: 472px; bottom: 300px; width: 3px; margin-left: -1.5px;
+  background: linear-gradient(180deg, rgba(250, 204, 21,0) 0%, rgba(250, 204, 21,0.55) 28%, rgba(250, 204, 21,0.35) 72%, rgba(250, 204, 21,0) 100%);
 }
 
-.abbrev-eyebrow {
-  font-size: 26px;
-  font-weight: 800;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--gold);
+/* Scene 6 Open Centered Example Typography (NO Loupe) */
+.example-text-zone {
+  position: absolute; z-index: 6; left: 56px; right: 56px; top: 344px;
+  display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px;
 }
+.example-eyebrow { font-size: 28px; font-weight: 800; letter-spacing: 5px; text-transform: uppercase; color: var(--gold); }
+.example-sentence { font-size: 54px; line-height: 1.28; font-weight: 800; color: #F2FFF8; max-width: 950px; text-shadow: 0 6px 20px rgba(0,0,0,0.72); }
+.example-highlight {
+  display: inline-block; padding: 2px 18px; border-radius: 18px; color: #F2FFF8;
+  background: rgba(74, 222, 128, 0.34); border: 3.5px solid var(--gold);
+  box-shadow: 0 0 32px rgba(250, 204, 21, 0.5);
+}
+.example-hi { font-size: 44px; line-height: 1.35; font-weight: 700; color: #8FB8A5; max-width: 940px; text-shadow: 0 4px 16px rgba(0,0,0,0.72); }
 
-.abbrev-word {
-  font-size: 84px;
-  line-height: 0.96;
-  font-weight: 900;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  background: linear-gradient(120deg, #F2FFF8 0%, #BBF7D0 38%, #4ADE80 74%, #A3E635 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  filter: drop-shadow(0 0 38px rgba(74, 222, 128, 0.52));
-}
-
-/* Central Hero Card Shell */
-.hero-stage {
-  top: 290px;
-  height: 980px;
-}
-
-.scene-card {
-  position: relative;
-  width: 948px;
-  height: 850px;
-  border-radius: 56px;
-  background: linear-gradient(165deg, rgba(21, 51, 41, 0.92) 0%, rgba(8, 20, 16, 0.96) 100%);
-  border: 2.5px solid var(--border);
-  box-shadow:
-    0 32px 84px rgba(0, 0, 0, 0.64),
-    inset 0 1px 0 rgba(255, 255, 255, 0.09);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-}
-
-/* Callout pill overrides for high contrast on emerald-obsidian */
-.callout-pill {
-  background: rgba(10, 26, 20, 0.94);
-  font-size: 36px;
-}
-
-.callout-pill.mint {
-  background: rgba(74, 222, 128, 0.16);
-  color: #DCFCE7;
-  border-color: var(--mint);
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5), 0 0 38px rgba(74, 222, 128, 0.3);
-}
-
-.callout-pill.gold {
-  background: rgba(250, 204, 21, 0.15);
-  color: #FEF08A;
-  border-color: var(--gold);
-}
-
-.callout-pill.cyan {
-  background: rgba(94, 234, 212, 0.14);
-  color: #CCFBF1;
-  border-color: var(--cyan);
-}
-
-/* Scene 5: Compare Grid Overrides */
-.compare-grid {
-  top: 380px;
-  left: 60px;
-  right: 60px;
-  gap: 30px;
-}
-
-.compare-card {
-  background: linear-gradient(165deg, rgba(21, 51, 41, 0.94) 0%, rgba(8, 20, 16, 0.96) 100%);
-  border-radius: 40px;
-  padding: 44px 30px 48px;
-  gap: 24px;
-}
-
-.compare-card.syn-card {
-  border-color: rgba(74, 222, 128, 0.72);
-  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.55), 0 0 42px rgba(74, 222, 128, 0.2);
-}
-
-.compare-card.ant-card {
-  border-color: rgba(251, 191, 36, 0.72);
-  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.55), 0 0 42px rgba(251, 191, 36, 0.18);
-}
-
-.compare-card.syn-card .compare-badge {
-  background: rgba(74, 222, 128, 0.16);
-  color: #DCFCE7;
-  border: 2px solid rgba(74, 222, 128, 0.48);
-}
-
-.compare-card.ant-card .compare-badge {
-  background: rgba(251, 191, 36, 0.16);
-  color: #FEF3C7;
-  border: 2px solid rgba(251, 191, 36, 0.48);
-}
-
-.word-chip-list {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  width: 100%;
-}
-
-.word-chip {
-  padding: 14px 20px;
-  border-radius: 20px;
-  font-size: 34px;
-  font-weight: 800;
-  letter-spacing: 0.02em;
-  color: var(--ink);
-  text-align: center;
-}
-
-.syn-card .word-chip {
-  background: rgba(74, 222, 128, 0.13);
-  border: 1.5px solid rgba(74, 222, 128, 0.36);
-}
-
-.ant-card .word-chip {
-  background: rgba(251, 191, 36, 0.13);
-  border: 1.5px solid rgba(251, 191, 36, 0.36);
-}
-
-/* Scene 6: Example Sentence Frame + Loupe */
-.sentence-card {
-  width: 948px;
-  padding: 58px 54px;
-  border-radius: 52px;
-  background: linear-gradient(165deg, rgba(21, 51, 41, 0.94) 0%, rgba(8, 20, 16, 0.96) 100%);
-  border: 2.5px solid rgba(250, 204, 21, 0.48);
-  box-shadow: 0 28px 72px rgba(0, 0, 0, 0.62), 0 0 56px rgba(74, 222, 128, 0.16);
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
-  position: relative;
-}
-
-.sentence-eyebrow {
-  font-size: 26px;
-  font-weight: 800;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-
-.sentence-en {
-  font-size: 52px;
-  line-height: 1.3;
-  font-weight: 800;
-  color: var(--ink);
-}
-
-.sentence-en .glow-word {
-  display: inline-block;
-  padding: 4px 16px;
-  border-radius: 18px;
-  background: rgba(74, 222, 128, 0.22);
-  border: 3px solid var(--gold);
-  color: #DCFCE7;
-  box-shadow: 0 0 34px rgba(250, 204, 21, 0.4);
-}
-
-.sentence-divider {
-  width: 100%;
-  height: 2px;
-  background: linear-gradient(90deg, rgba(74, 222, 128, 0.65), rgba(251, 191, 36, 0.45), transparent);
-}
-
-.sentence-hi {
-  font-size: 38px;
-  line-height: 1.38;
-  font-weight: 700;
-  color: #CBE8DA;
-}
-
-/* Scene 7: Clean Quick Recap / Self-Check Card (ZERO Social CTAs) */
-.recap-card {
-  width: 948px;
-  padding: 54px 52px 58px;
-  border-radius: 52px;
-  background: linear-gradient(165deg, rgba(21, 51, 41, 0.95) 0%, rgba(8, 20, 16, 0.97) 100%);
-  border: 2.5px solid rgba(74, 222, 128, 0.56);
-  box-shadow:
-    0 32px 84px rgba(0, 0, 0, 0.64),
-    0 0 64px rgba(74, 222, 128, 0.16);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 28px;
-}
-
-.recap-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-  padding: 14px 36px;
-  border-radius: 999px;
-  background: rgba(74, 222, 128, 0.15);
-  border: 2px solid var(--mint);
-  font-size: 28px;
-  font-weight: 800;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: #DCFCE7;
-}
-
-.recap-word {
-  font-size: 70px;
-  font-weight: 900;
-  letter-spacing: 0.03em;
-  color: var(--ink);
-}
-
-.recap-word span {
-  font-size: 36px;
-  font-weight: 700;
-  color: var(--amber);
-}
-
-.recap-row {
-  width: 100%;
-  padding: 24px 30px;
-  border-radius: 28px;
-  background: rgba(8, 20, 16, 0.74);
-  border: 2px solid var(--border);
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.recap-row-label {
-  font-size: 24px;
-  font-weight: 800;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-
-.recap-row-value {
-  font-size: 36px;
-  line-height: 1.28;
-  font-weight: 700;
-  color: var(--ink);
-}
-
-.recap-prompt {
-  margin-top: 8px;
-  padding: 22px 36px;
-  border-radius: 999px;
-  background: rgba(250, 204, 21, 0.14);
-  border: 2.5px solid rgba(250, 204, 21, 0.72);
-  color: #FEF08A;
-  font-size: 32px;
-  line-height: 1.25;
-  font-weight: 800;
-}
-
-/* Bottom Caption Zone */
-.caption-zone {
-  bottom: 140px;
-}
-
-.caption-zone.full-width {
-  left: 68px;
-  right: 68px;
-}
-
-.caption-v2 {
-  text-align: center;
-  font-size: 66px;
-  line-height: 1.2;
-  max-height: calc(66px * 1.2 * 2 + 12px);
-}
+/* Scene 7 balanced recap override */
+.recap-stage { top: 308px; bottom: 252px; gap: 36px; }
+.recap-hero svg { max-height: 660px; }
+.recap-zone { gap: 18px; }
+.recap-line { font-size: 42px; }
+.recap-prompt { font-size: 38px; }

@@ -3,51 +3,45 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>abhor — Example Sentence</title>
+  <title>abhor — Real-World Example</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="6" data-duration="NaN" data-hero-mode="svg">
+  <div class="stage" data-scene="6" data-duration="18.04" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#F43F5E" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#FDBA74" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABHOR</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABHOR</span>
       </div>
     </div>
 
     
-    <div class="hero-stage" style="align-items: flex-start; padding-top: 70px;">
-      <div class="sentence-card" id="sent-card">
-        <div class="sentence-eyebrow">• IN A REAL SENTENCE •</div>
-        <div class="sentence-en">“Most honest citizens <span id="glow-target" class="glow-word">abhor</span> corruption because it harms the entire nation.”</div>
-        <div class="sentence-divider"></div>
-        <div class="sentence-hi">Zyadatar imaandar naagrik bhrashtachar se ghrina karte hain kyunki yeh poore desh ko nuksaan pahunchata hai.</div>
-      </div>
+    <div class="example-text-zone">
+      <div class="example-eyebrow">EXAMPLE SENTENCE</div>
+      <div class="example-sentence">“Most honest citizens <span id="glow-w" class="example-highlight">abhor</span> corruption because it harms the entire nation.”</div>
+      <div class="example-hi">Zyadatar imaandar naagrik bhrashtachar se ghrina karte hain kyunki yeh poore desh ko nuksaan pahunchata hai.</div>
     </div>
-    <svg class="leader-layer" id="loupe-svg" viewBox="0 0 1080 1920" fill="none"></svg>
-    <div class="loupe-wrap" id="loupe-wrap" style="right: 78px; bottom: 370px;">
-      <div class="loupe-circle" style="width: 268px; height: 268px; background: radial-gradient(circle at 50% 45%, #351515 0%, #160808 88%);">
-        <svg viewBox="0 0 268 268" width="268" height="268" fill="none">
-          <text x="134" y="122" text-anchor="middle" fill="#FFF1F2" font-size="48" font-weight="900">abhor</text>
-          <text x="134" y="168" text-anchor="middle" fill="#FACC15" font-size="22" font-weight="800">VERB</text>
+    <div class="hero-stage" style="top: 868px; height: 700px;">
+      <div class="hero-camera">
+        <svg class="hero-svg" viewBox="0 0 1020 640" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:1020px;height:640px;">
+          
+      <g transform="translate(510, 290)">
+        <path d="M0 -150 L160 -92 L140 60 C122 126 66 170 0 200 C-66 170 -122 126 -140 60 L-160 -92 Z" fill="#2B1010" stroke="#34D399" stroke-width="6"/>
+        <text x="0" y="6" text-anchor="middle" style="fill:#FFF1F2" font-size="38" font-weight="900">INTEGRITY</text>
+        <text x="0" y="54" text-anchor="middle" style="fill:#34D399" font-size="26" font-weight="800">REJECT CORRUPTION</text>
+      </g>
+      <text x="510" y="566" text-anchor="middle" style="fill:#F43F5E" font-size="34" font-weight="900" letter-spacing="3">STANDING AGAINST WRONG</text>
         </svg>
       </div>
-      <div class="loupe-label">zoom karke dekho</div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Most honest citizens abhor corruption because it harms the entire nation. Bhrashtachar se ghrina karte hain."></div>
     </div>
   </div>
@@ -55,17 +49,41 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abhor-scene-06", NaN, function (tl, ctx) {
+    window.registerScene("abhor-scene-06", 18.04, function (tl, ctx) {
+      const dur = ctx.duration;
       
-      tl.from("#sent-card", { y: 30, opacity: 0, duration: 0.55, ease: "power2.out" }, 0.15);
-      tl.from("#glow-target", { scale: 0.85, duration: 0.45, ease: "back.out(2)" }, 0.85);
-      tl.from("#loupe-wrap", { scale: 0.5, opacity: 0, duration: 0.55, ease: "back.out(1.6)" }, 1.25);
-      window.renderLoupeConnector(document.getElementById("loupe-svg"), 560, 580, 810, 1290, tl, 1.35);
-      ctx.ambient.pulse(tl, "#glow-target", NaN, 1.05, 2.6);
-      ctx.ambient.float(tl, "#loupe-wrap", NaN, -8, 3.2);
+      tl.from(".example-text-zone", { y: -22, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.1);
+      tl.from(".hero-stage svg", { y: 30, opacity: 0, duration: 0.65, ease: "back.out(1.4)" }, 0.3);
+      ctx.ambient.pulse(tl, "#glow-w", dur, 1.06, 2.2);
   
-      ctx.ambient.pulse(tl, ".w-hero-badge", NaN, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      
+      function wrapAm(el) {
+        if (el.hasAttribute("transform")) {
+          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
+          w.setAttribute("transform", el.getAttribute("transform"));
+          el.removeAttribute("transform");
+          el.parentNode.insertBefore(w, el);
+          w.appendChild(el);
+        }
+        return el;
+      }
+      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
+        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
+      });
+      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
+      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
+      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
+      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
+      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
+      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
+      document.querySelectorAll(".am-shrink-x").forEach((el) => {
+        const ox = el.getAttribute("data-origin-x") || "0";
+        const oy = el.getAttribute("data-origin-y") || "0";
+        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
+      });
+
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

@@ -3,61 +3,69 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>abet — Mnemonic</title>
+  <title>abet — Memory Trick</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="3" data-duration="NaN" data-hero-mode="svg">
+  <div class="stage" data-scene="3" data-duration="15.39" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#FB923C" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#FACC15" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABET</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABET</span>
       </div>
     </div>
 
     
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg viewBox="0 0 880 760" width="880" height="760" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <text x="440" y="68" text-anchor="middle" fill="#FACC15" font-size="28" font-weight="800" letter-spacing="4">• MEMORY TRICK •</text>
-          <g id="blk-1" transform="translate(88, 128)">
-            <rect width="310" height="156" rx="30" fill="#2B1C11" stroke="#FACC15" stroke-width="4" />
-            <text x="155" y="96" text-anchor="middle" fill="#FEF08A" font-size="38" font-weight="900">A + BET</text>
+      <div class="hero-camera">
+        <svg id="abet-mnem-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="blkAG" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FB923C"/><stop offset="100%" stop-color="#352315"/>
+            </linearGradient>
+            <linearGradient id="blkBG" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FACC15"/><stop offset="100%" stop-color="#2B1C11"/>
+            </linearGradient>
+          </defs>
+          <text x="510" y="96" text-anchor="middle" style="fill:#FACC15; font-size:38px;" font-weight="900" letter-spacing="5">MEMORY TRICK</text>
+          <g id="blk-a-group" class="am-float-sm">
+            <rect x="116" y="156" width="256" height="176" rx="34" fill="#2B1C11" transform="translate(0,16)"/>
+            <rect x="116" y="156" width="256" height="176" rx="34" fill="url(#blkAG)" stroke="#FFF7ED" stroke-width="4.5"/>
+            <rect x="142" y="174" width="128" height="14" rx="7" fill="#FFFFFF" opacity="0.28"/>
+            <text x="244" y="276" text-anchor="middle" style="fill:#FFF7ED; font-size:104px;" font-weight="900">A</text>
           </g>
-          <text x="440" y="224" text-anchor="middle" fill="#FB923C" font-size="60" font-weight="900">+</text>
-          <g id="blk-2" transform="translate(482, 128)">
-            <rect width="310" height="156" rx="30" fill="#2B1C11" stroke="#FB923C" stroke-width="4" />
-            <text x="155" y="96" text-anchor="middle" fill="#FFF7ED" font-size="34" font-weight="900">urge forward</text>
+          <text x="426" y="272" text-anchor="middle" style="fill:#FACC15; font-size:82px;" font-weight="900">+</text>
+          <g id="blk-b-group" class="am-float-sm">
+            <rect x="480" y="156" width="424" height="176" rx="34" fill="#2B1C11" transform="translate(0,16)"/>
+            <rect x="480" y="156" width="424" height="176" rx="34" fill="url(#blkBG)" stroke="#FFF7ED" stroke-width="4.5"/>
+            <rect x="510" y="174" width="204" height="14" rx="7" fill="#FFFFFF" opacity="0.26"/>
+            <text x="692" y="274" text-anchor="middle" style="fill:#FFF7ED; font-size:94px;" font-weight="900" letter-spacing="4">BET</text>
           </g>
-          <path d="M440 296 L440 356 M424 340 L440 360 L456 340" stroke="#34D399" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-          <g id="mnem-box" transform="translate(88, 372)">
-            <rect width="704" height="230" rx="36" fill="#2B1C11" stroke="#FACC1588" stroke-width="3.5" />
-            <foreignObject x="40" y="34" width="624" height="162">
-              <div xmlns="http://www.w3.org/1999/xhtml" style="display:flex;align-items:center;justify-content:center;height:100%;text-align:center;color:#FFF7ED;font-family:Inter,system-ui,sans-serif;font-size:36px;line-height:1.35;font-weight:800;">
-                A + BET = encouraging someone to take a risky bet or break a rule
-              </div>
-            </foreignObject>
-          </g>
+          
+      <g transform="translate(510, 560)">
+        <g class="am-float-sm" transform="rotate(-10)">
+          <rect x="-110" y="-110" width="220" height="220" rx="34" fill="#FB923C" stroke="#FACC15" stroke-width="6"/>
+          <circle cx="-48" cy="-48" r="18" fill="#18100A"/><circle cx="48" cy="48" r="18" fill="#18100A"/>
+          <circle cx="0" cy="0" r="18" fill="#18100A"/>
+        </g>
+        <text x="0" y="190" text-anchor="middle" style="fill:#FACC15" font-size="36" font-weight="900" letter-spacing="3">PUSHING A RISKY BET</text>
+      </g>
         </svg>
-        <div id="co-hook" class="callout-pill mint" style="bottom: 44px; left: 50%; transform: translateX(-50%);">
-          ABET LOCKED
-        </div>
+      </div>
+    </div>
+    <div class="callout-layer">
+      <div id="co-trick" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1384px; max-width: 780px; white-space: nowrap;">
+        urge someone on a bad bet
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Easy trick: A + BET! Kisi ko galat ya risky bet lagane ke liye uksana hi abet hai!"></div>
     </div>
   </div>
@@ -65,16 +73,41 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abet-scene-03", NaN, function (tl, ctx) {
+    window.registerScene("abet-scene-03", 15.39, function (tl, ctx) {
+      const dur = ctx.duration;
       
-      tl.from("#blk-1", { x: -40, opacity: 0, duration: 0.5, ease: "back.out(1.6)" }, 0.3);
-      tl.from("#blk-2", { x: 40, opacity: 0, duration: 0.5, ease: "back.out(1.6)" }, 0.75);
-      tl.from("#mnem-box", { scale: 0.9, opacity: 0, duration: 0.55, ease: "back.out(1.4)" }, 1.25);
-      tl.from("#co-hook", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.9);
-      ctx.ambient.pulse(tl, "#mnem-box", NaN, 1.02, 3.0);
+      tl.from("#blk-a-group", { x: -70, opacity: 0, duration: 0.55, ease: "back.out(1.6)" }, 0.1);
+      tl.from("#blk-b-group", { y: -110, opacity: 0, duration: 0.72, ease: "bounce.out" }, 0.35);
+      tl.from("#co-trick", { y: 24, opacity: 0, duration: 0.45, ease: "back.out(1.7)" }, 1.2);
   
-      ctx.ambient.pulse(tl, ".w-hero-badge", NaN, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      
+      function wrapAm(el) {
+        if (el.hasAttribute("transform")) {
+          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
+          w.setAttribute("transform", el.getAttribute("transform"));
+          el.removeAttribute("transform");
+          el.parentNode.insertBefore(w, el);
+          w.appendChild(el);
+        }
+        return el;
+      }
+      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
+        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
+      });
+      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
+      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
+      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
+      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
+      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
+      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
+      document.querySelectorAll(".am-shrink-x").forEach((el) => {
+        const ox = el.getAttribute("data-origin-x") || "0";
+        const oy = el.getAttribute("data-origin-y") || "0";
+        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
+      });
+
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

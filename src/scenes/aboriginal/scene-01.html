@@ -8,50 +8,40 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="NaN" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="17.46" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#F97316" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#4ADE80" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABORIGINAL</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABORIGINAL</span>
       </div>
     </div>
 
     
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="aboriginal-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           
-    <defs>
-      <radialGradient id="aura" cx="50%" cy="44%" r="48%"><stop offset="0%" stop-color="#F97316" stop-opacity="0.36"/><stop offset="100%" stop-color="#1A0E09" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="320" r="285" fill="url(#aura)"/>
-    <g id="earth-rings" fill="none" stroke-dasharray="12 12">
-      <circle cx="440" cy="336" r="210" stroke="#F97316" stroke-width="4" stroke-opacity="0.6"/>
-      <circle cx="440" cy="336" r="158" stroke="#FACC15" stroke-width="3.5" stroke-opacity="0.55"/>
-    </g>
-    <circle cx="440" cy="336" r="106" fill="#F97316" opacity="0.9"/>
-    <path d="M440 434 L440 248 M440 318 C402 292 372 292 356 312 C384 328 414 330 440 318 M440 356 C478 330 508 330 524 350 C496 366 466 368 440 356" stroke="#1A0E09" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <line x1="440" y1="546" x2="440" y2="634" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 10"/>
-    <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+      <g class="am-spin" fill="none" stroke-dasharray="18 16">
+        <circle cx="510" cy="470" r="300" stroke="#F97316" stroke-width="6" stroke-opacity="0.6"/>
+        <circle cx="510" cy="470" r="228" stroke="#FACC15" stroke-width="5" stroke-opacity="0.55"/>
+      </g>
+      <circle class="am-pulse" cx="510" cy="470" r="154" fill="#F97316" opacity="0.92"/>
+      <path d="M510 612 L510 342 M510 446 C452 406 406 406 382 436 C424 460 468 462 510 446 M510 502 C568 462 614 462 638 492 C596 516 552 518 510 502" stroke="#1A0E09" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
         </svg>
-        <div id="co-main" class="callout-pill gold" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          FIRST NATIVES
-        </div>
+      </div>
+    </div>
+    <div class="callout-layer">
+      <div id="co-main" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1336px; max-width: 720px; white-space: nowrap;">
+        FIRST NATIVE PEOPLE
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Jo log kisi dharti par sabse pehle din se rehte aaye hon — unke liye word hai: aboriginal!"></div>
     </div>
   </div>
@@ -59,15 +49,41 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("aboriginal-scene-01", NaN, function (tl, ctx) {
+    window.registerScene("aboriginal-scene-01", 17.46, function (tl, ctx) {
+      const dur = ctx.duration;
       
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.6);
-      ctx.ambient.pulse(tl, "#hero-aura", NaN, 1.09, 3.0);
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#aboriginal-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
+      tl.from("#co-main", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
   
-      ctx.ambient.pulse(tl, ".w-hero-badge", NaN, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      
+      function wrapAm(el) {
+        if (el.hasAttribute("transform")) {
+          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
+          w.setAttribute("transform", el.getAttribute("transform"));
+          el.removeAttribute("transform");
+          el.parentNode.insertBefore(w, el);
+          w.appendChild(el);
+        }
+        return el;
+      }
+      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
+        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
+      });
+      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
+      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
+      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
+      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
+      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
+      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
+      document.querySelectorAll(".am-shrink-x").forEach((el) => {
+        const ox = el.getAttribute("data-origin-x") || "0";
+        const oy = el.getAttribute("data-origin-y") || "0";
+        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
+      });
+
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

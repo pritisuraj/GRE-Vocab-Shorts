@@ -8,54 +8,44 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="NaN" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="17.64" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#60A5FA" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#34D399" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABJURE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABJURE</span>
       </div>
     </div>
 
     
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="abjure-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           
-    <defs>
-      <radialGradient id="aura" cx="50%" cy="46%" r="48%"><stop offset="0%" stop-color="#60A5FA" stop-opacity="0.34"/><stop offset="100%" stop-color="#071022" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="440" cy="340" r="285" fill="url(#aura)"/>
-    <g transform="translate(220, 128)">
-      <rect x="0" y="0" width="440" height="390" rx="34" fill="#162A52" stroke="#60A5FA" stroke-width="5"/>
-      <line x1="68" y1="96" x2="372" y2="96" stroke="#93B0D4" stroke-opacity="0.45" stroke-width="8" stroke-linecap="round"/>
-      <line x1="68" y1="156" x2="322" y2="156" stroke="#93B0D4" stroke-opacity="0.45" stroke-width="8" stroke-linecap="round"/>
-      <line x1="68" y1="216" x2="352" y2="216" stroke="#93B0D4" stroke-opacity="0.45" stroke-width="8" stroke-linecap="round"/>
-      <g id="oath-seal" transform="translate(220, 314)">
-        <circle cx="0" cy="0" r="64" fill="#10203F" stroke="#34D399" stroke-width="6"/>
-        <path d="M-24 2 L-6 20 L28 -18" stroke="#34D399" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <g transform="translate(510, 460)">
+        <rect x="-270" y="-270" width="540" height="540" rx="44" fill="#162A52" stroke="#60A5FA" stroke-width="7"/>
+        <line x1="-186" y1="-150" x2="186" y2="-150" stroke="#93B0D4" stroke-opacity="0.45" stroke-width="12" stroke-linecap="round"/>
+        <line x1="-186" y1="-70" x2="140" y2="-70" stroke="#93B0D4" stroke-opacity="0.45" stroke-width="12" stroke-linecap="round"/>
+        <line x1="-186" y1="10" x2="168" y2="10" stroke="#93B0D4" stroke-opacity="0.45" stroke-width="12" stroke-linecap="round"/>
+        <g class="am-pulse" transform="translate(0, 146)">
+          <circle cx="0" cy="0" r="88" fill="#10203F" stroke="#34D399" stroke-width="9"/>
+          <path d="M-32 4 L-6 30 L38 -24" stroke="#34D399" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </g>
       </g>
-    </g>
-    <line x1="440" y1="534" x2="440" y2="634" stroke="#60A5FA" stroke-width="4" stroke-dasharray="10 10"/>
-    <circle cx="440" cy="634" r="7" fill="#FACC15"/>
         </svg>
-        <div id="co-main" class="callout-pill cyan" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          SWORN TO QUIT
-        </div>
+      </div>
+    </div>
+    <div class="callout-layer">
+      <div id="co-main" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1336px; max-width: 720px; white-space: nowrap;">
+        SWORN OFF FOREVER
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Kasam khakar kisi purani soch ya aadat ko hamesha ke liye tyag dena — word hai: abjure!"></div>
     </div>
   </div>
@@ -63,15 +53,41 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("abjure-scene-01", NaN, function (tl, ctx) {
+    window.registerScene("abjure-scene-01", 17.64, function (tl, ctx) {
+      const dur = ctx.duration;
       
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.6);
-      ctx.ambient.pulse(tl, "#hero-aura", NaN, 1.09, 3.0);
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#abjure-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
+      tl.from("#co-main", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
   
-      ctx.ambient.pulse(tl, ".w-hero-badge", NaN, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      
+      function wrapAm(el) {
+        if (el.hasAttribute("transform")) {
+          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
+          w.setAttribute("transform", el.getAttribute("transform"));
+          el.removeAttribute("transform");
+          el.parentNode.insertBefore(w, el);
+          w.appendChild(el);
+        }
+        return el;
+      }
+      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
+        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
+      });
+      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
+      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
+      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
+      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
+      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
+      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
+      document.querySelectorAll(".am-shrink-x").forEach((el) => {
+        const ox = el.getAttribute("data-origin-x") || "0";
+        const oy = el.getAttribute("data-origin-y") || "0";
+        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
+      });
+
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

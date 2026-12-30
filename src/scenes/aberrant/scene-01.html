@@ -8,56 +8,46 @@
   <link rel="stylesheet" href="./theme.css" />
 </head>
 <body>
-  <div class="stage" data-scene="1" data-duration="NaN" data-hero-mode="svg">
+  <div class="stage" data-scene="1" data-duration="18.00" data-hero-mode="svg">
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#A78BFA" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.4" />
-        <circle cx="540" cy="740" r="590" stroke="#2DD4BF" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="w-topbar">
-      <div class="w-hero-badge">
-        <div class="w-eyebrow">• VOCAB POWER •</div>
-        <div class="w-word">ABERRANT</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABERRANT</span>
       </div>
     </div>
 
     
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="aberrant-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           
-    <defs>
-      <radialGradient id="aura" cx="62%" cy="32%" r="48%"><stop offset="0%" stop-color="#A78BFA" stop-opacity="0.38"/><stop offset="100%" stop-color="#100B22" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle id="hero-aura" cx="520" cy="260" r="275" fill="url(#aura)"/>
-    <line x1="88" y1="420" x2="792" y2="420" stroke="#2DD4BF" stroke-opacity="0.38" stroke-width="5" stroke-dasharray="12 12"/>
-    <g fill="#2DD4BF">
-      <circle cx="136" cy="420" r="22"/><circle cx="246" cy="420" r="22"/><circle cx="356" cy="420" r="22"/>
-      <circle cx="466" cy="420" r="22"/><circle cx="576" cy="420" r="22"/><circle cx="686" cy="420" r="22"/>
-    </g>
-    <text x="136" y="486" fill="#ABA2CC" font-size="24" font-weight="800" letter-spacing="2">NORMAL PATH</text>
-    <path id="stray-curve" d="M356 420 Q440 240 656 176" stroke="#A78BFA" stroke-width="7" stroke-dasharray="14 10" fill="none"/>
-    <g id="stray-star" transform="translate(656, 176)">
-      <circle cx="0" cy="0" r="56" fill="#A78BFA" opacity="0.24"/>
-      <circle cx="0" cy="0" r="30" fill="#A78BFA" stroke="#FACC15" stroke-width="5"/>
-    </g>
-    <text x="656" y="102" text-anchor="middle" fill="#FACC15" font-size="26" font-weight="900" letter-spacing="2">DEVIATES!</text>
-    <line x1="440" y1="530" x2="440" y2="634" stroke="#2DD4BF" stroke-width="4" stroke-dasharray="10 10"/>
-    <circle cx="440" cy="634" r="7" fill="#FACC15"/>
+      <line x1="90" y1="600" x2="930" y2="600" stroke="#2DD4BF" stroke-opacity="0.38" stroke-width="8" stroke-dasharray="16 14"/>
+      <g fill="#2DD4BF">
+        <circle cx="150" cy="600" r="28"/><circle cx="290" cy="600" r="28"/><circle cx="430" cy="600" r="28"/>
+        <circle cx="570" cy="600" r="28"/><circle cx="710" cy="600" r="28"/><circle cx="850" cy="600" r="28"/>
+      </g>
+      <text x="150" y="688" style="fill:#ABA2CC" font-size="32" font-weight="800" letter-spacing="3">NORMAL PATH</text>
+      <path class="am-dash" d="M430 600 Q520 310 780 230" stroke="#A78BFA" stroke-width="11" stroke-dasharray="20 14" fill="none"/>
+      <g class="am-float" transform="translate(780, 230)">
+        <circle class="am-pulse" cx="0" cy="0" r="88" fill="#A78BFA" opacity="0.24"/>
+        <circle cx="0" cy="0" r="46" fill="#A78BFA" stroke="#FACC15" stroke-width="8"/>
+        <text x="0" y="-110" text-anchor="middle" style="fill:#FACC15" font-size="34" font-weight="900" letter-spacing="3">DEVIATES!</text>
+      </g>
         </svg>
-        <div id="co-main" class="callout-pill cyan" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          OFF THE PATH
-        </div>
+      </div>
+    </div>
+    <div class="callout-layer">
+      <div id="co-main" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1336px; max-width: 720px; white-space: nowrap;">
+        OFF THE NORMAL PATH
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Jab sab seedhi line mein hon aur koi ek alag raaste par chala jaye — use kehte hain: aberrant!"></div>
     </div>
   </div>
@@ -65,15 +55,41 @@
   <script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
   <script src="../../templates/v2/motion.js"></script>
   <script>
-    window.registerScene("aberrant-scene-01", NaN, function (tl, ctx) {
+    window.registerScene("aberrant-scene-01", 18.00, function (tl, ctx) {
+      const dur = ctx.duration;
       
-      tl.from(".w-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      tl.from("#co-main", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.6);
-      ctx.ambient.pulse(tl, "#hero-aura", NaN, 1.09, 3.0);
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#aberrant-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
+      tl.from("#co-main", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
   
-      ctx.ambient.pulse(tl, ".w-hero-badge", NaN, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      
+      function wrapAm(el) {
+        if (el.hasAttribute("transform")) {
+          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
+          w.setAttribute("transform", el.getAttribute("transform"));
+          el.removeAttribute("transform");
+          el.parentNode.insertBefore(w, el);
+          w.appendChild(el);
+        }
+        return el;
+      }
+      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
+        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
+      });
+      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
+      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
+      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
+      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
+      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
+      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
+      document.querySelectorAll(".am-shrink-x").forEach((el) => {
+        const ox = el.getAttribute("data-origin-x") || "0";
+        const oy = el.getAttribute("data-origin-y") || "0";
+        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
+      });
+
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

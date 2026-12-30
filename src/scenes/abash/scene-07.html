@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>abash — Quick Recap & Self-Check</title>
+  <title>abash — Quick Recap</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
@@ -12,43 +12,61 @@
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#5EEAD4" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.38" />
-        <circle cx="540" cy="740" r="590" stroke="#FACC15" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.3" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="abash-topbar">
-      <div class="abash-hero-badge">
-        <div class="abash-eyebrow">• VOCAB POWER •</div>
-        <div class="abash-word">ABASH</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABASH</span>
       </div>
     </div>
 
-    <div class="hero-stage">
-      <div class="recap-card" id="recap-card">
-        <div class="recap-badge">✓ QUICK RECAP</div>
-        <div class="recap-word">abash <span>(v.)</span></div>
-
-        <div id="rc-meaning" class="recap-row">
-          <div class="recap-row-label">MEANING</div>
-          <div class="recap-row-value">Sharminda karna • jhenpna • sakpaka jaana</div>
-        </div>
-
-        <div id="rc-hook" class="recap-row" style="border-color: rgba(255,138,91,0.46);">
-          <div class="recap-row-label" style="color:#FDBA74;">MEMORY HOOK</div>
-          <div class="recap-row-value">A + BASH = blunder causes blush</div>
-        </div>
-
-        <div id="rc-prompt" class="recap-prompt">
-          Ab apne dimaag mein iska ek sentence banao
-        </div>
+    
+    <div class="recap-stage">
+      <div class="recap-hero">
+        <svg id="abash-recap-svg" class="hero-svg" viewBox="70 80 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:860px;height:auto;">
+          
+      <defs>
+        <radialGradient id="blushGlows7" cx="50%" cy="48%" r="48%"><stop offset="0%" stop-color="#FF8A5B" stop-opacity="0.38"/><stop offset="100%" stop-color="#110E24" stop-opacity="0"/></radialGradient>
+        <linearGradient id="stageCones7" x1="510" y1="0" x2="510" y2="820" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#FACC15" stop-opacity="0.26"/><stop offset="100%" stop-color="#110E24" stop-opacity="0"/></linearGradient>
+      </defs>
+      <g opacity="0.35">
+        <path d="M90 120 Q200 420 120 820 L90 820 Z" fill="#281F4B"/>
+        <path d="M930 120 Q820 420 900 820 L930 820 Z" fill="#281F4B"/>
+      </g>
+      <polygon class="am-sway" points="420,10 600,10 860,820 160,820" fill="url(#stageCones7)"/>
+      <ellipse class="am-pulse" cx="510" cy="490" rx="340" ry="300" fill="url(#blushGlows7)"/>
+      <path d="M120 820 Q510 780 900 820 L900 860 Q510 830 120 860 Z" fill="#281F4B" stroke="#FACC15" stroke-opacity="0.32" stroke-width="3"/>
+      <g class="am-float" transform="translate(510, 460)">
+        <circle cx="0" cy="0" r="196" fill="#20183D" stroke="#FFF8F0" stroke-width="7"/>
+        <ellipse class="am-pulse" cx="-102" cy="36" rx="56" ry="36" fill="#FF8A5B" opacity="0.82"/>
+        <ellipse class="am-pulse" cx="102" cy="36" rx="56" ry="36" fill="#FF8A5B" opacity="0.82"/>
+        <path d="M-112 -72 Q-76 -92 -42 -66" stroke="#FFF8F0" stroke-width="11" stroke-linecap="round" fill="none"/>
+        <path d="M112 -72 Q76 -92 42 -66" stroke="#FFF8F0" stroke-width="11" stroke-linecap="round" fill="none"/>
+        <circle cx="-72" cy="-16" r="20" fill="#FFF8F0"/><circle cx="-64" cy="-14" r="9" fill="#110E24"/>
+        <circle cx="72" cy="-16" r="20" fill="#FFF8F0"/><circle cx="80" cy="-14" r="9" fill="#110E24"/>
+        <path d="M-54 102 Q-26 82 0 102 T54 102" stroke="#FFF8F0" stroke-width="10" stroke-linecap="round" fill="none"/>
+        <path class="am-float-sm" d="M154 -148 C134 -102 128 -78 154 -66 C180 -78 174 -102 154 -148 Z" fill="#67E8F9" stroke="#CFFAFE" stroke-width="4"/>
+      </g>
+      <g class="am-float-sm" transform="translate(174, 340)" stroke="#67E8F9" stroke-width="5" fill="#20183D">
+        <path d="M0 0 Q50 -44 100 0 Q50 44 0 0 Z"/><circle cx="50" cy="0" r="14" fill="#67E8F9"/>
+        <path d="M20 120 Q64 82 108 120 Q64 158 20 120 Z"/><circle cx="64" cy="120" r="12" fill="#67E8F9"/>
+      </g>
+      <g class="am-float-sm" transform="translate(746, 360)" stroke="#67E8F9" stroke-width="5" fill="#20183D">
+        <path d="M0 0 Q50 -44 100 0 Q50 44 0 0 Z"/><circle cx="50" cy="0" r="14" fill="#67E8F9"/>
+        <path d="M-12 120 Q32 82 76 120 Q32 158 -12 120 Z"/><circle cx="32" cy="120" r="12" fill="#67E8F9"/>
+      </g>
+        </svg>
+      </div>
+      <div class="recap-zone">
+        <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
+        <div id="rc-mean" class="recap-line"><strong>abash (verb)</strong> — sharminda karna • jhenpna • sakpaka jaana</div>
+        <div id="rc-hook" class="recap-line" style="color:#FF8A5B;"><strong>A + BASH</strong> = blunder causes blush</div>
+        <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Quick recap: abash, A + BASH, matlab sharminda karna. Ab apne dimaag mein iska ek sentence banao."></div>
     </div>
   </div>
@@ -57,13 +75,43 @@
   <script src="../../templates/v2/motion.js"></script>
   <script>
     window.registerScene("abash-scene-07", 15.21, function (tl, ctx) {
-      tl.from("#recap-card", { scale: 0.9, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
-      tl.from("#rc-meaning", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
-      tl.from("#rc-hook", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 1.0);
-      tl.from("#rc-prompt", { scale: 0.85, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.5);
-      ctx.ambient.pulse(tl, "#rc-prompt", 15.21, 1.035, 2.8);
-      ctx.ambient.pulse(tl, ".abash-hero-badge", 15.21, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      const dur = ctx.duration;
+      
+      tl.from("#abash-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
+      tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+      tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+  
+      
+      function wrapAm(el) {
+        if (el.hasAttribute("transform")) {
+          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
+          w.setAttribute("transform", el.getAttribute("transform"));
+          el.removeAttribute("transform");
+          el.parentNode.insertBefore(w, el);
+          w.appendChild(el);
+        }
+        return el;
+      }
+      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
+        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
+      });
+      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
+      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
+      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
+      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
+      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
+      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
+      document.querySelectorAll(".am-shrink-x").forEach((el) => {
+        const ox = el.getAttribute("data-origin-x") || "0";
+        const oy = el.getAttribute("data-origin-y") || "0";
+        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
+      });
+
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

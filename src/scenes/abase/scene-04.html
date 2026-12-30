@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>abase — Etymology</title>
+  <title>abase — Root Word & Etymology</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
@@ -12,65 +12,87 @@
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#2DD4BF" stroke-width="1.5" stroke-dasharray="10 16" opacity="0.35" />
-        <circle cx="540" cy="740" r="590" stroke="#FACC15" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="abase-topbar">
-      <div class="abase-hero-badge">
-        <div class="abase-eyebrow">• VOCAB POWER •</div>
-        <div class="abase-word">ABASE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABASE</span>
       </div>
     </div>
 
+    <!-- Grounded Classical Marble & Brass Architectural Root Diagram (NO planets!) -->
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 780" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:780px;">
-          <text x="440" y="88" text-anchor="middle" fill="#FACC15" font-size="30" font-weight="800" letter-spacing="4">LATIN ROOT ORIGIN</text>
+      <div class="hero-camera">
+        <svg class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="stoneTeal" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#2EC4B6" stop-opacity="0.28" />
+              <stop offset="100%" stop-color="#1E293B" stop-opacity="0.92" />
+            </linearGradient>
+            <linearGradient id="stoneCoral" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F45B69" stop-opacity="0.3" />
+              <stop offset="100%" stop-color="#2A1A2E" stop-opacity="0.92" />
+            </linearGradient>
+            <linearGradient id="plaqueGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#3A2848" />
+              <stop offset="100%" stop-color="#1E172C" />
+            </linearGradient>
+            <radialGradient id="brassAura" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#F5B841" stop-opacity="0.3" />
+              <stop offset="100%" stop-color="#14121E" stop-opacity="0" />
+            </radialGradient>
+          </defs>
 
-          <!-- Root 1: ad- -->
+          <!-- Subtle Classical Archway Backdrop -->
+          <path d="M120 880 L120 340 A390 250 0 0 1 900 340 L900 880" stroke="rgba(245,184,65,0.22)" stroke-width="5" fill="rgba(28,23,43,0.4)" />
+          <text x="510" y="138" text-anchor="middle" style="fill:#F5B841" font-size="36" font-weight="900" letter-spacing="5">LATIN ROOT ORIGIN</text>
+
+          <!-- Animated Brass Blueprint Flow Lines -->
+          <g id="root-branches" stroke-linecap="round">
+            <path id="root-l1" d="M276 446 C276 584, 404 590, 466 676" stroke="#2EC4B6" stroke-width="9" stroke-dasharray="16 12" />
+            <path d="M218 426 C192 568, 326 654, 444 708" stroke="#2EC4B6" stroke-width="3.5" opacity="0.4" />
+            <path id="root-r1" d="M744 446 C744 584, 616 590, 554 676" stroke="#F45B69" stroke-width="9" stroke-dasharray="16 12" />
+            <path d="M802 426 C828 568, 694 654, 576 708" stroke="#F45B69" stroke-width="3.5" opacity="0.4" />
+            <line id="root-stem" x1="510" y1="538" x2="510" y2="656" stroke="#F5B841" stroke-width="8" stroke-dasharray="14 12" />
+          </g>
+
+          <!-- Sculpted Brass & Stone Plaque 1: ad- -->
           <g id="root-ad">
-            <rect x="66" y="160" width="320" height="196" rx="34" fill="rgba(45,212,191,0.14)" stroke="#2DD4BF" stroke-width="4" />
-            <text x="226" y="246" text-anchor="middle" fill="#99F6E4" font-size="68" font-weight="900">ad-</text>
-            <text x="226" y="308" text-anchor="middle" fill="#F7F3FF" font-size="32" font-weight="700">to / toward</text>
+            <rect x="136" y="196" width="280" height="248" rx="40" fill="url(#stoneTeal)" stroke="#2EC4B6" stroke-width="5" />
+            <rect x="154" y="214" width="244" height="212" rx="28" stroke="rgba(153,246,228,0.28)" stroke-width="2" stroke-dasharray="8 10" />
+            <text x="276" y="308" text-anchor="middle" style="fill:#99F6E4" font-size="86" font-weight="900">ad-</text>
+            <text x="276" y="362" text-anchor="middle" style="fill:#FFF9F2" font-size="30" font-weight="800">to / toward</text>
+            <path d="M244 392 L308 392 M308 392 L292 378 M308 392 L292 406" stroke="#F5B841" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
           </g>
 
-          <!-- Plus badge -->
+          <!-- Centered Brass Plus Seal -->
           <g id="root-plus">
-            <circle cx="440" cy="258" r="36" fill="#271836" stroke="#FACC15" stroke-width="4" />
-            <text x="440" y="274" text-anchor="middle" fill="#FACC15" font-size="48" font-weight="900">+</text>
+            <circle cx="510" cy="320" r="46" fill="#251F35" stroke="#F5B841" stroke-width="5" />
+            <text x="510" y="340" text-anchor="middle" style="fill:#FDE68A" font-size="56" font-weight="900">+</text>
           </g>
 
-          <!-- Root 2: bassus -->
+          <!-- Sculpted Brass & Stone Plaque 2: bassus -->
           <g id="root-bassus">
-            <rect x="494" y="160" width="320" height="196" rx="34" fill="rgba(244,63,94,0.16)" stroke="#F43F5E" stroke-width="4" />
-            <text x="654" y="246" text-anchor="middle" fill="#FDA4AF" font-size="62" font-weight="900">bassus</text>
-            <text x="654" y="308" text-anchor="middle" fill="#F7F3FF" font-size="32" font-weight="700">low / humble</text>
+            <rect x="604" y="196" width="280" height="248" rx="40" fill="url(#stoneCoral)" stroke="#F45B69" stroke-width="5" />
+            <rect x="622" y="214" width="244" height="212" rx="28" stroke="rgba(254,205,211,0.28)" stroke-width="2" stroke-dasharray="8 10" />
+            <text x="744" y="308" text-anchor="middle" style="fill:#FECDD3" font-size="68" font-weight="900">bassus</text>
+            <text x="744" y="362" text-anchor="middle" style="fill:#FFF9F2" font-size="30" font-weight="800">low / humble</text>
+            <path d="M744 380 L744 414 M744 414 L730 398 M744 414 L758 398" stroke="#F5B841" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
           </g>
 
-          <!-- Flow connector arrows down to final word -->
-          <g id="flow-lines" stroke="#FACC15" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round">
-            <path d="M226 364 Q226 444 378 468" />
-            <path d="M654 364 Q654 444 502 468" />
-            <line x1="440" y1="432" x2="440" y2="496" stroke-dasharray="none" stroke-width="7" />
-            <polygon points="440,516 420,484 460,484" fill="#FACC15" stroke="none" />
-          </g>
-
-          <!-- Final Result Card: abase -->
+          <!-- Grounded Architectural Nameplate: ABASE -->
+          <ellipse id="origin-glow" cx="510" cy="770" rx="340" ry="140" fill="url(#brassAura)" />
           <g id="root-result">
-            <rect x="130" y="528" width="620" height="184" rx="40" fill="rgba(244,63,94,0.22)" stroke="#F43F5E" stroke-width="5" />
-            <text x="440" y="618" text-anchor="middle" fill="#FFFFFF" font-size="78" font-weight="900" letter-spacing="6">ABASE</text>
-            <text x="440" y="676" text-anchor="middle" fill="#FEF08A" font-size="34" font-weight="800">“to bring down low”</text>
+            <rect x="190" y="666" width="640" height="196" rx="40" fill="url(#plaqueGrad)" stroke="#F5B841" stroke-width="5" />
+            <text x="510" y="766" text-anchor="middle" style="fill:#FFF9F2" font-size="94" font-weight="900" letter-spacing="6">ABASE</text>
+            <text x="510" y="822" text-anchor="middle" style="fill:#FDE68A" font-size="34" font-weight="800">“to bring down low”</text>
           </g>
         </svg>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Latin roots: ad- (toward) + bassus (low) milkar bana abase, yaani to bring down low."></div>
     </div>
   </div>
@@ -79,13 +101,21 @@
   <script src="../../templates/v2/motion.js"></script>
   <script>
     window.registerScene("abase-scene-04", 12.02, function (tl, ctx) {
-      tl.from("#root-ad", { x: -46, opacity: 0, duration: 0.6, ease: "back.out(1.6)" }, 0.25);
-      tl.from("#root-plus", { scale: 0, opacity: 0, duration: 0.4, ease: "back.out(1.8)", transformOrigin: "440px 258px" }, 0.7);
-      tl.from("#root-bassus", { x: 46, opacity: 0, duration: 0.6, ease: "back.out(1.6)" }, 0.95);
-      tl.from("#flow-lines", { opacity: 0, y: -16, duration: 0.55, ease: "power2.out" }, 1.45);
-      tl.from("#root-result", { scale: 0.82, opacity: 0, duration: 0.6, ease: "back.out(1.6)", transformOrigin: "440px 620px" }, 1.85);
-      ctx.ambient.pulse(tl, "#root-result", 12.02, 1.03, 2.8);
-    }, { heroMode: "svg" });
+      const dur = ctx.duration;
+      tl.from("#root-ad", { scale: 0.78, x: -54, opacity: 0, duration: 0.65, ease: "back.out(1.6)", svgOrigin: "276 320" }, 0.15);
+      tl.from("#root-plus", { scale: 0, opacity: 0, duration: 0.4, ease: "back.out(1.9)", svgOrigin: "510 320" }, 0.6);
+      tl.from("#root-bassus", { scale: 0.78, x: 54, opacity: 0, duration: 0.65, ease: "back.out(1.6)", svgOrigin: "744 320" }, 0.85);
+      tl.from("#root-branches", { opacity: 0, duration: 0.55, ease: "power2.out" }, 1.2);
+      tl.from("#root-result", { scale: 0.84, opacity: 0, duration: 0.65, ease: "back.out(1.6)", svgOrigin: "510 764" }, 1.65);
+
+      ctx.ambient.strokeDash(tl, document.getElementById("root-l1"), dur, -42 * dur);
+      ctx.ambient.strokeDash(tl, document.getElementById("root-r1"), dur, -42 * dur);
+      ctx.ambient.strokeDash(tl, document.getElementById("root-stem"), dur, -36 * dur);
+      ctx.ambient.float(tl, "#root-ad", dur, -12, 3.0);
+      ctx.ambient.float(tl, "#root-bassus", dur, 12, 3.0);
+      ctx.ambient.pulse(tl, "#origin-glow", dur, 1.14, 2.6, "510px 770px");
+      tl.to("#root-plus", { scale: 1.12, duration: 1.2, yoyo: true, repeat: Math.ceil(dur / 1.2), ease: "sine.inOut", svgOrigin: "510 320" }, 1.1);
+    });
   </script>
 </body>
 </html>

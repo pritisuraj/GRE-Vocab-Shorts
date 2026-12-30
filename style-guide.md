@@ -11,8 +11,12 @@ These rules apply to every topic, every time. Do not skip or reorder steps.
 - Rounded vector shapes, glowing accents, crisp readable typography.
 - Format: 1080x1920, 30 fps.
 
-### 1. Full-Canvas Layout & Vertical Spacing (NO Card Containers)
-- **Kill the card system:** Do NOT wrap artwork in square/rounded card boxes. Let SVG illustrations float directly on the rich, atmospheric dark full-screen gradient background.
+### 1. Vibrant Flat-Vector Craft, UNIQUE Word-Matched World (NO Forced Cosmic Theme)
+- **Illustration & animation craft (consistent across all videos):** Rich, vibrant, Kurzgesagt-style **flat-vector craft** — layered foreground/midground/background depth, smooth rounded shapes, bold atmospheric lighting, layered shading bands, soft glows, and crisp vector details (no minimal stick-figures or plain boxes).
+- **Theme, world & palette (UNIQUE per word):** Never default to space/cosmic/galaxy/planet backgrounds. Match the world, environment, props, and colors directly to the **word's actual meaning** (e.g., modern office/podium/architecture for `abase`; workshop, nature, city, ocean, desert, kitchen, etc. for other words).
+- **Kill the card system:** Do NOT wrap artwork in square/rounded card boxes. Let SVG illustrations float directly on the rich atmospheric full-screen background.
+- **Safe SVG text margins:** Keep all SVG labels well inside `x: 90..990` with generous padding so text never clips or touches edges.
+- **Clean callout line routing:** Route dotted connector lines cleanly around text/objects — never cut straight across Hinglish translation text.
 - **Re-centered vertical layout (1080×1920):**
   - Top-centered `• VOCAB POWER •` glowing word badge clean near the top (`top: 68px`).
   - Main animated SVG hero stage centered in the middle zone (**`y: 22%` to `y: 78%`** → `top: 422px`, `height: 1076px`).
@@ -39,24 +43,25 @@ These rules apply to every topic, every time. Do not skip or reorder steps.
 - **Full Part-of-Speech Labels:** ALWAYS format labels as full words — `(verb)`, `(adjective)`, `(noun)`, `(adverb)` — never truncated forms like `(ver.)`.
 - **No "GRE" Mention Anywhere (Universal Vocab):** Do NOT mention "GRE", "GRE exam", or "GRE vocab" anywhere in `text_devanagari`, `text_caption`, or on-screen visuals/badges.
 - **Zero Scene Counters:** NEVER display `Scene 1/7`, `SCENE X •`, or any scene number badge anywhere on screen.
-- **Accurate Element-Anchored Connectors:** Use `window.anchorConnector(svgEl, fromEl, toEl, tl, opts)` (or element-based `renderLoupeConnector`) so dashed SVG leader/zoom lines anchor directly to actual rendered target coordinates — never hardcoded or misplaced coordinates.
+- **Accurate Element-Anchored Connectors:** Use `window.anchorConnector(svgEl, fromEl, toEl, tl, opts)` so dashed SVG leader lines anchor directly to actual rendered target coordinates — never hardcoded or misplaced coordinates. Do NOT add a circular `"zoom karke dekho"` loupe callout bubble on Example Sentence scenes; keep the artwork large, centered, and unobstructed.
 - **Prevent Text Box Overflow:** Use wrapping (`overflow-wrap: break-word`), generous padding, and `window.fitText(el)` so labels/captions never clip or touch borders.
 - **Open Comparison Layout (Synonyms & Antonyms):** Use `.compare-grid` / `.compare-col` (open atmospheric columns with top accent lines — NO heavy square/rounded card boxes).
 - **No Dotted Progress Bar:** Do NOT include any dotted progress bar (`.dot-progress`).
 - **Live Whisper Captions (Never Freeze):** `.caption-v2` bottom captions update dynamically word-by-word / phrase-by-phrase using the real per-word timestamps saved in `vocab/<LETTER>/sound/<word>.sync.json` (auto-injected by `scripts/render.mjs` as `window.__HF_SCENE_SYNC__`). Never lock a single static caption line for an entire 15–20s scene. **Max 2 short lines on screen at any time.**
-- **Ending Quick Recap / Self-Check (App-Ready — Zero Social CTAs):** NEVER include "comment mein likho", "A ya B comment karo", "follow karo", "subscribe karo", or any social media engagement prompt. Reuse the Scene 1 hero illustration + clean `.recap-zone` (Word + Meaning + Mnemonic + one-line mental check like *"Ab apne dimaag mein iska ek sentence banao"*).
+- **Ending Quick Recap / Self-Check (App-Ready — Zero Social CTAs):** NEVER include "comment mein likho", "A ya B comment karo", "follow karo", "subscribe karo", or any social media engagement prompt. Wrap the reused Scene 1 hero illustration (`.recap-hero`, scaled large ~`860px–920px` with tight cropped `viewBox`) and `.recap-zone` together inside a centered flex-column `.recap-stage` (`justify-content: center; gap: 44px;`) between the top badge and bottom captions — **no dead vertical gap**.
 
 ### 5. Dedicated 0.1s Thumbnail Tail
 - Append a dedicated **0.1s (3-frame) thumbnail frame** at the very end of every rendered MP4: a clean, high-impact 1080×1920 title card using the Scene 1 hero SVG illustration + glowing target word + `• VOCAB POWER •` (auto-generated by `scripts/render.mjs` if no custom `src/thumbnails/<word>.html` exists).
 
 ### 6. Mobile-First Typography Minimums (1080x1920)
-All v2 UI text uses generous mobile-first sizing so shorts stay crisp and readable on small screens without overflow:
-- `.caption-v2`: **72px** (`62px` compact), `line-height: 1.18`, max 2 lines
-- `.topic-pill`: `• VOCAB POWER •` (or `• DAILY VOCAB •` / `• WORD OF THE DAY •`) eyebrow (small bold uppercase tracking — never "GRE VOCAB") above the glowing gradient target word (**84px–96px**, bold uppercase, centered with soft radial glow)
-- `.callout-pill`: **36px** (`.callout-sub`: **26px**), `.loupe-label`: **32px**
-- `.compare-card`: title **44px**, body **32px**, badge **27px**
-- Recap / Self-Check card: heading **48px**, body/items **32px–38px**, mental check prompt **32px**
-- SVG timeline / flow-chart labels: default **30px**, `.svg-label` **34px**, `.svg-sublabel` **26px**
+All v2 UI text uses generous mobile-first sizing so shorts stay crisp and readable on small phone screens without overflow (keep all SVG text inside safe margins `x: 90..990`):
+- **`.caption-v2`:** **64px–72px** (`56px–62px` compact), `line-height: 1.18`, max 2 lines
+- **`.topic-pill` / `.hero-badge`:** `• VOCAB POWER •` eyebrow (**24px–26px**, bold uppercase tracking — never "GRE VOCAB") above glowing gradient target word (**84px–96px**, bold uppercase)
+- **Example Sentence (English):** **54px–56px**, bold, high contrast
+- **Hinglish Translation / Body / Explanatory lines:** **minimum `44px–46px`**, `line-height: 1.35`, bright high-contrast color (never dim grey)
+- **Quick Recap lines / Pills / Callouts (Scene 7 & others):** heading **52px**, recap lines **42px–44px**, self-check prompt pill **38px**, callouts **32px–36px** (`.callout-sub`: **28px**)
+- **`.compare-col` / `.compare-card`:** title **44px**, body/items **36px–46px**, badge **28px–30px**
+- **SVG micro-labels (`BEG`, `OFFICE`, `CONFIDENCE`, etc.):** **minimum `30px–32px`** where space allows (default **32px**, `.svg-label` **36px**, `.svg-sublabel` **30px**)
 
 ## Dual Script Format
 

@@ -12,111 +12,153 @@
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#F43F5E" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.42" />
-        <circle cx="540" cy="740" r="390" stroke="#F7F3FF" stroke-width="1.1" opacity="0.2" />
-        <circle cx="540" cy="740" r="590" stroke="#2DD4BF" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.3" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="abase-topbar">
-      <div class="abase-hero-badge">
-        <div class="abase-eyebrow">• VOCAB POWER •</div>
-        <div class="abase-word">ABASE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABASE</span>
       </div>
     </div>
 
+    <!-- Grounded Architectural Status Auditorium: Overhead Spotlight + Brass/Glass Confidence Dial -->
     <div class="hero-stage">
-      <div class="scene-card">
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:760px;">
+      <div class="hero-camera">
+        <svg id="abase-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-            <radialGradient id="dialGlow" cx="50%" cy="62%" r="48%">
-              <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.34" />
-              <stop offset="62%" stop-color="#F43F5E" stop-opacity="0.08" />
-              <stop offset="100%" stop-color="#0F0A16" stop-opacity="0" />
+            <linearGradient id="spotBeam" x1="510" y1="0" x2="510" y2="760" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F5B841" stop-opacity="0.28" />
+              <stop offset="65%" stop-color="#F5B841" stop-opacity="0.06" />
+              <stop offset="100%" stop-color="#14121E" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="stageFloor" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#352D4D" />
+              <stop offset="100%" stop-color="#181426" />
+            </linearGradient>
+            <linearGradient id="gaugeArc" x1="150" y1="540" x2="870" y2="540" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F45B69" />
+              <stop offset="32%" stop-color="#F88379" />
+              <stop offset="60%" stop-color="#F5B841" />
+              <stop offset="100%" stop-color="#2EC4B6" />
+            </linearGradient>
+            <linearGradient id="brassBezel" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#4A3F68" />
+              <stop offset="100%" stop-color="#211C31" />
+            </linearGradient>
+            <linearGradient id="needleGrad" x1="510" y1="540" x2="210" y2="526" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFF9F2" />
+              <stop offset="50%" stop-color="#FDA4AF" />
+              <stop offset="100%" stop-color="#F45B69" />
+            </linearGradient>
+            <linearGradient id="dropGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#FB7185" stop-opacity="0.96" />
+              <stop offset="100%" stop-color="#F45B69" stop-opacity="0.14" />
+            </linearGradient>
+            <radialGradient id="dialAura" cx="50%" cy="56%" r="50%">
+              <stop offset="0%" stop-color="#F45B69" stop-opacity="0.34" />
+              <stop offset="100%" stop-color="#14121E" stop-opacity="0" />
             </radialGradient>
-            <linearGradient id="gaugeArc" x1="140" y1="430" x2="740" y2="430" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#F43F5E" />
-              <stop offset="28%" stop-color="#FB7185" />
-              <stop offset="56%" stop-color="#FACC15" />
-              <stop offset="100%" stop-color="#2DD4BF" />
-            </linearGradient>
-            <linearGradient id="arrowDrop" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#FB7185" stop-opacity="0.95" />
-              <stop offset="100%" stop-color="#F43F5E" stop-opacity="0.18" />
-            </linearGradient>
+            <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="10" result="blur" />
+              <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
           </defs>
 
-          <ellipse id="dial-glow" cx="440" cy="400" rx="340" ry="260" fill="url(#dialGlow)" />
-          <path d="M140 430 A300 300 0 0 1 740 430" stroke="rgba(247,243,255,0.12)" stroke-width="58" stroke-linecap="round" />
-          <path id="gauge-arc" d="M140 430 A300 300 0 0 1 740 430" stroke="url(#gaugeArc)" stroke-width="44" stroke-linecap="round" />
-          <path d="M206 430 A234 234 0 0 1 674 430" stroke="rgba(247,243,255,0.22)" stroke-width="3" stroke-dasharray="10 14" />
-
-          <g stroke="#F7F3FF" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round">
-            <line x1="178" y1="430" x2="212" y2="430" />
-            <line x1="216" y1="302" x2="246" y2="318" />
-            <line x1="312" y1="204" x2="328" y2="234" />
-            <line x1="440" y1="168" x2="440" y2="202" />
-            <line x1="568" y1="204" x2="552" y2="234" />
-            <line x1="664" y1="302" x2="634" y2="318" />
-            <line x1="702" y1="430" x2="668" y2="430" />
+          <!-- Layer 1: Architectural Background Glass Mullions & Dusk Skyline -->
+          <g id="arch-bg" opacity="0.42">
+            <rect x="110" y="90" width="800" height="690" rx="40" fill="#1C172B" stroke="rgba(245,184,65,0.18)" stroke-width="3" />
+            <line x1="310" y1="90" x2="310" y2="780" stroke="rgba(255,249,242,0.08)" stroke-width="3" />
+            <line x1="510" y1="90" x2="510" y2="780" stroke="rgba(255,249,242,0.08)" stroke-width="3" />
+            <line x1="710" y1="90" x2="710" y2="780" stroke="rgba(255,249,242,0.08)" stroke-width="3" />
+            <line x1="110" y1="430" x2="910" y2="430" stroke="rgba(255,249,242,0.06)" stroke-width="3" />
           </g>
 
-          <text x="128" y="492" text-anchor="middle" fill="#FB7185" font-size="38" font-weight="900">0%</text>
-          <text x="128" y="528" text-anchor="middle" fill="#AEA2C9" font-size="24" font-weight="700" letter-spacing="2">LOW</text>
-          <text x="440" y="102" text-anchor="middle" fill="#FACC15" font-size="30" font-weight="800" letter-spacing="4">CONFIDENCE</text>
-          <text x="748" y="492" text-anchor="middle" fill="#2DD4BF" font-size="34" font-weight="900">HIGH</text>
-          <text x="748" y="528" text-anchor="middle" fill="#AEA2C9" font-size="24" font-weight="700" letter-spacing="2">100%</text>
-
-          <g opacity="0.26">
-            <line x1="440" y1="430" x2="652" y2="294" stroke="#2DD4BF" stroke-width="10" stroke-linecap="round" stroke-dasharray="10 10" />
-            <circle cx="652" cy="294" r="10" fill="#2DD4BF" />
+          <!-- Warm Hanging Auditorium Spotlight Beam (sways gently) -->
+          <g id="spotlight-beam">
+            <polygon points="440,20 580,20 840,780 180,780" fill="url(#spotBeam)" />
+            <rect x="454" y="10" width="112" height="20" rx="10" fill="#3F355A" stroke="#F5B841" stroke-width="2" />
           </g>
 
-          <path id="plunge-arc" d="M618 268 C510 210, 340 214, 240 318" stroke="#F43F5E" stroke-width="7" stroke-linecap="round" stroke-dasharray="14 10" />
-          <polygon id="plunge-head" points="222,338 258,324 236,296" fill="#F43F5E" />
+          <!-- Subtle Stage Pedestal Floor -->
+          <path d="M90 780 Q510 742 930 780 L930 822 Q510 792 90 822 Z" fill="url(#stageFloor)" stroke="rgba(245,184,65,0.28)" stroke-width="2.5" />
 
-          <g id="crack-group" stroke="#F7F3FF" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
-            <path d="M236 284 L268 328 L250 354 L288 398 L266 426 L296 456" stroke-width="5.5" />
-            <path d="M268 328 L314 316 L334 336" stroke-width="3.5" />
-            <path d="M250 354 L208 366" stroke-width="3.5" />
-            <path d="M288 398 L336 392" stroke-width="3" />
-            <path d="M180 398 L216 420 L204 448" stroke-width="4" />
+          <!-- Layer 2: Executive Brass-Trimmed Confidence Dial -->
+          <ellipse id="dial-aura" cx="510" cy="520" rx="410" ry="310" fill="url(#dialAura)" />
+          <path d="M150 540 A360 360 0 0 1 870 540" stroke="rgba(10,8,16,0.68)" stroke-width="92" stroke-linecap="round" />
+          <path d="M150 540 A360 360 0 0 1 870 540" stroke="url(#brassBezel)" stroke-width="78" stroke-linecap="round" />
+          <path d="M150 540 A360 360 0 0 1 870 540" stroke="url(#gaugeArc)" stroke-width="52" stroke-linecap="round" filter="url(#softGlow)" />
+          <path id="inner-dash" d="M234 540 A276 276 0 0 1 786 540" stroke="rgba(255,249,242,0.3)" stroke-width="4.5" stroke-dasharray="14 16" stroke-linecap="round" />
+
+          <!-- Specular Glass Crescent -->
+          <path d="M250 338 A310 310 0 0 1 710 290" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="10" stroke-linecap="round" />
+
+          <!-- Tick marks -->
+          <g stroke="#FFF9F2" stroke-opacity="0.68" stroke-width="5" stroke-linecap="round">
+            <line x1="196" y1="540" x2="236" y2="540" />
+            <line x1="238" y1="386" x2="274" y2="404" />
+            <line x1="354" y1="266" x2="374" y2="302" />
+            <line x1="510" y1="224" x2="510" y2="264" />
+            <line x1="666" y1="266" x2="646" y2="302" />
+            <line x1="782" y1="386" x2="746" y2="404" />
+            <line x1="824" y1="540" x2="784" y2="540" />
           </g>
 
-          <g id="drop-arrows" fill="url(#arrowDrop)">
-            <path d="M350 492 L372 492 L372 548 L390 548 L361 584 L332 548 L350 548 Z" />
-            <path d="M508 492 L530 492 L530 548 L548 548 L519 584 L490 548 L508 548 Z" />
+          <!-- Gauge Labels (safe margins, explicit fills) -->
+          <text x="510" y="138" text-anchor="middle" style="fill:#F5B841" font-size="38" font-weight="900" letter-spacing="5">CONFIDENCE</text>
+          <text x="150" y="626" text-anchor="middle" style="fill:#F45B69" font-size="48" font-weight="900">0%</text>
+          <text x="150" y="668" text-anchor="middle" style="fill:#E2D9F3" font-size="28" font-weight="800" letter-spacing="3">LOW</text>
+          <text x="866" y="626" text-anchor="middle" style="fill:#2EC4B6" font-size="44" font-weight="900">HIGH</text>
+          <text x="866" y="668" text-anchor="middle" style="fill:#E2D9F3" font-size="28" font-weight="800" letter-spacing="3">100%</text>
+
+          <!-- Ghost High Needle + Curved Plunge Arc -->
+          <g opacity="0.3">
+            <line x1="510" y1="540" x2="762" y2="378" stroke="#2EC4B6" stroke-width="12" stroke-linecap="round" stroke-dasharray="12 12" />
+            <circle cx="762" cy="378" r="12" fill="#2EC4B6" />
+          </g>
+          <path id="plunge-arc" d="M726 344 C600 258, 390 266, 266 394" stroke="#F45B69" stroke-width="10" stroke-linecap="round" stroke-dasharray="18 14" />
+          <polygon points="244,422 290,404 260,368" fill="#F45B69" />
+
+          <!-- Shattered Glass Cracks & Shards -->
+          <g id="crack-group" stroke="#FFF9F2" stroke-linecap="round" stroke-linejoin="round" filter="url(#softGlow)">
+            <path d="M262 352 L302 412 L276 446 L326 498 L296 538 L334 578" stroke-width="7" />
+            <path d="M302 412 L362 394 L388 422" stroke-width="4.5" />
+            <path d="M276 446 L220 462" stroke-width="4.5" />
+            <path d="M196 496 L240 526 L222 564" stroke-width="5.5" />
+          </g>
+          <g id="sparks">
+            <polygon points="164,430 194,416 184,452" fill="#FB7185" />
+            <polygon points="222,308 250,326 218,340" fill="#F5B841" />
+            <polygon points="348,598 374,586 364,622" fill="#FECDD3" />
           </g>
 
-          <g id="needle" style="transform-origin: 440px 430px;">
-            <line x1="440" y1="430" x2="178" y2="418" stroke="#F43F5E" stroke-width="16" stroke-linecap="round" />
-            <line x1="440" y1="430" x2="184" y2="418" stroke="#FDA4AF" stroke-width="6" stroke-linecap="round" />
-            <circle cx="178" cy="418" r="10" fill="#FFFFFF" />
+          <!-- Downward Status Chevrons -->
+          <g id="drop-chevrons" fill="url(#dropGrad)">
+            <path d="M372 624 L406 624 L406 694 L434 694 L390 746 L346 694 L372 694 Z" />
+            <path d="M492 648 L528 648 L528 730 L556 730 L510 786 L464 730 L492 730 Z" />
+            <path d="M614 624 L648 624 L648 694 L676 694 L632 746 L588 694 L614 694 Z" />
           </g>
 
-          <circle cx="440" cy="430" r="46" fill="#1A1226" stroke="#F43F5E" stroke-width="8" />
-          <circle cx="440" cy="430" r="18" fill="#F43F5E" />
-
-          <g id="shards">
-            <polygon points="154,344 176,336 168,360" fill="#FB7185" opacity="0.85" />
-            <polygon points="204,242 222,256 198,266" fill="#FACC15" opacity="0.8" />
-            <polygon points="308,474 328,466 322,492" fill="#FDA4AF" opacity="0.7" />
+          <!-- Plunging Active Needle & Brushed Brass Hub -->
+          <g id="needle">
+            <line x1="510" y1="540" x2="206" y2="526" stroke="url(#needleGrad)" stroke-width="22" stroke-linecap="round" />
+            <line x1="510" y1="540" x2="214" y2="526" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" opacity="0.88" />
+            <circle cx="206" cy="526" r="14" fill="#FFFFFF" filter="url(#softGlow)" />
           </g>
-
-          <line id="leader-down" x1="440" y1="478" x2="440" y2="626" stroke="#F43F5E" stroke-width="4" stroke-dasharray="10 10" />
-          <circle cx="440" cy="626" r="7" fill="#F43F5E" />
+          <circle id="dial-hub" cx="510" cy="540" r="56" fill="#251F35" stroke="#F5B841" stroke-width="9" />
+          <circle cx="510" cy="540" r="24" fill="#F45B69" filter="url(#softGlow)" />
+          <circle cx="497" cy="527" r="7" fill="#FFFFFF" opacity="0.6" />
         </svg>
-
-        <div id="co-drops" class="callout-pill coral" style="bottom: 48px; left: 50%; transform: translateX(-50%);">
-          ▼ CONFIDENCE DROPS
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <svg id="leader-svg" class="leader-layer" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div class="callout-layer">
+      <div id="co-drops" class="callout-pill coral" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 600px; white-space: nowrap;">
+        ▼ CONFIDENCE DROPS
+      </div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Kya ek minute ki beizzati aapka confidence tod sakti hai? English mein iska powerful word hai: abase!"></div>
     </div>
   </div>
@@ -125,18 +167,29 @@
   <script src="../../templates/v2/motion.js"></script>
   <script>
     window.registerScene("abase-scene-01", 13.42, function (tl, ctx) {
-      tl.from(".abase-hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from(".scene-card", { scale: 0.92, opacity: 0, duration: 0.6, ease: "power2.out" }, 0.08);
-      // Plunge needle from HIGH (148deg right) down to 0% LOW (0deg left)
-      tl.fromTo("#needle", { rotation: 148 }, { rotation: 0, duration: 1.8, ease: "power3.inOut", transformOrigin: "440px 430px" }, 0.5);
-      tl.from("#crack-group", { opacity: 0, scale: 0.8, duration: 0.45, ease: "back.out(1.8)", transformOrigin: "260px 370px" }, 2.15);
-      tl.from("#shards", { opacity: 0, scale: 0.5, duration: 0.4, ease: "power2.out", transformOrigin: "220px 370px" }, 2.2);
-      tl.from("#plunge-arc, #plunge-head", { opacity: 0, duration: 0.5, ease: "power2.out" }, 1.0);
-      tl.from("#co-drops", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.9);
-      ctx.ambient.float(tl, "#drop-arrows", 13.42, 12, 2.2);
-      ctx.ambient.pulse(tl, "#dial-glow", 13.42, 1.08, 3.0);
-      ctx.ambient.pulse(tl, ".abase-hero-badge", 13.42, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      const dur = ctx.duration;
+      tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
+      tl.from("#abase-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
+
+      tl.fromTo("#needle", { attr: { transform: "rotate(148 510 540)" } }, { attr: { transform: "rotate(0 510 540)" }, duration: 1.65, ease: "power3.inOut" }, 0.35);
+      tl.to("#needle", { attr: { transform: "rotate(7 510 540)" }, duration: 0.44, yoyo: true, repeat: Math.ceil((dur - 2.0) / 0.44), ease: "sine.inOut" }, 2.05);
+
+      tl.from("#crack-group", { opacity: 0, scale: 0.72, duration: 0.4, ease: "back.out(1.9)", svgOrigin: "290 460" }, 1.85);
+      tl.from("#sparks", { opacity: 0, scale: 0.4, duration: 0.45, ease: "power2.out", svgOrigin: "260 450" }, 1.9);
+
+      ctx.ambient.sway(tl, "#spotlight-beam", dur, 3.5, 4.4, "510px 10px");
+      ctx.ambient.float(tl, "#sparks", dur, -22, 2.2, 2.1);
+      ctx.ambient.float(tl, "#drop-chevrons", dur, 22, 1.7);
+      ctx.ambient.strokeDash(tl, document.getElementById("plunge-arc"), dur, -44 * dur);
+      ctx.ambient.strokeDash(tl, document.getElementById("inner-dash"), dur, 24 * dur);
+      ctx.ambient.pulse(tl, "#dial-aura", dur, 1.1, 2.8, "510px 520px");
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+
+      tl.from("#co-drops", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.8);
+      ctx.anchorConnector(document.getElementById("leader-svg"), document.getElementById("co-drops"), document.getElementById("dial-hub"), tl, {
+        color: "#F45B69", fromSide: "top", toSide: "bottom", startAt: 1.9,
+      });
+    });
   </script>
 </body>
 </html>

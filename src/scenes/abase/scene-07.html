@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>abase — Quick Recap & Self-Check</title>
+  <title>abase — Quick Recap</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
@@ -12,43 +12,75 @@
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#2DD4BF" stroke-width="1.6" stroke-dasharray="10 16" opacity="0.38" />
-        <circle cx="540" cy="740" r="590" stroke="#FACC15" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.3" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="abase-topbar">
-      <div class="abase-hero-badge">
-        <div class="abase-eyebrow">• VOCAB POWER •</div>
-        <div class="abase-word">ABASE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABASE</span>
       </div>
     </div>
 
-    <div class="hero-stage">
-      <div class="recap-card" id="recap-card">
-        <div class="recap-badge">✓ QUICK RECAP</div>
-        <div class="recap-word">abase <span>(v.)</span></div>
+    <!-- Balanced Flex-Column Stage: Large Dial + Tight Gap + Quick Recap -->
+    <div class="recap-stage">
+      <div class="recap-hero">
+        <svg id="abase-recap-svg" class="hero-svg" viewBox="70 80 880 730" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
+          <defs>
+            <linearGradient id="spotBeam7" x1="510" y1="80" x2="510" y2="800" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F5B841" stop-opacity="0.24" />
+              <stop offset="100%" stop-color="#14121E" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="gaugeArc7" x1="150" y1="540" x2="870" y2="540" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F45B69" />
+              <stop offset="32%" stop-color="#F88379" />
+              <stop offset="60%" stop-color="#F5B841" />
+              <stop offset="100%" stop-color="#2EC4B6" />
+            </linearGradient>
+            <linearGradient id="needleGrad7" x1="510" y1="540" x2="210" y2="526" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFF9F2" />
+              <stop offset="50%" stop-color="#FDA4AF" />
+              <stop offset="100%" stop-color="#F45B69" />
+            </linearGradient>
+            <linearGradient id="dropGrad7" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#FB7185" stop-opacity="0.96" />
+              <stop offset="100%" stop-color="#F45B69" stop-opacity="0.14" />
+            </linearGradient>
+          </defs>
 
-        <div id="rc-meaning" class="recap-row">
-          <div class="recap-row-label">MEANING</div>
-          <div class="recap-row-value">To humiliate or degrade • neecha dikhana</div>
-        </div>
+          <polygon id="spotlight-beam7" points="440,80 580,80 840,790 180,790" fill="url(#spotBeam7)" />
+          <path d="M150 540 A360 360 0 0 1 870 540" stroke="#2D2542" stroke-width="82" stroke-linecap="round" />
+          <path d="M150 540 A360 360 0 0 1 870 540" stroke="url(#gaugeArc7)" stroke-width="54" stroke-linecap="round" />
+          <path id="inner-dash" d="M234 540 A276 276 0 0 1 786 540" stroke="rgba(255,249,242,0.32)" stroke-width="5" stroke-dasharray="14 16" stroke-linecap="round" />
+          <text x="510" y="136" text-anchor="middle" style="fill:#F5B841" font-size="38" font-weight="900" letter-spacing="5">CONFIDENCE</text>
+          <text x="150" y="624" text-anchor="middle" style="fill:#F45B69" font-size="46" font-weight="900">0%</text>
+          <text x="866" y="624" text-anchor="middle" style="fill:#2EC4B6" font-size="42" font-weight="900">HIGH</text>
+          <g stroke="#FFF9F2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M262 352 L302 412 L276 446 L326 498 L296 538 L334 578" stroke-width="7.5" />
+            <path d="M302 412 L362 394 L388 422" stroke-width="4.5" />
+          </g>
+          <g id="drop-chevrons" fill="url(#dropGrad7)">
+            <path d="M372 624 L406 624 L406 694 L434 694 L390 746 L346 694 L372 694 Z" />
+            <path d="M492 648 L528 648 L528 730 L556 730 L510 786 L464 730 L492 730 Z" />
+            <path d="M614 624 L648 624 L648 694 L676 694 L632 746 L588 694 L614 694 Z" />
+          </g>
+          <g id="needle">
+            <line x1="510" y1="540" x2="206" y2="526" stroke="url(#needleGrad7)" stroke-width="22" stroke-linecap="round" />
+            <circle cx="206" cy="526" r="14" fill="#FFFFFF" />
+          </g>
+          <circle cx="510" cy="540" r="56" fill="#251F35" stroke="#F5B841" stroke-width="9" />
+          <circle cx="510" cy="540" r="24" fill="#F45B69" />
+        </svg>
+      </div>
 
-        <div id="rc-hook" class="recap-row" style="border-color: rgba(244,63,94,0.42);">
-          <div class="recap-row-label" style="color:#FB7185;">MEMORY HOOK</div>
-          <div class="recap-row-value">A + BASE = drop to base level</div>
-        </div>
-
-        <div id="rc-prompt" class="recap-prompt">
-          Ab apne dimaag mein iska ek sentence banao
-        </div>
+      <div class="recap-zone">
+        <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
+        <div id="rc-mean" class="recap-line"><strong>abase (verb)</strong> — humiliate, degrade • neecha dikhana</div>
+        <div id="rc-hook" class="recap-line" style="color:#FECDD3;"><strong>A + BASE</strong> = drop someone to base level</div>
+        <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Quick recap: abase, A plus BASE, matlab neecha dikhana. Ab apne dimaag mein iska ek sentence banao."></div>
     </div>
   </div>
@@ -57,13 +89,19 @@
   <script src="../../templates/v2/motion.js"></script>
   <script>
     window.registerScene("abase-scene-07", 12.36, function (tl, ctx) {
-      tl.from("#recap-card", { scale: 0.9, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
-      tl.from("#rc-meaning", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
-      tl.from("#rc-hook", { y: 24, opacity: 0, duration: 0.45, ease: "power2.out" }, 1.0);
-      tl.from("#rc-prompt", { scale: 0.85, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.5);
-      ctx.ambient.pulse(tl, "#rc-prompt", 12.36, 1.035, 2.8);
-      ctx.ambient.pulse(tl, ".abase-hero-badge", 12.36, 1.025, 3.6);
-    }, { heroMode: "svg" });
+      const dur = ctx.duration;
+      tl.from("#abase-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
+      tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
+      tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
+      tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+
+      ctx.ambient.sway(tl, "#spotlight-beam7", dur, 3.5, 4.4, "510px 80px");
+      tl.to("#needle", { attr: { transform: "rotate(7 510 540)" }, duration: 0.7, yoyo: true, repeat: Math.ceil(dur / 0.7), ease: "sine.inOut" }, 0);
+      ctx.ambient.float(tl, "#drop-chevrons", dur, 22, 1.7);
+      ctx.ambient.strokeDash(tl, document.getElementById("inner-dash"), dur, 24 * dur);
+      ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+    });
   </script>
 </body>
 </html>

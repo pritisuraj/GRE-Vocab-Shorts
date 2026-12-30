@@ -270,7 +270,7 @@ body {
 
 .hero-svg text { fill: var(--ink); font-size: 32px; font-weight: 700; }
 .hero-svg .svg-label { font-size: 36px; font-weight: 800; letter-spacing: 0.4px; }
-.hero-svg .svg-sublabel { font-size: 26px; font-weight: 600; fill: var(--muted); }
+.hero-svg .svg-sublabel { font-size: 30px; font-weight: 700; fill: #F1F5F9; }
 .mono { font-family: var(--font-mono); }
 .pop, .spin { transform-box: fill-box; transform-origin: center; }
 .hl { transform-box: fill-box; transform-origin: left center; }
@@ -450,9 +450,9 @@ body {
 .compare-card.right { border-top-color: var(--coral); }
 
 .compare-badge {
-  padding: 10px 24px;
+  padding: 11px 26px;
   border-radius: 999px;
-  font-size: 27px;
+  font-size: 30px;
   line-height: 1.15;
   font-weight: 800;
   letter-spacing: 1.6px;
@@ -509,49 +509,88 @@ body {
 }
 
 /* ----------------------------------------------------------------------------
-   7. Scene 7 Quick Recap / Self-Check (App-Ready — Zero Social CTAs)
+   7. Scene 7 Quick Recap / Self-Check (Balanced Flex-Column, Zero Dead Gap)
    ---------------------------------------------------------------------------- */
-.recap-zone {
+.recap-stage {
   position: absolute;
+  z-index: 5;
+  top: 300px;
+  bottom: 248px;
+  left: 56px;
+  right: 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 44px;
+}
+
+.recap-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.recap-hero svg {
+  width: min(880px, 100%);
+  height: auto;
+  max-height: 690px;
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(0 24px 44px rgba(0, 0, 0, 0.45));
+}
+
+.recap-zone {
+  position: relative;
   z-index: 6;
-  left: 72px;
-  right: 72px;
-  bottom: 290px;
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 18px;
+  gap: 20px;
+}
+
+/* Legacy positioning fallback only when .recap-zone is placed outside .recap-stage */
+.stage > .recap-zone {
+  position: absolute;
+  left: 56px;
+  right: 56px;
+  bottom: 256px;
+  width: auto;
 }
 
 .recap-heading {
-  font-size: 44px;
-  line-height: 1.18;
-  font-weight: 800;
+  font-size: 52px;
+  line-height: 1.16;
+  font-weight: 900;
   color: var(--gold);
   text-shadow: 0 0 24px var(--glow-warm);
 }
 
 .recap-line {
-  font-size: 34px;
-  line-height: 1.28;
+  font-size: 43px;
+  line-height: 1.3;
   font-weight: 700;
-  color: var(--ink);
-  max-width: 920px;
+  color: #FFFFFF;
+  max-width: 960px;
   overflow-wrap: break-word;
+  text-shadow: 0 4px 14px rgba(0, 0, 0, 0.65);
 }
 
 .recap-prompt {
   display: inline-block;
-  padding: 16px 34px;
+  padding: 20px 38px;
   border-radius: 999px;
-  max-width: 920px;
-  background: rgba(250, 204, 21, 0.12);
-  border: 2px solid rgba(250, 204, 21, 0.55);
-  color: var(--gold);
-  font-size: 30px;
+  max-width: 960px;
+  background: rgba(250, 204, 21, 0.14);
+  border: 2.5px solid rgba(250, 204, 21, 0.65);
+  color: #FEF08A;
+  font-size: 38px;
   line-height: 1.24;
-  font-weight: 700;
+  font-weight: 800;
   overflow-wrap: break-word;
 }
 

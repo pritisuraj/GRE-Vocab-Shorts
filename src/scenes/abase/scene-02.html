@@ -12,57 +12,113 @@
     <div class="sky"></div>
     <div class="starfield"></div>
     <div class="ambient-halo"></div>
-    <svg class="concentric-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <g class="rings-spin">
-        <circle cx="540" cy="740" r="460" stroke="#2DD4BF" stroke-width="1.5" stroke-dasharray="10 16" opacity="0.35" />
-        <circle cx="540" cy="740" r="590" stroke="#F43F5E" stroke-width="1.2" stroke-dasharray="8 20" opacity="0.28" />
-      </g>
-    </svg>
     <div class="vignette"></div>
 
-    <div class="abase-topbar">
-      <div class="abase-hero-badge">
-        <div class="abase-eyebrow">• VOCAB POWER •</div>
-        <div class="abase-word">ABASE</div>
+    <div class="topbar-v2">
+      <div class="hero-badge">
+        <span class="badge-eyebrow">• VOCAB POWER •</span>
+        <span class="hero-word">ABASE</span>
       </div>
+      <span class="pos-badge">(verb)</span>
     </div>
 
-    <div class="hero-stage">
-      <div class="scene-card" style="padding: 50px 54px; gap: 28px; justify-content: flex-start;">
-        <!-- Vector Word Card Header + Downward Rank-Drop Icon -->
-        <svg class="hero-svg hero-svg-fallback" viewBox="0 0 840 320" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:840px;height:320px;">
-          <rect x="16" y="16" width="808" height="288" rx="36" fill="rgba(15,10,22,0.72)" stroke="rgba(244,63,94,0.45)" stroke-width="3" />
-          <!-- Left: Rank-drop stairs icon -->
-          <g id="rank-stairs">
-            <rect x="64" y="88" width="44" height="164" rx="10" fill="rgba(45,212,191,0.32)" stroke="#2DD4BF" stroke-width="3" />
-            <rect x="122" y="138" width="44" height="114" rx="10" fill="rgba(250,204,21,0.28)" stroke="#FACC15" stroke-width="3" />
-            <rect x="180" y="192" width="44" height="60" rx="10" fill="rgba(244,63,94,0.38)" stroke="#F43F5E" stroke-width="3" />
-            <path id="rank-arrow" d="M74 66 L196 164 M196 164 L162 162 M196 164 L190 130" stroke="#F43F5E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Architectural Marble & Brass 3-Tier Status Podium -->
+    <div class="hero-stage" style="top: 382px; height: 760px;">
+      <div class="hero-camera">
+        <svg class="hero-svg" viewBox="0 0 980 680" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:980px;height:680px;">
+          <defs>
+            <linearGradient id="pedTeal" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#2EC4B6" />
+              <stop offset="60%" stop-color="#15847B" />
+              <stop offset="100%" stop-color="#0E4F4B" />
+            </linearGradient>
+            <linearGradient id="pedAmber" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F5B841" />
+              <stop offset="60%" stop-color="#D9822B" />
+              <stop offset="100%" stop-color="#783F0E" />
+            </linearGradient>
+            <linearGradient id="pedCoral" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F45B69" />
+              <stop offset="60%" stop-color="#C83447" />
+              <stop offset="100%" stop-color="#6B1424" />
+            </linearGradient>
+            <linearGradient id="hallSpot" x1="230" y1="0" x2="230" y2="560" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#2EC4B6" stop-opacity="0.22" />
+              <stop offset="100%" stop-color="#14121E" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+
+          <!-- Background glass atrium columns & warm spotlight -->
+          <g opacity="0.28" fill="#3B3156">
+            <rect x="92" y="60" width="26" height="530" rx="8" />
+            <rect x="477" y="60" width="26" height="530" rx="8" />
+            <rect x="862" y="60" width="26" height="530" rx="8" />
           </g>
-          <!-- Right: Word, POS, Pronunciation -->
-          <text x="278" y="134" fill="#F7F3FF" font-size="86" font-weight="900" letter-spacing="3">abase</text>
-          <rect x="572" y="78" width="136" height="54" rx="27" fill="rgba(45,212,191,0.16)" stroke="#2DD4BF" stroke-width="2.5" />
-          <text x="640" y="114" text-anchor="middle" fill="#99F6E4" font-size="28" font-weight="800">verb</text>
+          <polygon id="podium-spot" points="160,0 300,0 360,590 100,590" fill="url(#hallSpot)" />
 
-          <rect x="278" y="168" width="380" height="68" rx="20" fill="rgba(250,204,21,0.12)" stroke="rgba(250,204,21,0.55)" stroke-width="2.5" />
-          <text x="468" y="213" text-anchor="middle" fill="#FEF08A" font-size="36" font-weight="800">/əˈbeɪs/  •  uh-BAYSS</text>
+          <!-- Architectural polished floor beam -->
+          <rect x="70" y="586" width="840" height="24" rx="12" fill="#2F2844" stroke="rgba(245,184,65,0.34)" stroke-width="2.5" />
+
+          <!-- Pedestal 1: HIGH DIGNITY -->
+          <g id="step-1">
+            <rect x="128" y="198" width="204" height="388" rx="24" fill="url(#pedTeal)" stroke="#99F6E4" stroke-width="3.5" />
+            <rect x="148" y="216" width="26" height="348" rx="13" fill="#FFFFFF" opacity="0.16" />
+            <rect x="118" y="186" width="224" height="24" rx="12" fill="#F5B841" />
+            <text x="230" y="274" text-anchor="middle" style="fill:#120E1C" font-size="32" font-weight="900">HIGH</text>
+            <text x="230" y="314" text-anchor="middle" style="fill:#ECFEFF" font-size="26" font-weight="800" letter-spacing="1">DIGNITY</text>
+          </g>
+
+          <!-- Pedestal 2: LOWER -->
+          <g id="step-2">
+            <rect x="388" y="330" width="204" height="256" rx="24" fill="url(#pedAmber)" stroke="#FEF08A" stroke-width="3.5" />
+            <rect x="408" y="348" width="24" height="218" rx="12" fill="#FFFFFF" opacity="0.16" />
+            <rect x="378" y="318" width="224" height="24" rx="12" fill="#F5B841" />
+            <text x="490" y="402" text-anchor="middle" style="fill:#120E1C" font-size="32" font-weight="900">LOWER</text>
+          </g>
+
+          <!-- Pedestal 3: ABASED -->
+          <g id="step-3">
+            <rect x="648" y="454" width="204" height="132" rx="24" fill="url(#pedCoral)" stroke="#FECDD3" stroke-width="3.5" />
+            <rect x="668" y="472" width="22" height="96" rx="11" fill="#FFFFFF" opacity="0.16" />
+            <text x="750" y="514" text-anchor="middle" style="fill:#FFF9F2" font-size="30" font-weight="900">ABASED</text>
+            <text x="750" y="552" text-anchor="middle" style="fill:#FFE4E6" font-size="26" font-weight="800">0% RANK</text>
+          </g>
+
+          <!-- Brass Crown floating over high dignity podium -->
+          <g id="crown-ghost">
+            <path d="M180 148 L198 102 L230 132 L262 102 L280 148 Z" fill="#F5B841" stroke="#FEF08A" stroke-width="3.5" stroke-linejoin="round" />
+            <circle cx="198" cy="96" r="6" fill="#FFF9F2" />
+            <circle cx="230" cy="124" r="5" fill="#FFF9F2" />
+            <circle cx="262" cy="96" r="6" fill="#FFF9F2" />
+          </g>
+
+          <!-- Curved Plunge Path -->
+          <path id="rank-arc" d="M294 170 C470 96, 660 176, 742 308" stroke="#F45B69" stroke-width="10" stroke-linecap="round" stroke-dasharray="18 14" />
+          <polygon points="756,338 708,314 756,288" fill="#F45B69" />
+
+          <!-- Stylized Business Figure lowered on bottom step -->
+          <g id="lowered-fig">
+            <circle cx="750" cy="356" r="38" fill="#FDA4AF" stroke="#FFE4E6" stroke-width="3" />
+            <path d="M726 346 Q750 326 774 346" stroke="#251F35" stroke-width="10" stroke-linecap="round" fill="none" />
+            <path d="M694 452 C694 398 806 398 806 452 Z" fill="#BE123C" stroke="#FECDD3" stroke-width="3" />
+            <!-- Subtle collar & tie -->
+            <polygon points="742,412 758,412 754,444 746,444" fill="#F5B841" />
+          </g>
+
+          <g id="def-chevrons" fill="#FB7185">
+            <path d="M476 218 L504 218 L504 274 L526 274 L490 314 L454 274 L476 274 Z" />
+          </g>
         </svg>
-
-        <!-- English Meaning Box -->
-        <div id="en-box" style="width:100%;padding:30px 36px;border-radius:30px;background:rgba(15,10,22,0.72);border:2px solid rgba(244,63,94,0.4);">
-          <div style="font-size:24px;font-weight:800;letter-spacing:0.22em;text-transform:uppercase;color:#FB7185;margin-bottom:10px;">ENGLISH MEANING</div>
-          <div style="font-size:40px;line-height:1.28;font-weight:800;color:#F7F3FF;">To humiliate, degrade, or lower in dignity.</div>
-        </div>
-
-        <!-- Hindi Meaning Box -->
-        <div id="hi-box" style="width:100%;padding:30px 36px;border-radius:30px;background:rgba(15,10,22,0.72);border:2px solid rgba(45,212,191,0.42);">
-          <div style="font-size:24px;font-weight:800;letter-spacing:0.22em;text-transform:uppercase;color:#2DD4BF;margin-bottom:10px;">HINDI MEANING</div>
-          <div style="font-size:38px;line-height:1.3;font-weight:700;color:#E6DEFA;">Khud ko ya kisi aur ko neecha dikhana, beizzat karna.</div>
-        </div>
       </div>
     </div>
 
-    <div class="caption-zone full-width">
+    <div class="def-text-zone">
+      <div id="def-ipa" class="def-ipa">/əˈbeɪs/ &nbsp;•&nbsp; uh-BAYSS</div>
+      <div id="def-en" class="def-en">To humiliate, degrade, or lower in dignity.</div>
+      <div id="def-hi" class="def-hi">Khud ko ya kisi aur ko neecha dikhana, beizzat karna.</div>
+    </div>
+
+    <div class="caption-zone">
       <div class="caption-v2" data-caption="Abase ek verb hai, uh-BAYSS. Meaning: humiliate, degrade, yaani khud ko ya kisi aur ko neecha dikhana."></div>
     </div>
   </div>
@@ -71,14 +127,23 @@
   <script src="../../templates/v2/motion.js"></script>
   <script>
     window.registerScene("abase-scene-02", 15.00, function (tl, ctx) {
-      tl.from(".scene-card", { y: 36, opacity: 0, duration: 0.6, ease: "power2.out" }, 0);
-      tl.from("#rank-stairs", { x: -24, opacity: 0, duration: 0.55, ease: "back.out(1.6)" }, 0.3);
-      tl.from("#rank-arrow", { opacity: 0, y: -22, duration: 0.65, ease: "power2.out" }, 0.55);
-      tl.from("#en-box", { y: 30, opacity: 0, duration: 0.55, ease: "back.out(1.4)" }, 0.9);
-      tl.from("#hi-box", { y: 30, opacity: 0, duration: 0.55, ease: "back.out(1.4)" }, 1.6);
-      ctx.ambient.float(tl, "#rank-arrow", 15.00, 8, 2.4);
-      ctx.ambient.pulse(tl, ".abase-hero-badge", 15.00, 1.02, 3.8);
-    }, { heroMode: "svg" });
+      const dur = ctx.duration;
+      tl.from("#step-1", { y: 80, opacity: 0, duration: 0.55, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#step-2", { y: 80, opacity: 0, duration: 0.55, ease: "back.out(1.4)" }, 0.3);
+      tl.from("#step-3", { y: 80, opacity: 0, duration: 0.55, ease: "back.out(1.4)" }, 0.5);
+      tl.from("#crown-ghost", { y: -28, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 0.65);
+      tl.from("#lowered-fig", { y: -80, opacity: 0, duration: 0.75, ease: "bounce.out" }, 0.9);
+      tl.from("#def-ipa", { scale: 0.85, opacity: 0, duration: 0.45, ease: "back.out(1.6)" }, 0.6);
+      tl.from("#def-en", { y: 24, opacity: 0, duration: 0.5, ease: "power2.out" }, 1.0);
+      tl.from("#def-hi", { y: 24, opacity: 0, duration: 0.5, ease: "power2.out" }, 1.6);
+
+      ctx.ambient.sway(tl, "#podium-spot", dur, 3, 4.2, "230px 0px");
+      ctx.ambient.strokeDash(tl, document.getElementById("rank-arc"), dur, -42 * dur);
+      ctx.ambient.float(tl, "#crown-ghost", dur, -14, 2.5);
+      ctx.ambient.float(tl, "#def-chevrons", dur, 18, 1.8);
+      ctx.ambient.sway(tl, "#lowered-fig", dur, 4.5, 2.8, "750px 452px");
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
+    });
   </script>
 </body>
 </html>

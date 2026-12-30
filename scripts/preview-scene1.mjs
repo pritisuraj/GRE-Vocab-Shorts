@@ -6238,7 +6238,7 @@ ${v2BaseCss}
     text-align: center;
   }
   .caption-text {
-    font-size: 56px; line-height: 1.22; font-weight: 800;
+    font-size: 48px; line-height: 1.24; font-weight: 800;
     letter-spacing: -0.015em; color: ${palette.ink};
   }
   .caption-text .hl {
@@ -6537,7 +6537,7 @@ ${v2BaseCss}
     text-align: center;
   }
   .caption-text {
-    font-size: 56px; line-height: 1.22; font-weight: 800;
+    font-size: 48px; line-height: 1.24; font-weight: 800;
     letter-spacing: -0.015em; color: ${palette.ink};
   }
   .caption-text .hl {
@@ -6688,7 +6688,7 @@ ${v2BaseCss}
       <div class="bottom-zone">
         <div class="caption-box">
           <div class="caption-text">
-            Jab tez <span class="hl">toofan ya shor</span> dheere-dheere shaant hota hai — word hai: <span class="hl-cyan">abate!</span>
+            Jab tez <span class="hl">toofan ya shor</span> shaant ho —<br />word hai: <span class="hl-cyan">abate!</span>
           </div>
         </div>
 
@@ -6832,7 +6832,7 @@ ${v2BaseCss}
     text-align: center;
   }
   .caption-text {
-    font-size: 56px; line-height: 1.22; font-weight: 800;
+    font-size: 48px; line-height: 1.24; font-weight: 800;
     letter-spacing: -0.015em; color: ${palette.ink};
   }
   .caption-text .hl {
@@ -7007,7 +7007,7 @@ ${v2BaseCss}
       <div class="bottom-zone">
         <div class="caption-box">
           <div class="caption-text">
-            Galti par sabki nazrein aap par aur <span class="hl">chehra laal</span> — word hai: <span class="hl-peach">abash!</span>
+            Galti par <span class="hl">chehra laal</span> pad jaye —<br />word hai: <span class="hl-peach">abash!</span>
           </div>
         </div>
 
@@ -7029,7 +7029,323 @@ ${v2BaseCss}
 </body>
 </html>`;
 
-  const html = topic === "abash"
+  const abbreviatePreviewHtml = `<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: ${WIDTH}px; height: ${HEIGHT}px; overflow: hidden; }
+  body {
+    background: radial-gradient(circle at 50% 42%, ${groundInner} 0%, ${palette.ground} 78%);
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: ${palette.ink};
+  }
+  .stage {
+    position: relative; width: 100%; height: 100%;
+    padding: 66px 56px 56px;
+    display: flex; flex-direction: column;
+  }
+  .ambient {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(680px 580px at 50% 44%, rgba(74,222,128,0.18) 0%, transparent 66%),
+      radial-gradient(520px 460px at 18% 22%, rgba(251,191,36,0.12) 0%, transparent 64%),
+      radial-gradient(520px 460px at 84% 76%, rgba(163,230,53,0.12) 0%, transparent 64%);
+  }
+  .grid {
+    position: absolute; inset: 0; opacity: 0.42;
+    background-image:
+      radial-gradient(rgba(216,250,232,0.14) 2px, transparent 2px),
+      linear-gradient(to right, ${grid} 1px, transparent 1px),
+      linear-gradient(to bottom, ${grid} 1px, transparent 1px);
+    background-size: 64px 64px, 128px 128px, 128px 128px;
+  }
+  .orbit-rings {
+    position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0.24;
+  }
+  .content {
+    position: relative; z-index: 2;
+    display: flex; flex-direction: column; height: 100%;
+    justify-content: space-between; align-items: center;
+  }
+
+  /* Top-Centered Hero Word Badge (NO scene counters, NO "GRE") */
+  .hero-badge-wrap {
+    width: 100%; display: flex; justify-content: center;
+  }
+  .hero-badge {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 20px 62px 24px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, rgba(21,51,41,0.92) 0%, rgba(10,28,22,0.96) 100%);
+    border: 2.5px solid rgba(74,222,128,0.42);
+    box-shadow:
+      0 20px 54px rgba(0,0,0,0.55),
+      0 0 64px rgba(74,222,128,0.22),
+      inset 0 1px 0 rgba(255,255,255,0.14);
+  }
+  .badge-eyebrow {
+    font-size: 23px; font-weight: 800; letter-spacing: 0.28em;
+    color: ${palette.accent2};
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .badge-word {
+    font-size: 86px; font-weight: 900; letter-spacing: 0.08em; line-height: 1.02;
+    background: linear-gradient(180deg, #FFFFFF 0%, #BBF7D0 52%, #4ADE80 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 28px rgba(74,222,128,0.55));
+  }
+
+  /* Central Hero SVG Card */
+  .hero-wrap {
+    position: relative; flex: 1; width: 100%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 22px 0;
+  }
+  .hero-card {
+    position: relative; width: 968px; height: 870px;
+    border-radius: 56px;
+    background: linear-gradient(165deg, rgba(21,51,41,0.90) 0%, rgba(8,20,16,0.96) 100%);
+    border: 2.5px solid ${border};
+    box-shadow:
+      0 32px 84px rgba(0,0,0,0.6),
+      inset 0 1px 0 rgba(255,255,255,0.08);
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  .callout-pill {
+    position: absolute; bottom: 48px; left: 50%; transform: translateX(-50%);
+    display: inline-flex; align-items: center; gap: 14px;
+    padding: 18px 46px; border-radius: 999px;
+    background: rgba(74,222,128,0.16);
+    border: 2.5px solid ${palette.accent};
+    color: #DCFCE7;
+    font-size: 36px; font-weight: 800; letter-spacing: 0.12em;
+    text-transform: uppercase;
+    box-shadow: 0 16px 40px rgba(0,0,0,0.52), 0 0 44px rgba(74,222,128,0.28);
+    white-space: nowrap;
+  }
+  .callout-dot {
+    width: 16px; height: 16px; border-radius: 999px;
+    background: ${p.gold || "#FACC15"};
+    box-shadow: 0 0 18px ${p.gold || "#FACC15"};
+  }
+
+  /* Bottom Caption & Palette Swatches (NO dotted progress bar) */
+  .bottom-zone {
+    width: 100%; display: flex; flex-direction: column; gap: 26px;
+  }
+  .caption-box {
+    width: 100%;
+    padding: 36px 40px;
+    border-radius: 40px;
+    background: rgba(21,51,41,0.92);
+    border: 2px solid ${border};
+    box-shadow: 0 24px 60px rgba(0,0,0,0.48);
+    text-align: center;
+  }
+  .caption-text {
+    font-size: 54px; line-height: 1.22; font-weight: 800;
+    letter-spacing: -0.015em; color: ${palette.ink};
+  }
+  .caption-text .hl {
+    color: ${p.gold || "#FACC15"};
+    text-shadow: 0 0 28px rgba(250,204,21,0.45);
+  }
+  .caption-text .hl-em {
+    color: ${palette.accent};
+    text-shadow: 0 0 28px rgba(74,222,128,0.48);
+  }
+  .swatches {
+    display: flex; gap: 14px; width: 100%;
+  }
+  .sw {
+    flex: 1; height: 62px; border-radius: 18px;
+    border: 2px solid rgba(255,255,255,0.14);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; font-weight: 700; font-family: Consolas, monospace;
+    letter-spacing: 0.03em;
+  }
+  .footer {
+    display: flex; justify-content: space-between; width: 100%;
+    font-size: 22px; font-weight: 700; color: ${palette.muted};
+    letter-spacing: 0.14em; text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="ambient"></div>
+    <div class="grid"></div>
+    <svg class="orbit-rings" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="540" cy="860" r="460" stroke="${palette.accent}" stroke-width="1.5" stroke-dasharray="10 16" />
+      <circle cx="540" cy="860" r="620" stroke="${palette.accent2}" stroke-width="1.2" stroke-dasharray="8 20" />
+    </svg>
+
+    <div class="content">
+      <!-- Top-Centered Hero Word Badge -->
+      <div class="hero-badge-wrap">
+        <div class="hero-badge">
+          <div class="badge-eyebrow">• VOCAB POWER •</div>
+          <div class="badge-word">ABBREVIATE</div>
+        </div>
+      </div>
+
+      <!-- Central SVG: Long Word Bar Snipped by Precision Vector Scissors into Short Badge -->
+      <div class="hero-wrap">
+        <div class="hero-card">
+          <svg width="900" height="720" viewBox="0 0 900 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="emAura" cx="50%" cy="46%" r="46%">
+                <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.34" />
+                <stop offset="55%" stop-color="#FBBF24" stop-opacity="0.10" />
+                <stop offset="100%" stop-color="#081410" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="longBarGrad" x1="90" y1="150" x2="810" y2="150" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1E4D3D" />
+                <stop offset="46%" stop-color="#153A2E" />
+                <stop offset="100%" stop-color="#102921" stop-opacity="0.65" />
+              </linearGradient>
+              <linearGradient id="keepBarGrad" x1="90" y1="150" x2="365" y2="150" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#4ADE80" stop-opacity="0.32" />
+                <stop offset="100%" stop-color="#A3E635" stop-opacity="0.22" />
+              </linearGradient>
+              <linearGradient id="shortBadgeGrad" x1="250" y1="450" x2="650" y2="540" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#4ADE80" />
+                <stop offset="100%" stop-color="#A3E635" />
+              </linearGradient>
+              <linearGradient id="bladeGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#F8FAFC" />
+                <stop offset="55%" stop-color="#CBD5E1" />
+                <stop offset="100%" stop-color="#94A3B8" />
+              </linearGradient>
+            </defs>
+
+            <!-- Soft emerald aura -->
+            <circle cx="450" cy="330" r="300" fill="url(#emAura)" />
+
+            <!-- Top Label -->
+            <text x="450" y="92" text-anchor="middle" fill="#8FB8A5" font-size="26" font-weight="800" letter-spacing="4" font-family="Segoe UI, Arial, sans-serif">FULL WORD</text>
+
+            <!-- Long Glowing Word Bar: INFORMATION -->
+            <g>
+              <!-- Full container -->
+              <rect x="86" y="122" width="728" height="122" rx="28" fill="url(#longBarGrad)" stroke="#4ADE80" stroke-opacity="0.55" stroke-width="3.5" />
+              <!-- Kept prefix glow: INFO -->
+              <rect x="86" y="122" width="272" height="122" rx="28" fill="url(#keepBarGrad)" stroke="#4ADE80" stroke-width="4" />
+              <!-- Subtle trimmed section hatch lines -->
+              <g stroke="#FBBF24" stroke-opacity="0.18" stroke-width="3" stroke-linecap="round">
+                <line x1="418" y1="138" x2="394" y2="228" />
+                <line x1="478" y1="138" x2="454" y2="228" />
+                <line x1="538" y1="138" x2="514" y2="228" />
+                <line x1="598" y1="138" x2="574" y2="228" />
+                <line x1="658" y1="138" x2="634" y2="228" />
+                <line x1="718" y1="138" x2="694" y2="228" />
+                <line x1="778" y1="138" x2="754" y2="228" />
+              </g>
+              <!-- Word Text -->
+              <text x="222" y="203" text-anchor="middle" fill="#F2FFF8" font-size="56" font-weight="900" letter-spacing="5" font-family="Segoe UI, Arial, sans-serif">INFO</text>
+              <text x="585" y="203" text-anchor="middle" fill="#8FB8A5" fill-opacity="0.72" font-size="54" font-weight="800" letter-spacing="5" font-family="Segoe UI, Arial, sans-serif">RMATION</text>
+              <!-- Strikethrough / trim line on RMATION -->
+              <line x1="398" y1="184" x2="778" y2="184" stroke="#FBBF24" stroke-opacity="0.65" stroke-width="5" stroke-dasharray="14 10" stroke-linecap="round" />
+            </g>
+
+            <!-- Vertical Dashed Cut Line -->
+            <line x1="364" y1="100" x2="364" y2="278" stroke="#FBBF24" stroke-width="4" stroke-dasharray="12 10" stroke-linecap="round" />
+
+            <!-- Spark bursts at the snip point -->
+            <g stroke="#FACC15" stroke-width="4.5" stroke-linecap="round">
+              <line x1="364" y1="244" x2="342" y2="226" />
+              <line x1="364" y1="244" x2="388" y2="226" />
+              <line x1="364" y1="266" x2="334" y2="274" />
+              <line x1="364" y1="266" x2="394" y2="274" />
+            </g>
+
+            <!-- Animated Vector Scissors at Cut Point (cleanly positioned below cut line) -->
+            <g transform="translate(364, 306) scale(0.76) rotate(-18)">
+              <!-- Blades -->
+              <path d="M-8 0 L-22 -102 Q-12 -118 0 -98 L12 0 Z" fill="url(#bladeGrad)" stroke="#081410" stroke-width="3" />
+              <path d="M8 0 L22 -102 Q12 -118 0 -98 L-12 0 Z" fill="url(#bladeGrad)" stroke="#081410" stroke-width="3" opacity="0.92" />
+              <!-- Pivot screw -->
+              <circle cx="0" cy="-14" r="9" fill="#FBBF24" stroke="#081410" stroke-width="3" />
+              <!-- Shanks -->
+              <line x1="-8" y1="0" x2="-34" y2="58" stroke="#4ADE80" stroke-width="11" stroke-linecap="round" />
+              <line x1="8" y1="0" x2="34" y2="58" stroke="#4ADE80" stroke-width="11" stroke-linecap="round" />
+              <!-- Handle rings -->
+              <circle cx="-40" cy="80" r="24" fill="none" stroke="#FBBF24" stroke-width="10" />
+              <circle cx="40" cy="80" r="24" fill="none" stroke="#FBBF24" stroke-width="10" />
+            </g>
+
+            <!-- Compression Flow Arrow (centered cleanly to the right of scissors) -->
+            <g>
+              <line x1="508" y1="278" x2="508" y2="390" stroke="#4ADE80" stroke-width="5" stroke-dasharray="10 10" stroke-linecap="round" />
+              <path d="M488 374 L508 400 L528 374" stroke="#4ADE80" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+            </g>
+
+            <!-- Secondary quick example pills flanking the center -->
+            <g>
+              <rect x="614" y="302" width="222" height="68" rx="20" fill="#102820" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="2.5" />
+              <text x="725" y="346" text-anchor="middle" fill="#FDE68A" font-size="26" font-weight="800" font-family="Segoe UI, Arial, sans-serif">DOCTOR → DR.</text>
+            </g>
+            <g>
+              <rect x="64" y="302" width="224" height="68" rx="20" fill="#102820" stroke="#4ADE80" stroke-opacity="0.55" stroke-width="2.5" />
+              <text x="176" y="346" text-anchor="middle" fill="#BBF7D0" font-size="26" font-weight="800" font-family="Segoe UI, Arial, sans-serif">MISTER → MR.</text>
+            </g>
+
+            <!-- Shortened Result Badge: INFO -->
+            <g>
+              <rect x="278" y="424" width="344" height="122" rx="61" fill="url(#shortBadgeGrad)" />
+              <rect x="278" y="424" width="344" height="122" rx="61" fill="none" stroke="#F2FFF8" stroke-opacity="0.45" stroke-width="4" />
+              <text x="450" y="505" text-anchor="middle" fill="#081410" font-size="64" font-weight="900" letter-spacing="6" font-family="Segoe UI, Arial, sans-serif">INFO</text>
+              <!-- Left/Right compression arrows outside badge -->
+              <path d="M210 485 L254 485 M238 467 L256 485 L238 503" stroke="#FBBF24" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+              <path d="M690 485 L646 485 M662 467 L644 485 L662 503" stroke="#FBBF24" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+            </g>
+
+            <!-- Dashed leader line down to callout pill -->
+            <line x1="450" y1="548" x2="450" y2="622" stroke="#4ADE80" stroke-width="4" stroke-dasharray="10 10" />
+            <circle cx="450" cy="622" r="7" fill="#FACC15" />
+          </svg>
+
+          <div class="callout-pill">
+            <span class="callout-dot"></span>
+            <span>SHORTENED</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Caption & Palette Swatches (NO dotted progress bar) -->
+      <div class="bottom-zone">
+        <div class="caption-box">
+          <div class="caption-text">
+            Doctor ko <span class="hl">Dr.</span>, Mister ko <span class="hl">Mr.</span> —<br />ise kehte hain: <span class="hl-em">abbreviate!</span>
+          </div>
+        </div>
+
+        <div class="swatches">
+          <div class="sw" style="background:${palette.ground};color:${palette.ink}">${palette.ground}</div>
+          <div class="sw" style="background:${surface};color:${palette.ink}">${surface}</div>
+          <div class="sw" style="background:${palette.accent};color:${palette.ground}">${palette.accent}</div>
+          <div class="sw" style="background:${palette.accent2};color:${palette.ground}">${palette.accent2}</div>
+          <div class="sw" style="background:${active};color:${palette.ground}">${active}</div>
+        </div>
+
+        <div class="footer">
+          <span>HyperFrames-Shorts · SVG-Only</span>
+          <span>1080×1920 · 30 fps · abbreviate</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>`;
+
+  const html = topic === "abbreviate"
+    ? abbreviatePreviewHtml
+    : topic === "abash"
     ? abashPreviewHtml
     : topic === "abate"
     ? abatePreviewHtml

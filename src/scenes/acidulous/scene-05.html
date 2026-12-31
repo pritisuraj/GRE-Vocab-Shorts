@@ -26,11 +26,11 @@
     <div class="compare-grid">
       <div id="syn-col" class="compare-col left">
         <span class="compare-badge">SYNONYMS ≈</span>
-        <div class="compare-media" style="width:210px;height:210px;">
-          <svg viewBox="0 0 210 210" width="210" height="210" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle id="syn-ring" cx="105" cy="105" r="84" stroke="#EAB308" stroke-width="5" stroke-dasharray="16 12" />
-            <circle cx="105" cy="105" r="64" fill="#1F403B" stroke="#EAB308" stroke-width="3" />
-            <path id="syn-arrow" d="M105 154 L105 66 M105 66 L72 100 M105 66 L138 100" stroke="#EAB308" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+        <div class="compare-media" style="width:220px;height:220px;">
+          <svg viewBox="0 0 220 220" width="220" height="220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle id="syn-ring" cx="110" cy="110" r="88" stroke="#EAB308" stroke-width="5" stroke-dasharray="18 12" />
+            <circle cx="110" cy="110" r="68" fill="#1F403B" />
+            <path id="syn-arrow" d="M110 156 L110 64 M110 64 L74 100 M110 64 L146 100" stroke="#EAB308" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </div>
         <div class="compare-title" style="color:#EAB308;">Tangy &amp; Sharp</div>
@@ -44,11 +44,11 @@
 
       <div id="ant-col" class="compare-col right">
         <span class="compare-badge">ANTONYMS ≠</span>
-        <div class="compare-media" style="width:210px;height:210px;">
-          <svg viewBox="0 0 210 210" width="210" height="210" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle id="ant-ring" cx="105" cy="105" r="84" stroke="#2DD4BF" stroke-width="5" stroke-dasharray="16 12" />
-            <circle cx="105" cy="105" r="64" fill="#1F403B" stroke="#2DD4BF" stroke-width="3" />
-            <path id="ant-arrow" d="M105 56 L105 144 M105 144 L72 110 M105 144 L138 110" stroke="#2DD4BF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+        <div class="compare-media" style="width:220px;height:220px;">
+          <svg viewBox="0 0 220 220" width="220" height="220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle id="ant-ring" cx="110" cy="110" r="88" stroke="#2DD4BF" stroke-width="5" stroke-dasharray="18 12" />
+            <circle cx="110" cy="110" r="68" fill="#1F403B" />
+            <path id="ant-arrow" d="M110 64 L110 156 M110 156 L74 120 M110 156 L146 120" stroke="#2DD4BF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </div>
         <div class="compare-title" style="color:#2DD4BF;">Sweet &amp; Gentle</div>
@@ -74,11 +74,11 @@
       tl.from("#syn-col", { x: -46, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
       tl.from("#ant-col", { x: 46, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.55);
       tl.from("#syn-col .open-word-item", { y: 22, opacity: 0, duration: 0.4, stagger: 0.45, ease: "power2.out" }, 0.9);
-      tl.from("#ant-col .open-word-item", { y: 22, opacity: 0, duration: 0.4, stagger: 0.45, ease: "power2.out" }, 3.6);
-      ctx.ambient.float(tl, "#syn-arrow", dur, -14, 1.8);
-      ctx.ambient.float(tl, "#ant-arrow", dur, 14, 1.8);
-      tl.to("#syn-ring", { rotation: 14 * dur, duration: dur, ease: "none", svgOrigin: "105 105" }, 0);
-      tl.to("#ant-ring", { rotation: -14 * dur, duration: dur, ease: "none", svgOrigin: "105 105" }, 0);
+      tl.from("#ant-col .open-word-item", { y: 22, opacity: 0, duration: 0.4, stagger: 0.45, ease: "power2.out" }, 3.4);
+      ctx.ambient.float(tl, "#syn-arrow", dur, -12, 1.8);
+      ctx.ambient.float(tl, "#ant-arrow", dur, 12, 1.8);
+      tl.to("#syn-ring", { rotation: 14 * dur, duration: dur, ease: "none", svgOrigin: "110 110" }, 0);
+      tl.to("#ant-ring", { rotation: -14 * dur, duration: dur, ease: "none", svgOrigin: "110 110" }, 0);
       ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.6);
     });
   </script>

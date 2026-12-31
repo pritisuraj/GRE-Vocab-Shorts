@@ -31,16 +31,26 @@
       </div>
     </div>
 
-    <div class="hero-stage" style="top: 868px; height: 700px;">
+    <div class="hero-stage" style="top: 740px; height: 960px;">
       <div class="hero-camera">
-        <svg class="hero-svg" viewBox="0 0 1020 640" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:1020px;height:640px;">
-          
-      <rect x="140" y="150" width="740" height="330" rx="34" fill="#172E2C" stroke="#FBBF24" stroke-width="4" />
-      <rect x="240" y="220" width="320" height="190" rx="22" fill="#21403D" stroke="#5EEAD4" stroke-width="4" />
-      <text x="400" y="328" text-anchor="middle" style="fill:#F0FDFA;font-size:34px" font-weight="900">SCHEDULE</text>
-      <circle cx="710" cy="315" r="72" fill="#5EEAD4" />
-      <text x="710" y="330" text-anchor="middle" style="fill:#0E1918;font-size:40px" font-weight="900">OK</text>
-        </svg>
+        <div class="hybrid-hero-wrap">
+          <svg class="hybrid-svg-overlay" viewBox="0 0 1080 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="s6Glow" cx="50%" cy="50%" r="46%">
+                <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.34" />
+                <stop offset="56%" stop-color="#FBBF24" stop-opacity="0.14" />
+                <stop offset="100%" stop-color="#0E1918" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <ellipse id="s6-aura" cx="540" cy="480" rx="460" ry="340" fill="url(#s6Glow)" />
+            <g id="s6-sparks" fill="#FBBF24">
+              <circle cx="145" cy="360" r="5" opacity="0.72" />
+              <circle cx="945" cy="390" r="6" fill="#5EEAD4" opacity="0.78" />
+              <circle cx="185" cy="680" r="5" fill="#5EEAD4" opacity="0.68" />
+            </g>
+          </svg>
+          <img id="s6-png" class="hybrid-png" src="./asset/acquiesce_scene06.png" alt="acquiesce example scene" style="width: 980px; height: 960px; transform: scale(1.22) translateY(-10px);" />
+        </div>
       </div>
     </div>
 
@@ -55,12 +65,11 @@
     window.registerScene("acquiesce-scene-06", 13.80, function (tl, ctx) {
       const dur = ctx.duration;
       tl.from(".example-text-zone", { y: -22, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.1);
-      tl.from(".hero-svg", { scale: 0.92, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.25);
+      tl.from("#s6-png", { scale: 1.08, y: 34, opacity: 0, duration: 0.75, ease: "power2.out" }, 0.25);
+      ctx.ambient.float(tl, "#s6-png", dur, -10, 3.2);
+      ctx.ambient.float(tl, "#s6-sparks", dur, -20, 2.5, 0.4);
+      ctx.ambient.pulse(tl, "#s6-aura", dur, 1.12, 2.8, "540px 480px");
       ctx.ambient.pulse(tl, "#glow-target", dur, 1.06, 2.2);
-      const exF = document.getElementById("ex-float");
-      if (exF) ctx.ambient.float(tl, exF, dur, -12, 2.4);
-      const d6 = document.querySelector(".hero-svg [stroke-dasharray]");
-      if (d6) ctx.ambient.strokeDash(tl, d6, dur, -36 * dur);
       ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>

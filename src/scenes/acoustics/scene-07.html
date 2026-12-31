@@ -23,30 +23,7 @@
 
     <div class="recap-stage">
       <div class="recap-hero">
-        <svg id="acoustics-recap-svg" class="hero-svg" viewBox="70 70 880 740" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
-          
-      <defs>
-        <radialGradient id="acouAura" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#F97316" stop-opacity="0.34" /><stop offset="100%" stop-color="#18100E" stop-opacity="0" />
-        </radialGradient>
-      </defs>
-      <ellipse id="hero-aura" cx="510" cy="460" rx="400" ry="300" fill="url(#acouAura)" />
-      <!-- Curved timber diffuser panels + soundwaves -->
-      <g id="hero-main">
-        <rect x="130" y="160" width="760" height="520" rx="40" fill="#2E1C18" stroke="#F97316" stroke-width="5" />
-        <g fill="#F97316" opacity="0.88">
-          <rect x="200" y="340" width="46" height="160" rx="23" />
-          <rect x="280" y="260" width="46" height="320" rx="23" fill="#2DD4BF" />
-          <rect x="360" y="310" width="46" height="220" rx="23" />
-          <rect x="440" y="210" width="46" height="420" rx="23" fill="#FDBA74" />
-          <rect x="520" y="250" width="46" height="340" rx="23" fill="#2DD4BF" />
-          <rect x="600" y="290" width="46" height="260" rx="23" />
-          <rect x="680" y="230" width="46" height="380" rx="23" fill="#FDBA74" />
-          <rect x="760" y="350" width="46" height="140" rx="23" />
-        </g>
-      </g>
-      <text x="510" y="756" text-anchor="middle" style="fill:#FDBA74;font-size:34px" font-weight="900" letter-spacing="4">WARM CLEAR SOUND</text>
-        </svg>
+        <img id="s7-png" class="recap-hero-png" src="./asset/acoustics_scene01.png" alt="acoustics recap hero" />
       </div>
 
       <div class="recap-zone">
@@ -67,14 +44,14 @@
   <script>
     window.registerScene("acoustics-scene-07", 12.70, function (tl, ctx) {
       const dur = ctx.duration;
-      tl.from("#acoustics-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#s7-png", { scale: 0.9, y: 24, opacity: 0, duration: 0.65, ease: "back.out(1.4)" }, 0.1);
       tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
       tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
       tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
       tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
-      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
-      ctx.ambient.float(tl, "#hero-float", dur, -16, 2.2, 0.4);
+      ctx.ambient.float(tl, "#s7-png", dur, -10, 3.0);
       ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>
 </body>

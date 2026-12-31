@@ -24,6 +24,7 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 desktop.ini
+.downloaded_artifacts.json
 
 # Environment / secrets
 .env

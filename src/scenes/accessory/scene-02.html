@@ -22,19 +22,55 @@
       <span class="pos-badge">(noun)</span>
     </div>
 
-    <div class="hero-stage" style="top: 382px; height: 760px;">
+    <div class="hero-stage" style="top: 396px; height: 730px;">
       <div class="hero-camera">
-        <svg class="hero-svg" viewBox="0 0 980 680" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:980px;height:680px;">
-          
-      <g id="def-art">
-        <circle cx="310" cy="310" r="130" fill="#2B182D" stroke="#F472B6" stroke-width="5" />
-        <text x="310" y="302" text-anchor="middle" style="fill:#FDE68A;font-size:36px" font-weight="900">MAIN</text>
-        <text x="310" y="348" text-anchor="middle" style="fill:#FFF7ED;font-size:28px" font-weight="700">ITEM</text>
-        <text x="500" y="330" text-anchor="middle" style="fill:#FDE68A;font-size:76px" font-weight="900">+</text>
-        <circle cx="690" cy="310" r="130" fill="#3A213C" stroke="#FDE68A" stroke-width="5" stroke-dasharray="16 12" />
-        <text x="690" y="302" text-anchor="middle" style="fill:#F472B6;font-size:34px" font-weight="900">EXTRA</text>
-        <text x="690" y="348" text-anchor="middle" style="fill:#FFF7ED;font-size:28px" font-weight="700">STYLE</text>
-      </g>
+        <svg class="hero-svg" viewBox="0 0 1020 680" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:1020px;height:680px;">
+          <defs>
+            <linearGradient id="vkA" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F472B6" /><stop offset="100%" stop-color="#2B182D" />
+            </linearGradient>
+            <linearGradient id="vkB" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FDE68A" /><stop offset="100%" stop-color="#FDE68A" />
+            </linearGradient>
+            <linearGradient id="vkC" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FBBF24" /><stop offset="100%" stop-color="#2B182D" />
+            </linearGradient>
+            <radialGradient id="vkHalo2" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#F472B6" stop-opacity="0.28" /><stop offset="100%" stop-color="#160D17" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <ellipse id="vk-aura2" cx="510" cy="340" rx="440" ry="230" fill="url(#vkHalo2)" />
+          <path d="M90 526 C260 526, 330 486, 510 486 C690 486, 760 446, 930 446" stroke="#3A213C" stroke-width="50" stroke-linecap="round" />
+          <path id="vk-path-flow" d="M90 526 C260 526, 330 486, 510 486 C690 486, 760 446, 930 446" stroke="#FDE68A" stroke-width="9" stroke-dasharray="20 16" stroke-linecap="round" />
+
+          <g id="vk-node-1">
+            <circle cx="200" cy="242" r="102" fill="#160D17" opacity="0.65" />
+            <circle cx="200" cy="234" r="94" fill="url(#vkA)" />
+            <text x="200" y="254" text-anchor="middle" style="fill:#FFF7ED;font-size:66px" font-weight="900">1</text>
+            <text x="200" y="382" text-anchor="middle" style="fill:#F472B6;font-size:34px" font-weight="900" letter-spacing="2">SENSE</text>
+            <text x="200" y="424" text-anchor="middle" style="fill:#D8B4C8;font-size:26px" font-weight="700">(noun)</text>
+          </g>
+
+          <g id="vk-node-2">
+            <circle cx="510" cy="202" r="110" fill="#160D17" opacity="0.65" />
+            <circle cx="510" cy="194" r="102" fill="url(#vkB)" />
+            <text x="510" y="216" text-anchor="middle" style="fill:#160D17;font-size:70px" font-weight="900">★</text>
+            <text x="510" y="346" text-anchor="middle" style="fill:#FDE68A;font-size:34px" font-weight="900" letter-spacing="2">CORE</text>
+            <text x="510" y="388" text-anchor="middle" style="fill:#D8B4C8;font-size:26px" font-weight="700">meaning</text>
+          </g>
+
+          <g id="vk-node-3">
+            <circle cx="820" cy="162" r="102" fill="#160D17" opacity="0.65" />
+            <circle cx="820" cy="154" r="94" fill="url(#vkC)" />
+            <path d="M778 156 L808 186 L866 124" stroke="#160D17" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+            <text x="820" y="302" text-anchor="middle" style="fill:#FBBF24;font-size:34px" font-weight="900" letter-spacing="2">USAGE</text>
+            <text x="820" y="344" text-anchor="middle" style="fill:#D8B4C8;font-size:26px" font-weight="700">clarity</text>
+          </g>
+
+          <g id="vk-bar">
+            <rect x="170" y="582" width="680" height="62" rx="31" fill="rgba(58, 33, 60, 0.92)" stroke="#F472B6" stroke-width="3" />
+            <text x="510" y="624" text-anchor="middle" style="fill:#FFF7ED;font-size:30px" font-weight="900" letter-spacing="3">EXTRA ADD-ON</text>
+          </g>
         </svg>
       </div>
     </div>
@@ -55,13 +91,18 @@
   <script>
     window.registerScene("accessory-scene-02", 20.22, function (tl, ctx) {
       const dur = ctx.duration;
-      tl.from("#def-art", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.15);
+      tl.from("#vk-node-1", { y: 50, scale: 0.72, opacity: 0, duration: 0.55, ease: "back.out(1.6)", svgOrigin: "200 234" }, 0.15);
+      tl.from("#vk-node-2", { y: 50, scale: 0.72, opacity: 0, duration: 0.55, ease: "back.out(1.6)", svgOrigin: "510 194" }, 0.45);
+      tl.from("#vk-node-3", { y: 50, scale: 0.72, opacity: 0, duration: 0.55, ease: "back.out(1.6)", svgOrigin: "820 154" }, 0.75);
+      tl.from("#vk-bar", { y: 24, opacity: 0, duration: 0.5, ease: "power2.out" }, 1.0);
       tl.from("#def-ipa", { scale: 0.85, opacity: 0, duration: 0.45, ease: "back.out(1.6)" }, 0.55);
       tl.from("#def-en", { y: 24, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.95);
       tl.from("#def-hi", { y: 24, opacity: 0, duration: 0.5, ease: "power2.out" }, 1.45);
-      ctx.ambient.float(tl, "#def-art", dur, -12, 2.8);
-      const d2 = document.querySelector(".hero-svg [stroke-dasharray]");
-      if (d2) ctx.ambient.strokeDash(tl, d2, dur, -42 * dur);
+      ctx.ambient.strokeDash(tl, document.getElementById("vk-path-flow"), dur, -44 * dur);
+      ctx.ambient.float(tl, "#vk-node-1", dur, -12, 2.8);
+      ctx.ambient.float(tl, "#vk-node-2", dur, 12, 3.0, 0.4);
+      ctx.ambient.float(tl, "#vk-node-3", dur, -10, 2.6, 0.8);
+      ctx.ambient.pulse(tl, "#vk-aura2", dur, 1.12, 3.0, "510px 340px");
       ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>

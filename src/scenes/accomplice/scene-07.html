@@ -23,27 +23,7 @@
 
     <div class="recap-stage">
       <div class="recap-hero">
-        <svg id="accomplice-recap-svg" class="hero-svg" viewBox="70 70 880 740" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
-          
-      <defs>
-        <linearGradient id="acmpBeam" x1="510" y1="110" x2="510" y2="740" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.3" /><stop offset="100%" stop-color="#0D1317" stop-opacity="0" />
-        </linearGradient>
-      </defs>
-      <!-- Streetlamp casting noir beam -->
-      <rect x="498" y="100" width="24" height="620" fill="#223440" />
-      <rect x="430" y="90" width="160" height="28" rx="14" fill="#38BDF8" />
-      <polygon points="440,118 580,118 850,740 170,740" fill="url(#acmpBeam)" />
-      <!-- Two linked silhouettes -->
-      <g id="hero-main">
-        <circle cx="350" cy="400" r="56" fill="#18242C" stroke="#38BDF8" stroke-width="5" />
-        <path d="M270 670 C270 500 430 500 430 670 Z" fill="#18242C" stroke="#38BDF8" stroke-width="5" />
-        <circle cx="670" cy="400" r="56" fill="#18242C" stroke="#F87171" stroke-width="5" />
-        <path d="M590 670 C590 500 750 500 750 670 Z" fill="#18242C" stroke="#F87171" stroke-width="5" />
-        <line x1="406" y1="490" x2="614" y2="490" stroke="#F87171" stroke-width="10" stroke-dasharray="16 12" />
-      </g>
-      <text x="510" y="790" text-anchor="middle" style="fill:#FECACA;font-size:34px" font-weight="900" letter-spacing="4">SECRET PARTNER</text>
-        </svg>
+        <img id="s7-png" class="recap-hero-png" src="./asset/accomplice_scene01.png" alt="accomplice recap hero" />
       </div>
 
       <div class="recap-zone">
@@ -64,14 +44,14 @@
   <script>
     window.registerScene("accomplice-scene-07", 11.72, function (tl, ctx) {
       const dur = ctx.duration;
-      tl.from("#accomplice-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#s7-png", { scale: 0.9, y: 24, opacity: 0, duration: 0.65, ease: "back.out(1.4)" }, 0.1);
       tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
       tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
       tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
       tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
-      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
-      ctx.ambient.float(tl, "#hero-float", dur, -16, 2.2, 0.4);
+      ctx.ambient.float(tl, "#s7-png", dur, -10, 3.0);
       ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>
 </body>

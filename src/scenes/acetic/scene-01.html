@@ -21,33 +21,35 @@
       </div>
     </div>
 
-    <div class="hero-stage">
+    <div class="hero-stage" style="top: 256px; height: 1240px;">
       <div class="hero-camera">
-        <svg id="acetic-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
-          
-      <defs>
-        <radialGradient id="actcAura" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.34" /><stop offset="100%" stop-color="#161411" stop-opacity="0" />
-        </radialGradient>
-      </defs>
-      <ellipse id="hero-aura" cx="510" cy="460" rx="390" ry="300" fill="url(#actcAura)" />
-      <!-- Flask / Vinegar Bottle -->
-      <g id="hero-main">
-        <rect x="448" y="130" width="124" height="140" rx="18" fill="#2B251E" stroke="#38BDF8" stroke-width="6" />
-        <path d="M448 270 L280 610 Q260 660 320 660 L700 660 Q760 660 740 610 L572 270 Z" fill="#2B251E" stroke="#38BDF8" stroke-width="7" stroke-linejoin="round" />
-        <path d="M346 470 L674 470 L726 604 Q740 638 696 638 L324 638 Q280 638 294 604 Z" fill="#F59E0B" opacity="0.9" />
-        <text x="510" y="574" text-anchor="middle" style="fill:#161411;font-size:42px" font-weight="900">pH LOW</text>
-      </g>
-      <g id="hero-float" fill="#38BDF8">
-        <circle cx="470" cy="400" r="18" /><circle cx="556" cy="360" r="14" /><circle cx="510" cy="310" r="12" />
-      </g>
-      <text x="510" y="754" text-anchor="middle" style="fill:#FDE68A;font-size:34px" font-weight="900" letter-spacing="4">SHARP VINEGAR</text>
-        </svg>
+        <div class="hybrid-hero-wrap">
+          <svg class="hybrid-svg-overlay" viewBox="0 0 1080 1240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="s1BackGlow" cx="50%" cy="48%" r="46%">
+                <stop offset="0%" stop-color="#FACC15" stop-opacity="0.32" />
+                <stop offset="52%" stop-color="#F59E0B" stop-opacity="0.18" />
+                <stop offset="100%" stop-color="#161411" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <ellipse id="s1-aura" cx="540" cy="610" rx="460" ry="380" fill="url(#s1BackGlow)" />
+            <circle id="s1-orbit" cx="540" cy="600" r="430" stroke="#F59E0B" stroke-opacity="0.24" stroke-width="3" stroke-dasharray="18 22" />
+            <g id="s1-sparks" fill="#FACC15">
+              <circle cx="205" cy="390" r="6" opacity="0.82" />
+              <circle cx="885" cy="430" r="7" fill="#F59E0B" opacity="0.82" />
+              <circle cx="170" cy="680" r="5" fill="#38BDF8" opacity="0.72" />
+              <circle cx="910" cy="690" r="6" opacity="0.76" />
+              <circle cx="315" cy="240" r="5" fill="#FFFBEB" opacity="0.65" />
+              <circle cx="775" cy="255" r="5" fill="#FACC15" opacity="0.72" />
+            </g>
+          </svg>
+          <img id="s1-png" class="hybrid-png" src="./asset/acetic_scene01.png" alt="acetic hero visual" style="width: 960px; height: 1200px; transform: scale(1.14) translateY(-14px);" />
+        </div>
       </div>
     </div>
 
     <div class="callout-layer">
-      <div id="co-hook" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 680px; white-space: nowrap;">
+      <div id="co-hook" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1378px; max-width: 720px; white-space: nowrap;">
         VINEGAR SOUR
       </div>
     </div>
@@ -63,13 +65,12 @@
     window.registerScene("acetic-scene-01", 11.24, function (tl, ctx) {
       const dur = ctx.duration;
       tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from("#acetic-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
-      tl.from("#co-hook", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
-      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
-      ctx.ambient.float(tl, "#hero-float", dur, -18, 2.2, 0.5);
-      ctx.ambient.pulse(tl, "#hero-aura", dur, 1.12, 2.8, "510px 460px");
-      const d1 = document.querySelector("#acetic-hero-svg [stroke-dasharray]");
-      if (d1) ctx.ambient.strokeDash(tl, d1, dur, -42 * dur);
+      tl.from("#s1-png", { scale: 1.0, y: 36, opacity: 0, duration: 0.72, ease: "power2.out" }, 0.08);
+      tl.from("#co-hook", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#s1-png", dur, -12, 3.2);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.8, "540px 610px");
+      tl.to("#s1-orbit", { rotation: 6 * dur, duration: dur, ease: "none", svgOrigin: "540 600" }, 0);
+      ctx.ambient.float(tl, "#s1-sparks", dur, -24, 2.6, 0.3);
       ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>

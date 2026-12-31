@@ -23,23 +23,7 @@
 
     <div class="recap-stage">
       <div class="recap-hero">
-        <svg id="accord-recap-svg" class="hero-svg" viewBox="70 70 880 740" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
-          
-      <defs>
-        <radialGradient id="acrdAura" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#34D399" stop-opacity="0.34" /><stop offset="100%" stop-color="#0B1B18" stop-opacity="0" />
-        </radialGradient>
-      </defs>
-      <ellipse id="hero-aura" cx="510" cy="460" rx="400" ry="300" fill="url(#acrdAura)" />
-      <!-- Two interlocking harmony rings -->
-      <g id="hero-main">
-        <circle cx="400" cy="420" r="176" stroke="#34D399" stroke-width="26" fill="none" />
-        <circle cx="620" cy="420" r="176" stroke="#F59E0B" stroke-width="26" fill="none" />
-        <circle cx="510" cy="420" r="64" fill="#F0FDF4" />
-        <text x="510" y="438" text-anchor="middle" style="fill:#0B1B18;font-size:52px" font-weight="900">✓</text>
-      </g>
-      <text x="510" y="720" text-anchor="middle" style="fill:#A7F3D0;font-size:36px" font-weight="900" letter-spacing="5">PEACEFUL ACCORD</text>
-        </svg>
+        <img id="s7-png" class="recap-hero-png" src="./asset/accord_scene01.png" alt="accord recap hero" />
       </div>
 
       <div class="recap-zone">
@@ -60,14 +44,14 @@
   <script>
     window.registerScene("accord-scene-07", 10.97, function (tl, ctx) {
       const dur = ctx.duration;
-      tl.from("#accord-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#s7-png", { scale: 0.9, y: 24, opacity: 0, duration: 0.65, ease: "back.out(1.4)" }, 0.1);
       tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
       tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
       tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
       tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
-      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
-      ctx.ambient.float(tl, "#hero-float", dur, -16, 2.2, 0.4);
+      ctx.ambient.float(tl, "#s7-png", dur, -10, 3.0);
       ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>
 </body>

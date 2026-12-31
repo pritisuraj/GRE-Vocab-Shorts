@@ -23,26 +23,7 @@
 
     <div class="recap-stage">
       <div class="recap-hero">
-        <svg id="acetic-recap-svg" class="hero-svg" viewBox="70 70 880 740" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
-          
-      <defs>
-        <radialGradient id="actcAura" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.34" /><stop offset="100%" stop-color="#161411" stop-opacity="0" />
-        </radialGradient>
-      </defs>
-      <ellipse id="hero-aura" cx="510" cy="460" rx="390" ry="300" fill="url(#actcAura)" />
-      <!-- Flask / Vinegar Bottle -->
-      <g id="hero-main">
-        <rect x="448" y="130" width="124" height="140" rx="18" fill="#2B251E" stroke="#38BDF8" stroke-width="6" />
-        <path d="M448 270 L280 610 Q260 660 320 660 L700 660 Q760 660 740 610 L572 270 Z" fill="#2B251E" stroke="#38BDF8" stroke-width="7" stroke-linejoin="round" />
-        <path d="M346 470 L674 470 L726 604 Q740 638 696 638 L324 638 Q280 638 294 604 Z" fill="#F59E0B" opacity="0.9" />
-        <text x="510" y="574" text-anchor="middle" style="fill:#161411;font-size:42px" font-weight="900">pH LOW</text>
-      </g>
-      <g id="hero-float" fill="#38BDF8">
-        <circle cx="470" cy="400" r="18" /><circle cx="556" cy="360" r="14" /><circle cx="510" cy="310" r="12" />
-      </g>
-      <text x="510" y="754" text-anchor="middle" style="fill:#FDE68A;font-size:34px" font-weight="900" letter-spacing="4">SHARP VINEGAR</text>
-        </svg>
+        <img id="s7-png" class="recap-hero-png" src="./asset/acetic_scene01.png" alt="acetic recap hero" />
       </div>
 
       <div class="recap-zone">
@@ -63,14 +44,14 @@
   <script>
     window.registerScene("acetic-scene-07", 11.21, function (tl, ctx) {
       const dur = ctx.duration;
-      tl.from("#acetic-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#s7-png", { scale: 0.9, y: 24, opacity: 0, duration: 0.65, ease: "back.out(1.4)" }, 0.1);
       tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
       tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
       tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
       tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
-      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
-      ctx.ambient.float(tl, "#hero-float", dur, -16, 2.2, 0.4);
+      ctx.ambient.float(tl, "#s7-png", dur, -10, 3.0);
       ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>
 </body>

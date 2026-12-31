@@ -23,32 +23,7 @@
 
     <div class="recap-stage">
       <div class="recap-hero">
-        <svg id="acerbity-recap-svg" class="hero-svg" viewBox="70 70 880 740" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
-          
-      <defs>
-        <radialGradient id="acrbAura" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#A3E635" stop-opacity="0.32" /><stop offset="100%" stop-color="#13160B" stop-opacity="0" />
-        </radialGradient>
-      </defs>
-      <ellipse id="hero-aura" cx="510" cy="460" rx="390" ry="300" fill="url(#acrbAura)" />
-      <!-- Sharp sliced lime wedge + sparks -->
-      <g id="hero-main">
-        <circle cx="510" cy="440" r="210" fill="#65A30D" stroke="#F7FEE7" stroke-width="10" />
-        <circle cx="510" cy="440" r="176" fill="#A3E635" />
-        <g stroke="#323A1C" stroke-width="10">
-          <line x1="510" y1="264" x2="510" y2="616" />
-          <line x1="334" y1="440" x2="686" y2="440" />
-          <line x1="386" y1="316" x2="634" y2="564" />
-          <line x1="634" y1="316" x2="386" y2="564" />
-        </g>
-        <circle cx="510" cy="440" r="28" fill="#F7FEE7" />
-      </g>
-      <g id="hero-float" fill="#FB7185">
-        <polygon points="220,240 248,296 192,296" />
-        <polygon points="800,260 828,316 772,316" />
-      </g>
-      <text x="510" y="746" text-anchor="middle" style="fill:#D9F99D;font-size:34px" font-weight="900" letter-spacing="4">BITING SHARPNESS</text>
-        </svg>
+        <img id="s7-png" class="recap-hero-png" src="./asset/acerbity_scene01.png" alt="acerbity recap hero" />
       </div>
 
       <div class="recap-zone">
@@ -69,14 +44,14 @@
   <script>
     window.registerScene("acerbity-scene-07", 13.24, function (tl, ctx) {
       const dur = ctx.duration;
-      tl.from("#acerbity-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#s7-png", { scale: 0.9, y: 24, opacity: 0, duration: 0.65, ease: "back.out(1.4)" }, 0.1);
       tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
       tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
       tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
       tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
-      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
-      ctx.ambient.float(tl, "#hero-float", dur, -16, 2.2, 0.4);
+      ctx.ambient.float(tl, "#s7-png", dur, -10, 3.0);
       ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>
 </body>

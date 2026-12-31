@@ -23,35 +23,7 @@
 
     <div class="recap-stage">
       <div class="recap-hero">
-        <svg id="accommodate-recap-svg" class="hero-svg" viewBox="70 70 880 740" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
-          
-      <defs>
-        <radialGradient id="acmdAura" cx="50%" cy="48%" r="50%">
-          <stop offset="0%" stop-color="#FCD34D" stop-opacity="0.34" /><stop offset="100%" stop-color="#12141E" stop-opacity="0" />
-        </radialGradient>
-      </defs>
-      <ellipse id="hero-aura" cx="510" cy="460" rx="400" ry="300" fill="url(#acmdAura)" />
-      <!-- Boutique hotel building -->
-      <g id="hero-main">
-        <rect x="200" y="160" width="620" height="560" rx="34" fill="#1F2438" stroke="#4ADE80" stroke-width="5" />
-        <rect x="170" y="136" width="680" height="44" rx="20" fill="#FCD34D" />
-        <!-- Warm glowing guest windows -->
-        <g fill="#FCD34D">
-          <rect x="260" y="236" width="110" height="90" rx="16" />
-          <rect x="455" y="236" width="110" height="90" rx="16" />
-          <rect x="650" y="236" width="110" height="90" rx="16" />
-          <rect x="260" y="376" width="110" height="90" rx="16" />
-          <rect x="455" y="376" width="110" height="90" rx="16" />
-          <rect x="650" y="376" width="110" height="90" rx="16" />
-        </g>
-        <!-- Wide open courtyard entrance -->
-        <rect x="410" y="530" width="200" height="190" rx="100" fill="#4ADE80" fill-opacity="0.28" stroke="#FCD34D" stroke-width="6" />
-      </g>
-      <g id="hero-float">
-        <text x="510" y="650" text-anchor="middle" style="fill:#FEFCE8;font-size:32px" font-weight="900">OPEN</text>
-      </g>
-      <text x="510" y="794" text-anchor="middle" style="fill:#A7F3D0;font-size:34px" font-weight="900" letter-spacing="4">ROOM FOR EVERYONE</text>
-        </svg>
+        <img id="s7-png" class="recap-hero-png" src="./asset/accommodate_scene01.png" alt="accommodate recap hero" />
       </div>
 
       <div class="recap-zone">
@@ -72,14 +44,14 @@
   <script>
     window.registerScene("accommodate-scene-07", 12.89, function (tl, ctx) {
       const dur = ctx.duration;
-      tl.from("#accommodate-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#s7-png", { scale: 0.9, y: 24, opacity: 0, duration: 0.65, ease: "back.out(1.4)" }, 0.1);
       tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
       tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
       tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
       tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
-      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
-      ctx.ambient.float(tl, "#hero-float", dur, -16, 2.2, 0.4);
+      ctx.ambient.float(tl, "#s7-png", dur, -10, 3.0);
       ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>
 </body>

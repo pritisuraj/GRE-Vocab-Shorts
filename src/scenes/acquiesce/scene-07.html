@@ -23,25 +23,7 @@
 
     <div class="recap-stage">
       <div class="recap-hero">
-        <svg id="acquiesce-recap-svg" class="hero-svg" viewBox="70 70 880 740" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:880px;height:auto;">
-          
-      <defs>
-        <radialGradient id="acqsAura" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.32" /><stop offset="100%" stop-color="#0E1918" stop-opacity="0" />
-        </radialGradient>
-      </defs>
-      <ellipse id="hero-aura" cx="510" cy="460" rx="390" ry="300" fill="url(#acqsAura)" />
-      <!-- Quiet lantern pavilion & gentle nod -->
-      <g id="hero-main">
-        <path d="M160 280 Q510 110 860 280 Z" fill="#21403D" stroke="#FBBF24" stroke-width="5" />
-        <rect x="270" y="280" width="24" height="390" fill="#172E2C" />
-        <rect x="726" y="280" width="24" height="390" fill="#172E2C" />
-        <circle cx="510" cy="410" r="96" fill="#FBBF24" fill-opacity="0.24" stroke="#FBBF24" stroke-width="6" />
-        <text x="510" y="426" text-anchor="middle" style="fill:#F0FDFA;font-size:48px" font-weight="900">YES</text>
-        <rect x="210" y="656" width="600" height="28" rx="14" fill="#5EEAD4" opacity="0.7" />
-      </g>
-      <text x="510" y="756" text-anchor="middle" style="fill:#99F6E4;font-size:34px" font-weight="900" letter-spacing="4">NO PROTEST</text>
-        </svg>
+        <img id="s7-png" class="recap-hero-png" src="./asset/acquiesce_scene01.png" alt="acquiesce recap hero" />
       </div>
 
       <div class="recap-zone">
@@ -62,14 +44,14 @@
   <script>
     window.registerScene("acquiesce-scene-07", 11.28, function (tl, ctx) {
       const dur = ctx.duration;
-      tl.from("#acquiesce-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#s7-png", { scale: 0.9, y: 24, opacity: 0, duration: 0.65, ease: "back.out(1.4)" }, 0.1);
       tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
       tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
       tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
       tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
-      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
-      ctx.ambient.float(tl, "#hero-float", dur, -16, 2.2, 0.4);
+      ctx.ambient.float(tl, "#s7-png", dur, -10, 3.0);
       ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>
 </body>

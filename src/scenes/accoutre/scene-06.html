@@ -31,18 +31,26 @@
       </div>
     </div>
 
-    <div class="hero-stage" style="top: 868px; height: 700px;">
+    <div class="hero-stage" style="top: 740px; height: 960px;">
       <div class="hero-camera">
-        <svg class="hero-svg" viewBox="0 0 1020 640" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:1020px;height:640px;">
-          
-      <rect x="120" y="150" width="780" height="340" rx="34" fill="#23212B" stroke="#FB923C" stroke-width="4" />
-      <circle cx="300" cy="300" r="80" fill="#FB923C" stroke="#FFF7ED" stroke-width="5" />
-      <text x="300" y="314" text-anchor="middle" style="fill:#141318;font-size:30px" font-weight="900">HELMET</text>
-      <circle cx="510" cy="300" r="80" fill="none" stroke="#FDBA74" stroke-width="18" stroke-dasharray="28 14" />
-      <text x="510" y="314" text-anchor="middle" style="fill:#FFF7ED;font-size:30px" font-weight="900">ROPE</text>
-      <rect x="650" y="220" width="160" height="160" rx="28" fill="#312E3B" stroke="#94A3B8" stroke-width="5" />
-      <text x="730" y="314" text-anchor="middle" style="fill:#FFF7ED;font-size:28px" font-weight="900">JACKET</text>
-        </svg>
+        <div class="hybrid-hero-wrap">
+          <svg class="hybrid-svg-overlay" viewBox="0 0 1080 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="s6Glow" cx="50%" cy="50%" r="46%">
+                <stop offset="0%" stop-color="#FB923C" stop-opacity="0.34" />
+                <stop offset="56%" stop-color="#FDBA74" stop-opacity="0.14" />
+                <stop offset="100%" stop-color="#141318" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <ellipse id="s6-aura" cx="540" cy="480" rx="460" ry="340" fill="url(#s6Glow)" />
+            <g id="s6-sparks" fill="#FDBA74">
+              <circle cx="145" cy="360" r="5" opacity="0.72" />
+              <circle cx="945" cy="390" r="6" fill="#FB923C" opacity="0.78" />
+              <circle cx="185" cy="680" r="5" fill="#FB923C" opacity="0.68" />
+            </g>
+          </svg>
+          <img id="s6-png" class="hybrid-png" src="./asset/accoutre_scene06.png" alt="accoutre example scene" style="width: 980px; height: 960px; transform: scale(1.22) translateY(-10px);" />
+        </div>
       </div>
     </div>
 
@@ -57,12 +65,11 @@
     window.registerScene("accoutre-scene-06", 15.58, function (tl, ctx) {
       const dur = ctx.duration;
       tl.from(".example-text-zone", { y: -22, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.1);
-      tl.from(".hero-svg", { scale: 0.92, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.25);
+      tl.from("#s6-png", { scale: 1.08, y: 34, opacity: 0, duration: 0.75, ease: "power2.out" }, 0.25);
+      ctx.ambient.float(tl, "#s6-png", dur, -10, 3.2);
+      ctx.ambient.float(tl, "#s6-sparks", dur, -20, 2.5, 0.4);
+      ctx.ambient.pulse(tl, "#s6-aura", dur, 1.12, 2.8, "540px 480px");
       ctx.ambient.pulse(tl, "#glow-target", dur, 1.06, 2.2);
-      const exF = document.getElementById("ex-float");
-      if (exF) ctx.ambient.float(tl, exF, dur, -12, 2.4);
-      const d6 = document.querySelector(".hero-svg [stroke-dasharray]");
-      if (d6) ctx.ambient.strokeDash(tl, d6, dur, -36 * dur);
       ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>

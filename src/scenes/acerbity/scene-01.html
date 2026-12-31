@@ -21,39 +21,35 @@
       </div>
     </div>
 
-    <div class="hero-stage">
+    <div class="hero-stage" style="top: 256px; height: 1240px;">
       <div class="hero-camera">
-        <svg id="acerbity-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
-          
-      <defs>
-        <radialGradient id="acrbAura" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#A3E635" stop-opacity="0.32" /><stop offset="100%" stop-color="#13160B" stop-opacity="0" />
-        </radialGradient>
-      </defs>
-      <ellipse id="hero-aura" cx="510" cy="460" rx="390" ry="300" fill="url(#acrbAura)" />
-      <!-- Sharp sliced lime wedge + sparks -->
-      <g id="hero-main">
-        <circle cx="510" cy="440" r="210" fill="#65A30D" stroke="#F7FEE7" stroke-width="10" />
-        <circle cx="510" cy="440" r="176" fill="#A3E635" />
-        <g stroke="#323A1C" stroke-width="10">
-          <line x1="510" y1="264" x2="510" y2="616" />
-          <line x1="334" y1="440" x2="686" y2="440" />
-          <line x1="386" y1="316" x2="634" y2="564" />
-          <line x1="634" y1="316" x2="386" y2="564" />
-        </g>
-        <circle cx="510" cy="440" r="28" fill="#F7FEE7" />
-      </g>
-      <g id="hero-float" fill="#FB7185">
-        <polygon points="220,240 248,296 192,296" />
-        <polygon points="800,260 828,316 772,316" />
-      </g>
-      <text x="510" y="746" text-anchor="middle" style="fill:#D9F99D;font-size:34px" font-weight="900" letter-spacing="4">BITING SHARPNESS</text>
-        </svg>
+        <div class="hybrid-hero-wrap">
+          <svg class="hybrid-svg-overlay" viewBox="0 0 1080 1240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="s1BackGlow" cx="50%" cy="48%" r="46%">
+                <stop offset="0%" stop-color="#FDE047" stop-opacity="0.32" />
+                <stop offset="52%" stop-color="#A3E635" stop-opacity="0.18" />
+                <stop offset="100%" stop-color="#13160B" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <ellipse id="s1-aura" cx="540" cy="610" rx="460" ry="380" fill="url(#s1BackGlow)" />
+            <circle id="s1-orbit" cx="540" cy="600" r="430" stroke="#A3E635" stroke-opacity="0.24" stroke-width="3" stroke-dasharray="18 22" />
+            <g id="s1-sparks" fill="#FDE047">
+              <circle cx="205" cy="390" r="6" opacity="0.82" />
+              <circle cx="885" cy="430" r="7" fill="#A3E635" opacity="0.82" />
+              <circle cx="170" cy="680" r="5" fill="#A3E635" opacity="0.72" />
+              <circle cx="910" cy="690" r="6" opacity="0.76" />
+              <circle cx="315" cy="240" r="5" fill="#F7FEE7" opacity="0.65" />
+              <circle cx="775" cy="255" r="5" fill="#FDE047" opacity="0.72" />
+            </g>
+          </svg>
+          <img id="s1-png" class="hybrid-png" src="./asset/acerbity_scene01.png" alt="acerbity hero visual" style="width: 960px; height: 1200px; transform: scale(1.14) translateY(-14px);" />
+        </div>
       </div>
     </div>
 
     <div class="callout-layer">
-      <div id="co-hook" class="callout-pill mint" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 680px; white-space: nowrap;">
+      <div id="co-hook" class="callout-pill mint" style="left: 50%; transform: translateX(-50%); top: 1378px; max-width: 720px; white-space: nowrap;">
         SHARP &amp; BITTER
       </div>
     </div>
@@ -69,13 +65,12 @@
     window.registerScene("acerbity-scene-01", 11.86, function (tl, ctx) {
       const dur = ctx.duration;
       tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from("#acerbity-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
-      tl.from("#co-hook", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
-      ctx.ambient.float(tl, "#hero-main", dur, -12, 3.0);
-      ctx.ambient.float(tl, "#hero-float", dur, -18, 2.2, 0.5);
-      ctx.ambient.pulse(tl, "#hero-aura", dur, 1.12, 2.8, "510px 460px");
-      const d1 = document.querySelector("#acerbity-hero-svg [stroke-dasharray]");
-      if (d1) ctx.ambient.strokeDash(tl, d1, dur, -42 * dur);
+      tl.from("#s1-png", { scale: 1.0, y: 36, opacity: 0, duration: 0.72, ease: "power2.out" }, 0.08);
+      tl.from("#co-hook", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#s1-png", dur, -12, 3.2);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.8, "540px 610px");
+      tl.to("#s1-orbit", { rotation: 6 * dur, duration: dur, ease: "none", svgOrigin: "540 600" }, 0);
+      ctx.ambient.float(tl, "#s1-sparks", dur, -24, 2.6, 0.3);
       ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>

@@ -24,24 +24,12 @@
     
     <div class="recap-stage">
       <div class="recap-hero">
-        <svg id="abjure-recap-svg" class="hero-svg" viewBox="70 80 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:860px;height:auto;">
-          
-      <g transform="translate(510, 460)">
-        <rect x="-270" y="-270" width="540" height="540" rx="44" fill="#162A52" stroke="#60A5FA" stroke-width="7"/>
-        <line x1="-186" y1="-150" x2="186" y2="-150" stroke="#93B0D4" stroke-opacity="0.45" stroke-width="12" stroke-linecap="round"/>
-        <line x1="-186" y1="-70" x2="140" y2="-70" stroke="#93B0D4" stroke-opacity="0.45" stroke-width="12" stroke-linecap="round"/>
-        <line x1="-186" y1="10" x2="168" y2="10" stroke="#93B0D4" stroke-opacity="0.45" stroke-width="12" stroke-linecap="round"/>
-        <g class="am-pulse" transform="translate(0, 146)">
-          <circle cx="0" cy="0" r="88" fill="#10203F" stroke="#34D399" stroke-width="9"/>
-          <path d="M-32 4 L-6 30 L38 -24" stroke="#34D399" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-        </g>
-      </g>
-        </svg>
+        <img id="s7-png" class="recap-hero-png" src="./asset/abjure_scene01.png" alt="Abjure" />
       </div>
       <div class="recap-zone">
         <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
         <div id="rc-mean" class="recap-line"><strong>abjure (verb)</strong> — shapath lekar tyagna • chhod dena</div>
-        <div id="rc-hook" class="recap-line" style="color:#60A5FA;"><strong>AB + JURY</strong> = swear before a jury</div>
+        <div id="rc-hook" class="recap-line" style="color:#FACC15;"><strong>AB + JURY</strong> = swear before a jury</div>
         <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
       </div>
     </div>
@@ -57,39 +45,14 @@
     window.registerScene("abjure-scene-07", 14.76, function (tl, ctx) {
       const dur = ctx.duration;
       
-      tl.from("#abjure-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#s7-png", { scale: 0.9, y: 24, opacity: 0, duration: 0.65, ease: "back.out(1.4)" }, 0.1);
       tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
       tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
       tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
       tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#s7-png", dur, -10, 3.0);
       ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
   
-      
-      function wrapAm(el) {
-        if (el.hasAttribute("transform")) {
-          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
-          w.setAttribute("transform", el.getAttribute("transform"));
-          el.removeAttribute("transform");
-          el.parentNode.insertBefore(w, el);
-          w.appendChild(el);
-        }
-        return el;
-      }
-      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
-        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
-      });
-      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
-      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
-      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
-      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
-      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
-      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
-      document.querySelectorAll(".am-shrink-x").forEach((el) => {
-        const ox = el.getAttribute("data-origin-x") || "0";
-        const oy = el.getAttribute("data-origin-y") || "0";
-        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
-      });
-
       ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>

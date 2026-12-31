@@ -21,140 +21,36 @@
       </div>
     </div>
 
-    <!-- Grounded Architectural Status Auditorium: Overhead Spotlight + Brass/Glass Confidence Dial -->
-    <div class="hero-stage">
+    
+    <div class="hero-stage" style="top: 266px; height: 1180px;">
       <div class="hero-camera">
-        <svg id="abase-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="spotBeam" x1="510" y1="0" x2="510" y2="760" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#F5B841" stop-opacity="0.28" />
-              <stop offset="65%" stop-color="#F5B841" stop-opacity="0.06" />
-              <stop offset="100%" stop-color="#14121E" stop-opacity="0" />
-            </linearGradient>
-            <linearGradient id="stageFloor" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#352D4D" />
-              <stop offset="100%" stop-color="#181426" />
-            </linearGradient>
-            <linearGradient id="gaugeArc" x1="150" y1="540" x2="870" y2="540" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#F45B69" />
-              <stop offset="32%" stop-color="#F88379" />
-              <stop offset="60%" stop-color="#F5B841" />
-              <stop offset="100%" stop-color="#2EC4B6" />
-            </linearGradient>
-            <linearGradient id="brassBezel" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#4A3F68" />
-              <stop offset="100%" stop-color="#211C31" />
-            </linearGradient>
-            <linearGradient id="needleGrad" x1="510" y1="540" x2="210" y2="526" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#FFF9F2" />
-              <stop offset="50%" stop-color="#FDA4AF" />
-              <stop offset="100%" stop-color="#F45B69" />
-            </linearGradient>
-            <linearGradient id="dropGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#FB7185" stop-opacity="0.96" />
-              <stop offset="100%" stop-color="#F45B69" stop-opacity="0.14" />
-            </linearGradient>
-            <radialGradient id="dialAura" cx="50%" cy="56%" r="50%">
-              <stop offset="0%" stop-color="#F45B69" stop-opacity="0.34" />
-              <stop offset="100%" stop-color="#14121E" stop-opacity="0" />
-            </radialGradient>
-            <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
-              <feGaussianBlur stdDeviation="10" result="blur" />
-              <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
-            </filter>
-          </defs>
-
-          <!-- Layer 1: Architectural Background Glass Mullions & Dusk Skyline -->
-          <g id="arch-bg" opacity="0.42">
-            <rect x="110" y="90" width="800" height="690" rx="40" fill="#1C172B" stroke="rgba(245,184,65,0.18)" stroke-width="3" />
-            <line x1="310" y1="90" x2="310" y2="780" stroke="rgba(255,249,242,0.08)" stroke-width="3" />
-            <line x1="510" y1="90" x2="510" y2="780" stroke="rgba(255,249,242,0.08)" stroke-width="3" />
-            <line x1="710" y1="90" x2="710" y2="780" stroke="rgba(255,249,242,0.08)" stroke-width="3" />
-            <line x1="110" y1="430" x2="910" y2="430" stroke="rgba(255,249,242,0.06)" stroke-width="3" />
-          </g>
-
-          <!-- Warm Hanging Auditorium Spotlight Beam (sways gently) -->
-          <g id="spotlight-beam">
-            <polygon points="440,20 580,20 840,780 180,780" fill="url(#spotBeam)" />
-            <rect x="454" y="10" width="112" height="20" rx="10" fill="#3F355A" stroke="#F5B841" stroke-width="2" />
-          </g>
-
-          <!-- Subtle Stage Pedestal Floor -->
-          <path d="M90 780 Q510 742 930 780 L930 822 Q510 792 90 822 Z" fill="url(#stageFloor)" stroke="rgba(245,184,65,0.28)" stroke-width="2.5" />
-
-          <!-- Layer 2: Executive Brass-Trimmed Confidence Dial -->
-          <ellipse id="dial-aura" cx="510" cy="520" rx="410" ry="310" fill="url(#dialAura)" />
-          <path d="M150 540 A360 360 0 0 1 870 540" stroke="rgba(10,8,16,0.68)" stroke-width="92" stroke-linecap="round" />
-          <path d="M150 540 A360 360 0 0 1 870 540" stroke="url(#brassBezel)" stroke-width="78" stroke-linecap="round" />
-          <path d="M150 540 A360 360 0 0 1 870 540" stroke="url(#gaugeArc)" stroke-width="52" stroke-linecap="round" filter="url(#softGlow)" />
-          <path id="inner-dash" d="M234 540 A276 276 0 0 1 786 540" stroke="rgba(255,249,242,0.3)" stroke-width="4.5" stroke-dasharray="14 16" stroke-linecap="round" />
-
-          <!-- Specular Glass Crescent -->
-          <path d="M250 338 A310 310 0 0 1 710 290" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="10" stroke-linecap="round" />
-
-          <!-- Tick marks -->
-          <g stroke="#FFF9F2" stroke-opacity="0.68" stroke-width="5" stroke-linecap="round">
-            <line x1="196" y1="540" x2="236" y2="540" />
-            <line x1="238" y1="386" x2="274" y2="404" />
-            <line x1="354" y1="266" x2="374" y2="302" />
-            <line x1="510" y1="224" x2="510" y2="264" />
-            <line x1="666" y1="266" x2="646" y2="302" />
-            <line x1="782" y1="386" x2="746" y2="404" />
-            <line x1="824" y1="540" x2="784" y2="540" />
-          </g>
-
-          <!-- Gauge Labels (safe margins, explicit fills) -->
-          <text x="510" y="138" text-anchor="middle" style="fill:#F5B841" font-size="38" font-weight="900" letter-spacing="5">CONFIDENCE</text>
-          <text x="150" y="626" text-anchor="middle" style="fill:#F45B69" font-size="48" font-weight="900">0%</text>
-          <text x="150" y="668" text-anchor="middle" style="fill:#E2D9F3" font-size="28" font-weight="800" letter-spacing="3">LOW</text>
-          <text x="866" y="626" text-anchor="middle" style="fill:#2EC4B6" font-size="44" font-weight="900">HIGH</text>
-          <text x="866" y="668" text-anchor="middle" style="fill:#E2D9F3" font-size="28" font-weight="800" letter-spacing="3">100%</text>
-
-          <!-- Ghost High Needle + Curved Plunge Arc -->
-          <g opacity="0.3">
-            <line x1="510" y1="540" x2="762" y2="378" stroke="#2EC4B6" stroke-width="12" stroke-linecap="round" stroke-dasharray="12 12" />
-            <circle cx="762" cy="378" r="12" fill="#2EC4B6" />
-          </g>
-          <path id="plunge-arc" d="M726 344 C600 258, 390 266, 266 394" stroke="#F45B69" stroke-width="10" stroke-linecap="round" stroke-dasharray="18 14" />
-          <polygon points="244,422 290,404 260,368" fill="#F45B69" />
-
-          <!-- Shattered Glass Cracks & Shards -->
-          <g id="crack-group" stroke="#FFF9F2" stroke-linecap="round" stroke-linejoin="round" filter="url(#softGlow)">
-            <path d="M262 352 L302 412 L276 446 L326 498 L296 538 L334 578" stroke-width="7" />
-            <path d="M302 412 L362 394 L388 422" stroke-width="4.5" />
-            <path d="M276 446 L220 462" stroke-width="4.5" />
-            <path d="M196 496 L240 526 L222 564" stroke-width="5.5" />
-          </g>
-          <g id="sparks">
-            <polygon points="164,430 194,416 184,452" fill="#FB7185" />
-            <polygon points="222,308 250,326 218,340" fill="#F5B841" />
-            <polygon points="348,598 374,586 364,622" fill="#FECDD3" />
-          </g>
-
-          <!-- Downward Status Chevrons -->
-          <g id="drop-chevrons" fill="url(#dropGrad)">
-            <path d="M372 624 L406 624 L406 694 L434 694 L390 746 L346 694 L372 694 Z" />
-            <path d="M492 648 L528 648 L528 730 L556 730 L510 786 L464 730 L492 730 Z" />
-            <path d="M614 624 L648 624 L648 694 L676 694 L632 746 L588 694 L614 694 Z" />
-          </g>
-
-          <!-- Plunging Active Needle & Brushed Brass Hub -->
-          <g id="needle">
-            <line x1="510" y1="540" x2="206" y2="526" stroke="url(#needleGrad)" stroke-width="22" stroke-linecap="round" />
-            <line x1="510" y1="540" x2="214" y2="526" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" opacity="0.88" />
-            <circle cx="206" cy="526" r="14" fill="#FFFFFF" filter="url(#softGlow)" />
-          </g>
-          <circle id="dial-hub" cx="510" cy="540" r="56" fill="#251F35" stroke="#F5B841" stroke-width="9" />
-          <circle cx="510" cy="540" r="24" fill="#F45B69" filter="url(#softGlow)" />
-          <circle cx="497" cy="527" r="7" fill="#FFFFFF" opacity="0.6" />
-        </svg>
+        <div class="hybrid-hero-wrap">
+          <svg class="hybrid-svg-overlay" viewBox="0 0 1080 1180" fill="none">
+            <defs>
+              <radialGradient id="s1BackGlow" cx="50%" cy="48%" r="46%">
+                <stop offset="0%" stop-color="#FACC15" stop-opacity="0.3" />
+                <stop offset="52%" stop-color="#F43F5E" stop-opacity="0.18" />
+                <stop offset="100%" stop-color="#0F0A16" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <ellipse id="s1-aura" cx="540" cy="580" rx="450" ry="370" fill="url(#s1BackGlow)" />
+            <circle id="s1-orbit" cx="540" cy="575" r="420" stroke="#F43F5E" stroke-opacity="0.26" stroke-width="3" stroke-dasharray="18 22" />
+            <g id="s1-sparks" fill="#FACC15">
+              <circle cx="205" cy="360" r="6" opacity="0.82" />
+              <circle cx="885" cy="400" r="7" fill="#F43F5E" opacity="0.82" />
+              <circle cx="170" cy="660" r="5" fill="#2DD4BF" opacity="0.72" />
+              <circle cx="910" cy="670" r="6" opacity="0.76" />
+              <circle cx="315" cy="220" r="5" fill="#F7F3FF" opacity="0.62" />
+              <circle cx="775" cy="235" r="5" fill="#FACC15" opacity="0.72" />
+            </g>
+          </svg>
+          <img id="s1-png" class="hybrid-png" src="./asset/abase_scene01.png" alt="Abase" style="width: 900px; height: 960px;" />
+        </div>
       </div>
     </div>
-
-    <svg id="leader-svg" class="leader-layer" viewBox="0 0 1080 1920" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
     <div class="callout-layer">
-      <div id="co-drops" class="callout-pill coral" style="left: 50%; transform: translateX(-50%); top: 1326px; max-width: 600px; white-space: nowrap;">
-        ▼ CONFIDENCE DROPS
+      <div id="co-hook" class="callout-pill cyan" style="left: 50%; transform: translateX(-50%); top: 1378px; max-width: 780px; white-space: nowrap;">
+        CONFIDENCE DROPS
       </div>
     </div>
 
@@ -168,27 +64,16 @@
   <script>
     window.registerScene("abase-scene-01", 13.42, function (tl, ctx) {
       const dur = ctx.duration;
+      
       tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from("#abase-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
-
-      tl.fromTo("#needle", { attr: { transform: "rotate(148 510 540)" } }, { attr: { transform: "rotate(0 510 540)" }, duration: 1.65, ease: "power3.inOut" }, 0.35);
-      tl.to("#needle", { attr: { transform: "rotate(7 510 540)" }, duration: 0.44, yoyo: true, repeat: Math.ceil((dur - 2.0) / 0.44), ease: "sine.inOut" }, 2.05);
-
-      tl.from("#crack-group", { opacity: 0, scale: 0.72, duration: 0.4, ease: "back.out(1.9)", svgOrigin: "290 460" }, 1.85);
-      tl.from("#sparks", { opacity: 0, scale: 0.4, duration: 0.45, ease: "power2.out", svgOrigin: "260 450" }, 1.9);
-
-      ctx.ambient.sway(tl, "#spotlight-beam", dur, 3.5, 4.4, "510px 10px");
-      ctx.ambient.float(tl, "#sparks", dur, -22, 2.2, 2.1);
-      ctx.ambient.float(tl, "#drop-chevrons", dur, 22, 1.7);
-      ctx.ambient.strokeDash(tl, document.getElementById("plunge-arc"), dur, -44 * dur);
-      ctx.ambient.strokeDash(tl, document.getElementById("inner-dash"), dur, 24 * dur);
-      ctx.ambient.pulse(tl, "#dial-aura", dur, 1.1, 2.8, "510px 520px");
+      tl.from("#s1-png", { scale: 0.9, y: 36, opacity: 0, duration: 0.72, ease: "power2.out" }, 0.08);
+      tl.from("#co-hook", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#s1-png", dur, -12, 3.2);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.8, "540px 580px");
+      tl.to("#s1-orbit", { rotation: 6 * dur, duration: dur, ease: "none", svgOrigin: "540 575" }, 0);
+      ctx.ambient.float(tl, "#s1-sparks", dur, -24, 2.6, 0.3);
+  
       ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
-
-      tl.from("#co-drops", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.8);
-      ctx.anchorConnector(document.getElementById("leader-svg"), document.getElementById("co-drops"), document.getElementById("dial-hub"), tl, {
-        color: "#F45B69", fromSide: "top", toSide: "bottom", startAt: 1.9,
-      });
     });
   </script>
 </body>

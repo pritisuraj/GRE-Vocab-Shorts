@@ -24,6 +24,7 @@ Locked reference commits:
        ```text
        detailed cel-shaded digital illustration, crisp bold dark outlines, rich layered shading, subtle surface texture, glossy highlights, ornate sticker art style, pure transparent PNG cutout
        ```
+     - **Scene 4 (`scene04`) Direct Illustration-First Rule (NO Forced Hollow Frames / NO Repetitive Arches):** Depict the **actual root word / etymology story directly** as a rich solid cel-shaded illustration (e.g., for `clandestine` ← Latin *clam*, show a closed glossy clam shell hiding a glowing pearl; for `abate` ← *battuere* "to beat down", show a mallet flattening a storm wave). Do **NOT** force empty white hollow frames or repeat archways/gateways. On the video scene, SVG root text (`root1 + root2 → WORD` or single-root `root → WORD`) sits cleanly above/below the illustration.
      - Strictly: `NO text, NO letters, NO numbers, NO background box, NO watermark`.
 
 ---
@@ -74,7 +75,7 @@ Every word folder under `src/scenes/<word>/` contains `theme.css`, `scene-01.htm
 | **Scene 1** (Hook) | **Style 3 PNG + SVG** | `<word>_scene01.png` + radial glow, rotating dashed ring, rising sparks, callout pill |
 | **Scene 2** (Word & Meaning) | **Vocab Kruz SVG** | 3 flat-vector glowing milestone nodes + curved dashed flow line below labels + full POS badge + IPA / EN / HI |
 | **Scene 3** (Mnemonic) | **Style 3 PNG + SVG** | Split tactile sound-alike blocks (`LEFT + RIGHT`) above `<word>_scene03.png` + pill |
-| **Scene 4** (Etymology) | **Style 3 PNG + SVG** | Sculpted archway `<word>_scene04.png` with clean spaced SVG root stack inside the transparent arch window |
+| **Scene 4** (Etymology) | **Style 3 PNG + SVG** | Direct root-word illustration `<word>_scene04.png` (NO forced hollow frames / NO repetitive arches; depict the literal root meaning, e.g., clam hiding a pearl for `clandestine`) with crisp SVG root flow text neatly above/below |
 | **Scene 5** (Syn / Ant) | **Vocab Kruz SVG** | Open dual-column comparison (**NO card boxes**), rotating dashed rings, staggered `46px` reveals |
 | **Scene 6** (Example) | **Style 3 PNG + SVG** | Bold `54px` English sentence + `44px` Hinglish above full-width `<word>_scene06.png` (**NO loupe / NO callout**) |
 | **Scene 7** (Quick Recap) | **Reused PNG + SVG** | Reuses `<word>_scene01.png` balanced above `✓ QUICK RECAP`, `43px` lines, `38px` self-check prompt pill |

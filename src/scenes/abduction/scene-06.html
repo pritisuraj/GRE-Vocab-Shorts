@@ -24,26 +24,29 @@
     
     <div class="example-text-zone">
       <div class="example-eyebrow">EXAMPLE SENTENCE</div>
-      <div class="example-sentence">“The quick police search prevented the <span id="glow-w" class="example-highlight">abduction</span> from becoming a tragedy.”</div>
+      <div class="example-sentence">“The quick police search prevented the <span id="glow-target" class="example-highlight">abduction</span> from becoming a tragedy.”</div>
       <div class="example-hi">Tez police talaashi ne us apaharan ko ek bade haadse mein badalne se rok liya.</div>
     </div>
-    <div class="hero-stage" style="top: 868px; height: 700px;">
+    <div class="hero-stage" style="top: 760px; height: 860px;">
       <div class="hero-camera">
-        <svg class="hero-svg" viewBox="0 0 1020 640" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:1020px;height:640px;">
-          
-      <rect x="80" y="510" width="860" height="18" rx="9" fill="#301620"/>
-      <g transform="translate(300, 290)">
-        <path d="M0 -132 L110 -86 L94 64 C80 120 40 156 0 180 C-40 156 -80 120 -94 64 L-110 -86 Z" fill="#261119" stroke="#38BDF8" stroke-width="6"/>
-        <path d="M-32 16 L-6 42 L44 -16" stroke="#34D399" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-        <text x="0" y="264" text-anchor="middle" style="fill:#38BDF8" font-size="28" font-weight="900">POLICE SEARCH</text>
-      </g>
-      <path class="am-dash" d="M440 280 L610 280" stroke="#34D399" stroke-width="8" stroke-dasharray="14 10"/>
-      <g transform="translate(740, 290)">
-        <circle cx="0" cy="0" r="106" fill="#301620" stroke="#34D399" stroke-width="6"/>
-        <text x="0" y="12" text-anchor="middle" style="fill:#34D399" font-size="40" font-weight="900">SAFE</text>
-        <text x="0" y="264" text-anchor="middle" style="fill:#FEF2F2" font-size="28" font-weight="900">TRAGEDY PREVENTED</text>
-      </g>
-        </svg>
+        <div class="hybrid-hero-wrap">
+          <svg class="hybrid-svg-overlay" viewBox="0 0 1080 860" fill="none">
+            <defs>
+              <radialGradient id="s6Glow" cx="50%" cy="50%" r="46%">
+                <stop offset="0%" stop-color="#EF4444" stop-opacity="0.3" />
+                <stop offset="56%" stop-color="#FACC15" stop-opacity="0.14" />
+                <stop offset="100%" stop-color="#14090D" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <ellipse id="s6-aura" cx="540" cy="430" rx="450" ry="330" fill="url(#s6Glow)" />
+            <g id="s6-sparks" fill="#FACC15">
+              <circle cx="145" cy="320" r="5" opacity="0.72" />
+              <circle cx="945" cy="350" r="6" fill="#EF4444" opacity="0.78" />
+              <circle cx="185" cy="640" r="5" fill="#38BDF8" opacity="0.68" />
+            </g>
+          </svg>
+          <img id="s6-png" class="hybrid-png" src="./asset/abduction_scene06.png" alt="Abduction example" style="width: 900px; height: 820px;" />
+        </div>
       </div>
     </div>
 
@@ -59,35 +62,12 @@
       const dur = ctx.duration;
       
       tl.from(".example-text-zone", { y: -22, opacity: 0, duration: 0.5, ease: "power2.out" }, 0.1);
-      tl.from(".hero-stage svg", { y: 30, opacity: 0, duration: 0.65, ease: "back.out(1.4)" }, 0.3);
-      ctx.ambient.pulse(tl, "#glow-w", dur, 1.06, 2.2);
+      tl.from("#s6-png", { scale: 0.92, y: 34, opacity: 0, duration: 0.75, ease: "power2.out" }, 0.25);
+      ctx.ambient.float(tl, "#s6-png", dur, -10, 3.2);
+      ctx.ambient.float(tl, "#s6-sparks", dur, -20, 2.5, 0.4);
+      ctx.ambient.pulse(tl, "#s6-aura", dur, 1.12, 2.8, "540px 430px");
+      ctx.ambient.pulse(tl, "#glow-target", dur, 1.06, 2.2);
   
-      
-      function wrapAm(el) {
-        if (el.hasAttribute("transform")) {
-          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
-          w.setAttribute("transform", el.getAttribute("transform"));
-          el.removeAttribute("transform");
-          el.parentNode.insertBefore(w, el);
-          w.appendChild(el);
-        }
-        return el;
-      }
-      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
-        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
-      });
-      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
-      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
-      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
-      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
-      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
-      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
-      document.querySelectorAll(".am-shrink-x").forEach((el) => {
-        const ox = el.getAttribute("data-origin-x") || "0";
-        const oy = el.getAttribute("data-origin-y") || "0";
-        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
-      });
-
       ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>

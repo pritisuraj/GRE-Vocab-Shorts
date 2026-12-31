@@ -22,40 +22,34 @@
     </div>
 
     
-    <div class="hero-stage">
+    <div class="hero-stage" style="top: 266px; height: 1180px;">
       <div class="hero-camera">
-        <svg id="abate-hero-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
-          
-      <defs>
-        <linearGradient id="waveGs1" x1="100" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stop-color="#FB923C"/><stop offset="48%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#34D399"/>
-        </linearGradient>
-        <radialGradient id="sunGs1" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#34D399" stop-opacity="0.45"/><stop offset="100%" stop-color="#0B121C" stop-opacity="0"/></radialGradient>
-      </defs>
-      <circle class="am-pulse" cx="760" cy="256" r="200" fill="url(#sunGs1)"/>
-      <g class="am-float" transform="translate(150, 120)">
-        <path d="M110 176 C48 176 18 134 38 92 C54 52 104 38 148 54 C172 12 246 8 286 48 C332 38 380 72 374 122 C402 146 384 176 348 176 Z" fill="#18293D" stroke="#FB923C" stroke-width="5"/>
-        <path class="am-pulse" d="M226 176 L192 256 L236 256 L198 334" stroke="#FACC15" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-        <g class="am-float-sm" stroke="#38BDF8" stroke-width="6" stroke-linecap="round">
-          <line x1="94" y1="204" x2="72" y2="274"/><line x1="142" y1="214" x2="120" y2="286"/>
-          <line x1="296" y1="204" x2="274" y2="274"/><line x1="342" y1="214" x2="320" y2="286"/>
-        </g>
-      </g>
-      <g class="am-float-sm" transform="translate(760, 256)">
-        <circle cx="0" cy="0" r="88" fill="#34D399" opacity="0.22" stroke="#34D399" stroke-width="5"/>
-        <circle cx="0" cy="0" r="46" fill="#34D399"/>
-      </g>
-      <g transform="translate(0, 120)">
-        <line x1="88" y1="540" x2="932" y2="540" stroke="#EEF6FF" stroke-opacity="0.2" stroke-width="3" stroke-dasharray="10 12"/>
-        <path class="am-dash" d="M88 540 L122 414 L158 666 L198 408 L238 662 L278 438 L318 638 L360 462 L404 614 L452 486 L502 590 L558 506 L618 570 L682 520 L752 554 L830 534 L932 540" stroke="url(#waveGs1)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-        <text x="110" y="384" style="fill:#FB923C" font-size="32" font-weight="900" letter-spacing="3">INTENSE</text>
-        <text x="910" y="486" text-anchor="end" style="fill:#34D399" font-size="32" font-weight="900" letter-spacing="3">CALM</text>
-      </g>
-        </svg>
+        <div class="hybrid-hero-wrap">
+          <svg class="hybrid-svg-overlay" viewBox="0 0 1080 1180" fill="none">
+            <defs>
+              <radialGradient id="s1BackGlow" cx="50%" cy="48%" r="46%">
+                <stop offset="0%" stop-color="#FACC15" stop-opacity="0.3" />
+                <stop offset="52%" stop-color="#38BDF8" stop-opacity="0.18" />
+                <stop offset="100%" stop-color="#0B121C" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <ellipse id="s1-aura" cx="540" cy="580" rx="450" ry="370" fill="url(#s1BackGlow)" />
+            <circle id="s1-orbit" cx="540" cy="575" r="420" stroke="#38BDF8" stroke-opacity="0.26" stroke-width="3" stroke-dasharray="18 22" />
+            <g id="s1-sparks" fill="#FACC15">
+              <circle cx="205" cy="360" r="6" opacity="0.82" />
+              <circle cx="885" cy="400" r="7" fill="#38BDF8" opacity="0.82" />
+              <circle cx="170" cy="660" r="5" fill="#FB923C" opacity="0.72" />
+              <circle cx="910" cy="670" r="6" opacity="0.76" />
+              <circle cx="315" cy="220" r="5" fill="#EEF6FF" opacity="0.62" />
+              <circle cx="775" cy="235" r="5" fill="#FACC15" opacity="0.72" />
+            </g>
+          </svg>
+          <img id="s1-png" class="hybrid-png" src="./asset/abate_scene01.png" alt="Abate" style="width: 900px; height: 960px;" />
+        </div>
       </div>
     </div>
     <div class="callout-layer">
-      <div id="co-main" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1336px; max-width: 720px; white-space: nowrap;">
+      <div id="co-hook" class="callout-pill cyan" style="left: 50%; transform: translateX(-50%); top: 1378px; max-width: 780px; white-space: nowrap;">
         STORM CALMS DOWN
       </div>
     </div>
@@ -72,35 +66,13 @@
       const dur = ctx.duration;
       
       tl.from(".hero-badge", { y: -28, opacity: 0, duration: 0.55, ease: "back.out(1.5)" }, 0);
-      tl.from("#abate-hero-svg", { scale: 0.9, opacity: 0, duration: 0.65, ease: "power2.out" }, 0.05);
-      tl.from("#co-main", { y: 24, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.2);
+      tl.from("#s1-png", { scale: 0.9, y: 36, opacity: 0, duration: 0.72, ease: "power2.out" }, 0.08);
+      tl.from("#co-hook", { y: 26, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#s1-png", dur, -12, 3.2);
+      ctx.ambient.pulse(tl, "#s1-aura", dur, 1.12, 2.8, "540px 580px");
+      tl.to("#s1-orbit", { rotation: 6 * dur, duration: dur, ease: "none", svgOrigin: "540 575" }, 0);
+      ctx.ambient.float(tl, "#s1-sparks", dur, -24, 2.6, 0.3);
   
-      
-      function wrapAm(el) {
-        if (el.hasAttribute("transform")) {
-          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
-          w.setAttribute("transform", el.getAttribute("transform"));
-          el.removeAttribute("transform");
-          el.parentNode.insertBefore(w, el);
-          w.appendChild(el);
-        }
-        return el;
-      }
-      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
-        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
-      });
-      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
-      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
-      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
-      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
-      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
-      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
-      document.querySelectorAll(".am-shrink-x").forEach((el) => {
-        const ox = el.getAttribute("data-origin-x") || "0";
-        const oy = el.getAttribute("data-origin-y") || "0";
-        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
-      });
-
       ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>

@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
@@ -22,37 +22,39 @@
     </div>
 
     
-    <div class="hero-stage">
+    <div style="position:absolute;z-index:6;top:292px;left:0;right:0;text-align:center;font-size:34px;font-weight:900;letter-spacing:5px;color:#FACC15;text-shadow:0 0 22px rgba(250,204,21,0.4);">
+      ROOT ORIGIN
+    </div>
+    <div class="hero-stage" style="top: 344px; height: 840px;">
       <div class="hero-camera">
-        <svg class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M120 880 L120 340 A390 250 0 0 1 900 340 L900 880" stroke="#FACC15" stroke-opacity="0.24" stroke-width="5" fill="rgba(255,255,255,0.03)" />
-          <text x="510" y="138" text-anchor="middle" style="fill:#FACC15" font-size="36" font-weight="900" letter-spacing="5">ROOT ORIGIN</text>
-          <g stroke-linecap="round">
-            <path class="am-dash" d="M276 446 C276 584, 404 590, 466 676" stroke="#D97706" stroke-width="9" stroke-dasharray="16 12" />
-            <path class="am-dash" d="M744 446 C744 584, 616 590, 554 676" stroke="#38BDF8" stroke-width="9" stroke-dasharray="16 12" />
-            <line class="am-dash" x1="510" y1="538" x2="510" y2="656" stroke="#FACC15" stroke-width="8" stroke-dasharray="14 12" />
-          </g>
-          <g id="root-1" class="am-float-sm">
-            <rect x="136" y="196" width="280" height="248" rx="40" fill="#33281A" stroke="#D97706" stroke-width="5.5" />
-            <text x="276" y="308" text-anchor="middle" style="fill:#D97706" font-size="68" font-weight="900">ab-</text>
-            <text x="276" y="366" text-anchor="middle" style="fill:#FFFBEB" font-size="32" font-weight="800">away</text>
-          </g>
-          <g class="am-pulse">
-            <circle cx="510" cy="320" r="46" fill="#292014" stroke="#FACC15" stroke-width="5" />
-            <text x="510" y="340" text-anchor="middle" style="fill:#FACC15" font-size="56" font-weight="900">+</text>
-          </g>
-          <g id="root-2" class="am-float-sm">
-            <rect x="604" y="196" width="280" height="248" rx="40" fill="#33281A" stroke="#38BDF8" stroke-width="5.5" />
-            <text x="744" y="308" text-anchor="middle" style="fill:#38BDF8" font-size="66" font-weight="900">radere</text>
-            <text x="744" y="366" text-anchor="middle" style="fill:#FFFBEB" font-size="32" font-weight="800">to scrape</text>
-          </g>
-          <g id="root-result" class="am-pulse">
-            <rect x="150" y="666" width="720" height="196" rx="40" fill="#292014" stroke="#FACC15" stroke-width="6" />
-            <text x="510" y="762" text-anchor="middle" style="fill:#FFFBEB" font-size="88" font-weight="900" letter-spacing="4">ABRADE</text>
-            <text x="510" y="822" text-anchor="middle" style="fill:#FACC15" font-size="32" font-weight="800">Latin abradere</text>
-          </g>
-        </svg>
+        <div class="hybrid-hero-wrap">
+          <svg class="hybrid-svg-overlay" viewBox="0 0 1080 840" fill="none">
+            <defs>
+              <radialGradient id="s4Glow" cx="50%" cy="50%" r="46%">
+                <stop offset="0%" stop-color="#D97706" stop-opacity="0.3" />
+                <stop offset="56%" stop-color="#FACC15" stop-opacity="0.16" />
+                <stop offset="100%" stop-color="#16120C" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <ellipse id="s4-aura" cx="540" cy="420" rx="400" ry="330" fill="url(#s4Glow)" />
+          </svg>
+          <img id="s4-png" class="hybrid-png" src="./asset/abrade_scene04.png" alt="Abrade root origin" style="width: 900px; height: 840px;" />
+        </div>
       </div>
+    </div>
+    <div class="etym-row">
+      <div class="etym-pills">
+        <div id="et-l" class="etym-chip">
+          <span class="etym-chip-root">ab-</span>
+          <span class="etym-chip-sub">away</span>
+        </div>
+        <div class="etym-op">+</div>
+        <div id="et-r" class="etym-chip right">
+          <span class="etym-chip-root">radere</span>
+          <span class="etym-chip-sub">to scrape</span>
+        </div>
+      </div>
+      <div id="et-origin" class="etym-origin-line">Latin abradere</div>
     </div>
 
     <div class="caption-zone">
@@ -66,36 +68,13 @@
     window.registerScene("abrade-scene-04", 15.48, function (tl, ctx) {
       const dur = ctx.duration;
       
-      tl.from("#root-1", { scale: 0.78, x: -50, opacity: 0, duration: 0.65, ease: "back.out(1.6)", svgOrigin: "276 320" }, 0.15);
-      tl.from("#root-2", { scale: 0.78, x: 50, opacity: 0, duration: 0.65, ease: "back.out(1.6)", svgOrigin: "744 320" }, 0.55);
-      tl.from("#root-result", { scale: 0.84, opacity: 0, duration: 0.65, ease: "back.out(1.6)", svgOrigin: "510 764" }, 1.25);
+      tl.from("#s4-png", { scale: 0.9, y: 24, opacity: 0, duration: 0.72, ease: "power2.out" }, 0.08);
+      tl.from("#et-l", { x: -30, opacity: 0, duration: 0.5, ease: "back.out(1.6)" }, 0.45);
+      tl.from("#et-r", { x: 30, opacity: 0, duration: 0.5, ease: "back.out(1.6)" }, 0.65);
+      tl.from("#et-origin", { y: 18, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 0.95);
+      ctx.ambient.float(tl, "#s4-png", dur, -10, 3.1);
+      ctx.ambient.pulse(tl, "#s4-aura", dur, 1.12, 2.8, "540px 420px");
   
-      
-      function wrapAm(el) {
-        if (el.hasAttribute("transform")) {
-          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
-          w.setAttribute("transform", el.getAttribute("transform"));
-          el.removeAttribute("transform");
-          el.parentNode.insertBefore(w, el);
-          w.appendChild(el);
-        }
-        return el;
-      }
-      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
-        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
-      });
-      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
-      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
-      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
-      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
-      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
-      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
-      document.querySelectorAll(".am-shrink-x").forEach((el) => {
-        const ox = el.getAttribute("data-origin-x") || "0";
-        const oy = el.getAttribute("data-origin-y") || "0";
-        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
-      });
-
       ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>

@@ -24,20 +24,12 @@
     
     <div class="recap-stage">
       <div class="recap-hero">
-        <svg id="aboriginal-recap-svg" class="hero-svg" viewBox="70 80 880 760" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:860px;height:auto;">
-          
-      <g class="am-spin" fill="none" stroke-dasharray="18 16">
-        <circle cx="510" cy="470" r="300" stroke="#F97316" stroke-width="6" stroke-opacity="0.6"/>
-        <circle cx="510" cy="470" r="228" stroke="#FACC15" stroke-width="5" stroke-opacity="0.55"/>
-      </g>
-      <circle class="am-pulse" cx="510" cy="470" r="154" fill="#F97316" opacity="0.92"/>
-      <path d="M510 612 L510 342 M510 446 C452 406 406 406 382 436 C424 460 468 462 510 446 M510 502 C568 462 614 462 638 492 C596 516 552 518 510 502" stroke="#1A0E09" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-        </svg>
+        <img id="s7-png" class="recap-hero-png" src="./asset/aboriginal_scene01.png" alt="Aboriginal" />
       </div>
       <div class="recap-zone">
         <div id="rc-head" class="recap-heading">✓ QUICK RECAP</div>
         <div id="rc-mean" class="recap-line"><strong>aboriginal (adjective)</strong> — mool niwasi • pracheen aur asli</div>
-        <div id="rc-hook" class="recap-line" style="color:#F97316;"><strong>AB + ORIGINAL</strong> = original from the start</div>
+        <div id="rc-hook" class="recap-line" style="color:#FACC15;"><strong>AB + ORIGINAL</strong> = original from the start</div>
         <div id="rc-prompt" class="recap-prompt">Ab apne dimaag mein iska ek sentence banao</div>
       </div>
     </div>
@@ -53,39 +45,14 @@
     window.registerScene("aboriginal-scene-07", 16.30, function (tl, ctx) {
       const dur = ctx.duration;
       
-      tl.from("#aboriginal-recap-svg", { scale: 0.88, opacity: 0, duration: 0.6, ease: "back.out(1.4)" }, 0.1);
+      tl.from("#s7-png", { scale: 0.9, y: 24, opacity: 0, duration: 0.65, ease: "back.out(1.4)" }, 0.1);
       tl.from("#rc-head", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.35);
       tl.from("#rc-mean", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.6);
       tl.from("#rc-hook", { y: 20, opacity: 0, duration: 0.45, ease: "power2.out" }, 0.85);
       tl.from("#rc-prompt", { scale: 0.86, opacity: 0, duration: 0.5, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#s7-png", dur, -10, 3.0);
       ctx.ambient.pulse(tl, "#rc-prompt", dur, 1.035, 2.4);
   
-      
-      function wrapAm(el) {
-        if (el.hasAttribute("transform")) {
-          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
-          w.setAttribute("transform", el.getAttribute("transform"));
-          el.removeAttribute("transform");
-          el.parentNode.insertBefore(w, el);
-          w.appendChild(el);
-        }
-        return el;
-      }
-      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
-        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
-      });
-      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
-      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
-      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
-      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
-      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
-      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
-      document.querySelectorAll(".am-shrink-x").forEach((el) => {
-        const ox = el.getAttribute("data-origin-x") || "0";
-        const oy = el.getAttribute("data-origin-y") || "0";
-        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
-      });
-
       ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>

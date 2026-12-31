@@ -22,46 +22,36 @@
     </div>
 
     
-    <div class="hero-stage">
+    <div class="mnem-blocks-row">
+      <div id="blk-left" class="mnem-block left">A</div>
+      <div id="blk-plus" class="mnem-plus">+</div>
+      <div id="blk-right" class="mnem-block right">BAY</div>
+    </div>
+    <div class="hero-stage" style="top: 416px; height: 980px;">
       <div class="hero-camera">
-        <svg id="abeyance-mnem-svg" class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="blkAG" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#7DD3FC"/><stop offset="100%" stop-color="#193145"/>
-            </linearGradient>
-            <linearGradient id="blkBG" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#C4B5FD"/><stop offset="100%" stop-color="#132636"/>
-            </linearGradient>
-          </defs>
-          <text x="510" y="96" text-anchor="middle" style="fill:#FACC15; font-size:38px;" font-weight="900" letter-spacing="5">MEMORY TRICK</text>
-          <g id="blk-a-group" class="am-float-sm">
-            <rect x="116" y="156" width="256" height="176" rx="34" fill="#132636" transform="translate(0,16)"/>
-            <rect x="116" y="156" width="256" height="176" rx="34" fill="url(#blkAG)" stroke="#F0F9FF" stroke-width="4.5"/>
-            <rect x="142" y="174" width="128" height="14" rx="7" fill="#FFFFFF" opacity="0.28"/>
-            <text x="244" y="276" text-anchor="middle" style="fill:#F0F9FF; font-size:104px;" font-weight="900">A</text>
-          </g>
-          <text x="426" y="272" text-anchor="middle" style="fill:#FACC15; font-size:82px;" font-weight="900">+</text>
-          <g id="blk-b-group" class="am-float-sm">
-            <rect x="480" y="156" width="424" height="176" rx="34" fill="#132636" transform="translate(0,16)"/>
-            <rect x="480" y="156" width="424" height="176" rx="34" fill="url(#blkBG)" stroke="#F0F9FF" stroke-width="4.5"/>
-            <rect x="510" y="174" width="204" height="14" rx="7" fill="#FFFFFF" opacity="0.26"/>
-            <text x="692" y="274" text-anchor="middle" style="fill:#F0F9FF; font-size:94px;" font-weight="900" letter-spacing="4">BAY</text>
-          </g>
-          
-      <g transform="translate(510, 560)">
-        <path d="M-360 120 Q-180 60 0 120 T360 120" stroke="#7DD3FC" stroke-width="8" fill="none"/>
-        <g class="am-float-sm" transform="translate(0, -10)">
-          <path d="M-140 60 L140 60 L100 116 L-100 116 Z" fill="#193145" stroke="#7DD3FC" stroke-width="5"/>
-          <rect x="-12" y="-86" width="24" height="146" rx="8" fill="#FACC15"/>
-          <polygon points="12,-76 112,-16 12,24" fill="#C4B5FD"/>
-        </g>
-        <text x="0" y="210" text-anchor="middle" style="fill:#7DD3FC" font-size="34" font-weight="900" letter-spacing="3">ANCHORED AT THE BAY</text>
-      </g>
-        </svg>
+        <div class="hybrid-hero-wrap">
+          <svg class="hybrid-svg-overlay" viewBox="0 0 1080 980" fill="none">
+            <defs>
+              <radialGradient id="s3Glow" cx="50%" cy="50%" r="46%">
+                <stop offset="0%" stop-color="#FACC15" stop-opacity="0.3" />
+                <stop offset="56%" stop-color="#7DD3FC" stop-opacity="0.18" />
+                <stop offset="100%" stop-color="#0A151E" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <ellipse id="s3-aura" cx="540" cy="490" rx="430" ry="350" fill="url(#s3Glow)" />
+            <g id="s3-sparks" fill="#FACC15">
+              <circle cx="220" cy="240" r="6" />
+              <circle cx="860" cy="260" r="7" fill="#7DD3FC" />
+              <circle cx="195" cy="640" r="5" fill="#C4B5FD" />
+              <circle cx="885" cy="650" r="6" />
+            </g>
+          </svg>
+          <img id="s3-png" class="hybrid-png" src="./asset/abeyance_scene03.png" alt="Abeyance mnemonic" style="width: 860px; height: 860px;" />
+        </div>
       </div>
     </div>
     <div class="callout-layer">
-      <div id="co-trick" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1384px; max-width: 780px; white-space: nowrap;">
+      <div id="co-trick" class="callout-pill gold" style="left: 50%; transform: translateX(-50%); top: 1416px; max-width: 780px; white-space: nowrap;">
         waiting safely at the bay
       </div>
     </div>
@@ -77,36 +67,17 @@
     window.registerScene("abeyance-scene-03", 17.07, function (tl, ctx) {
       const dur = ctx.duration;
       
-      tl.from("#blk-a-group", { x: -70, opacity: 0, duration: 0.55, ease: "back.out(1.6)" }, 0.1);
-      tl.from("#blk-b-group", { y: -110, opacity: 0, duration: 0.72, ease: "bounce.out" }, 0.35);
-      tl.from("#co-trick", { y: 24, opacity: 0, duration: 0.45, ease: "back.out(1.7)" }, 1.2);
+      tl.from("#blk-left", { x: -64, opacity: 0, duration: 0.55, ease: "back.out(1.6)" }, 0.1);
+      tl.from("#blk-plus", { scale: 0, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 0.35);
+      tl.from("#blk-right", { x: 64, opacity: 0, duration: 0.55, ease: "back.out(1.6)" }, 0.25);
+      tl.from("#s3-png", { scale: 0.9, y: 38, opacity: 0, duration: 0.72, ease: "power2.out" }, 0.45);
+      tl.from("#co-trick", { y: 24, opacity: 0, duration: 0.45, ease: "back.out(1.7)" }, 1.15);
+      ctx.ambient.float(tl, "#blk-left", dur, -8, 2.8);
+      ctx.ambient.float(tl, "#blk-right", dur, 8, 2.5, 0.5);
+      ctx.ambient.float(tl, "#s3-png", dur, -12, 3.0);
+      ctx.ambient.float(tl, "#s3-sparks", dur, -22, 2.4, 0.2);
+      ctx.ambient.pulse(tl, "#s3-aura", dur, 1.14, 2.6, "540px 490px");
   
-      
-      function wrapAm(el) {
-        if (el.hasAttribute("transform")) {
-          const w = document.createElementNS("http://www.w3.org/2000/svg", "g");
-          w.setAttribute("transform", el.getAttribute("transform"));
-          el.removeAttribute("transform");
-          el.parentNode.insertBefore(w, el);
-          w.appendChild(el);
-        }
-        return el;
-      }
-      document.querySelectorAll(".hero-svg text[font-size]").forEach((t) => {
-        if (!t.style.fontSize) t.style.fontSize = t.getAttribute("font-size") + "px";
-      });
-      document.querySelectorAll(".am-float").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 12 : -12, 2.6 + i * 0.3));
-      document.querySelectorAll(".am-float-sm").forEach((el, i) => ctx.ambient.float(tl, wrapAm(el), dur, i % 2 ? 8 : -8, 2.2 + i * 0.25));
-      document.querySelectorAll(".am-sway").forEach((el) => ctx.ambient.sway(tl, wrapAm(el), dur, 4, 3.8));
-      document.querySelectorAll(".am-pulse").forEach((el) => ctx.ambient.pulse(tl, wrapAm(el), dur, 1.06, 2.4));
-      document.querySelectorAll(".am-dash").forEach((el) => ctx.ambient.strokeDash(tl, el, dur, -42 * dur));
-      document.querySelectorAll(".am-spin").forEach((el) => tl.to(el, { rotation: 22 * dur, duration: dur, ease: "none", svgOrigin: "510 475" }, 0));
-      document.querySelectorAll(".am-shrink-x").forEach((el) => {
-        const ox = el.getAttribute("data-origin-x") || "0";
-        const oy = el.getAttribute("data-origin-y") || "0";
-        tl.fromTo(el, { scaleX: 1 }, { scaleX: 0.26, duration: 3.4, repeat: Math.max(1, Math.floor(dur / 4.2)), yoyo: true, ease: "power2.inOut", svgOrigin: ox + " " + oy }, 0.9);
-      });
-
       ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>

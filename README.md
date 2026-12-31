@@ -1,5 +1,23 @@
 # HyperFrames-Shorts
 
+## AI Agent / Start Here (Master Index)
+
+> If a user says *"Read README.md"*, follow these mandatory files and locked rules immediately before running any task.
+
+### 1. Mandatory Files to Read First
+- **`WORKFLOW.md`** — Locked **v3 Hybrid Standard** end-to-end pipeline: 20-word list → Devanagari scripts + single-block Google Flow prompts → Google Flow (24 items max per turn) → unzip into `bulk_images/` → `python scripts/clean_and_prep_images.py bulk_images --auto-sort` → 7-scene v3 hybrid wiring → audit + dry-runs → GitHub Actions parallel matrix render (`render.yml`) → `watch_downloads.bat`.
+- **`style-guide.md`** — Exact visual rules, mobile-first typography, unique word-matched dark worlds/palettes, zero card boxes, zero loupes on Scene 6, zero `"GRE"` mentions/social CTAs, `0 NaN` / `0 undefined`.
+- **`BATCH_STATUS.md`** — Live completion tracker across all vocabulary batches.
+
+### 2. Locked Production Rules (v3 Hybrid Standard — `a933874`)
+- **Visuals (v3 Hybrid):** **Style 3 Detailed Cel-Shaded PNG** transparent RGBA cutouts for **Scenes 1, 3, 4, 6** (**Scene 7** reuses Scene 1), saved at `src/scenes/<word>/asset/<word>_scene<XX>.png`; **Vocab Kruz flat-vector SVG + continuous GSAP motion** for **Scenes 2 & 5** (plus live glow/spark/annotation overlays on all scenes).
+- **Audio Protection:** **Never** overwrite, regenerate, or delete existing `.wav` / `.mp3` or `.sync.json` files during visual-only upgrades (always pass `run_audio_sync: false` on GitHub Actions when sync files already exist). Always read `.duration` (never `.durationSec`).
+- **Thumbnail & `0.1s` Tail:** Settled **Scene 1 (`scene-01.html @ t = 3.0s`)** via `scripts/render.mjs` (full Style 3 PNG hero + glowing badge + pill — never an empty glow frame).
+- **Git Hygiene:** Respect `.gitignore`; **never** stage `bulk_images/`, `out/`, `.downloaded_artifacts.json`, or deleted `.wav` files from earlier batches.
+- **Auto-Downloader:** Double-click `watch_downloads.bat` (`scripts/watch_and_download.py` + `gh` CLI) to automatically download and extract finished `.mp4` and `-thumbnail.png` files flat into `D:\Vocab Word Md file\A\`.
+
+---
+
 Automated YouTube Shorts / Reels explainer video pipeline.
 
 - Output: 1080x1920 (vertical), 30 fps, MP4

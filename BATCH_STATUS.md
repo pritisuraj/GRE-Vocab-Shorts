@@ -64,8 +64,34 @@ Live tracker for all vocabulary words in `D:\GRE-Vocab-Shorts\`.
 | acme | A | ✅ `topics/acme.json` | ✅ `vocab/A/sound/acme.wav` | ✅ `vocab/A/sound/acme.sync.json` | ✅ 7 scenes (`src/scenes/acme/`) | ⏳ committing |
 | acoustics | A | ✅ `topics/acoustics.json` | ✅ `vocab/A/sound/acoustics.wav` | ✅ `vocab/A/sound/acoustics.sync.json` | ✅ 7 scenes (`src/scenes/acoustics/`) | ⏳ committing |
 | acquiesce | A | ✅ `topics/acquiesce.json` | ✅ `vocab/A/sound/acquiesce.wav` | ✅ `vocab/A/sound/acquiesce.sync.json` | ✅ 7 scenes (`src/scenes/acquiesce/`) | ⏳ committing |
+| acquire | A | ✅ `topics/acquire.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| acquittal | A | ✅ `topics/acquittal.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| acrid | A | ✅ `topics/acrid.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| acrimonious | A | ✅ `topics/acrimonious.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| acrophobia | A | ✅ `topics/acrophobia.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| actuarial | A | ✅ `topics/actuarial.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| actuate | A | ✅ `topics/actuate.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| acuity | A | ✅ `topics/acuity.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| acumen | A | ✅ `topics/acumen.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| acute | A | ✅ `topics/acute.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| adage | A | ✅ `topics/adage.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| adamant | A | ✅ `topics/adamant.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| adapt | A | ✅ `topics/adapt.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| addendum | A | ✅ `topics/addendum.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| addiction | A | ✅ `topics/addiction.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| addle | A | ✅ `topics/addle.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| address | A | ✅ `topics/address.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| adept | A | ✅ `topics/adept.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| adhere | A | ✅ `topics/adhere.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
+| adherent | A | ✅ `topics/adherent.json` | ⏳ pending audio | ⏳ pending | ⏳ pending | ⏳ Batch 4 Step A |
 
-## Locked Batch Rules
-- Keep all rules from `style-guide.md`: zero `"GRE"` mention, zero social CTAs, minimum 90s (~210–250 Devanagari words), SVG-only (`heroMode: "svg"`), top-centered `• VOCAB POWER •` / glowing word badge, zero scene counters, audio in `vocab/<LETTER>/sound/`.
-- **Batch Step A** (up to 20 words): create `topics/<word>.json` with distinct dark palettes, update `BATCH_STATUS.md`, and output all Devanagari voiceover scripts in labeled copy-paste blocks (`### <word>`).
-- **Process ready audio**: scan `vocab/*/sound/` for unpushed words with `.mp3`/`.wav` ready, then one by one run `npm run audio -- --topic <word>`, build the 7 animated SVG scenes, verify with `--dry-run`, commit & push to `origin/main`, and update `BATCH_STATUS.md`.
+## Locked Batch Rules (v3 Hybrid Standard — Permanent)
+- Keep all rules from `style-guide.md`: zero `"GRE"` mention, zero social CTAs, minimum 90s (~210–250 Devanagari words), top-centered `• VOCAB POWER •` / glowing word badge, zero scene counters, zero card boxes, zero loupes on Scene 6, audio in `vocab/<LETTER>/sound/`.
+- **v3 Hybrid Visuals (Mandatory for all future words/batches):**
+  - **Style 3 (Detailed Cel-Shaded) transparent PNG hero visuals** for **Scenes 1, 3, 4, 6** (with **Scene 7** reusing Scene 1), saved at `src/scenes/<word>/asset/<word>_scene<XX>.png`.
+  - **Vocab Kruz flat-vector SVG + continuous GSAP motion** for **Scenes 2 & 5** (plus live glow/spark/annotation overlays on all scenes).
+- **Thumbnail & `0.1s` Tail Frame:** Use the settled **Scene 1 (`scene-01.html` at `t = 3.0s`)** frame with the full hero PNG for `out/<word>-thumbnail.png` and the `0.1s` tail frame (never the empty glow frame).
+- **Google Flow Prompt Format:** Always output all prompts in a **single copy-paste block** (`<wordname> scene<XX>` label + blank line gap between prompts).
+- **Bulk Image Cleanup:** Always run `python scripts/clean_and_prep_images.py src/scenes/*/asset` to strip trailing suffixes and erase the bottom-right sparkle watermark without clipping artwork.
+- **Batch Step A** (up to 20 words): create `topics/<word>.json` with distinct dark palettes, update `BATCH_STATUS.md`, and output all Devanagari voiceover scripts + single-block Google Flow PNG prompts.
+- **Process ready audio & assets**: run `python scripts/clean_and_prep_images.py src/scenes/*/asset`, run `npm run audio -- --topic <word>`, build the 7 v3 Hybrid scenes, verify with `--dry-run`, commit & push to `origin/main`, and update `BATCH_STATUS.md`.

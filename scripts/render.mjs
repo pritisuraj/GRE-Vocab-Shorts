@@ -319,6 +319,27 @@ async function extractScene1HeroSvg(scenesDir) {
   }
 }
 
+async function captureSettledScene1Thumbnail(scenesDir, outFile) {
+  const scene1 = sceneHtmlPath(scenesDir, 1);
+  if (!scene1) return false;
+  const browser = await puppeteer.launch({ headless: true, args: ["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage"] });
+  try {
+    const page = await browser.newPage();
+    await page.setViewport({ width: WIDTH, height: HEIGHT, deviceScaleFactor: 1 });
+    await page.goto(pathToFileURL(scene1).href, { waitUntil: "networkidle0" });
+    await page.evaluate(() => document.fonts.ready.then(() => true));
+    // Seek to a settled hero pose (3.0s into Scene 1) so PNG + SVG hero, badge & pill are fully visible
+    await seek(page, 3.0);
+    await new Promise((r) => setTimeout(r, 80));
+    await page.screenshot({ path: outFile, type: "png" });
+    return true;
+  } catch {
+    return false;
+  } finally {
+    await browser.close();
+  }
+}
+
 async function makeThumbnail({ topicData, palette, videoFile, duration, outFile }) {
   const p = paths(topicData.topic);
   const htmlFile = path.join(p.thumbnailsDir, `${topicData.topic}.html`);
@@ -327,7 +348,7 @@ async function makeThumbnail({ topicData, palette, videoFile, duration, outFile 
     try {
       const page = await browser.newPage();
       await page.setViewport({ width: WIDTH, height: HEIGHT, deviceScaleFactor: 1 });
-      await page.goto(pathToFileURL(htmlFile).href, { waitUntil: "load" });
+      await page.goto(pathToFileURL(htmlFile).href, { waitUntil: "networkidle0" });
       await page.evaluate(() => document.fonts.ready.then(() => true));
       await page.screenshot({ path: outFile, type: "png" });
     } finally {
@@ -336,22 +357,9 @@ async function makeThumbnail({ topicData, palette, videoFile, duration, outFile 
     return;
   }
 
-  // Dedicated high-impact title card using Scene 1 hero SVG + glowing word + • VOCAB POWER •
-  const heroSvg = await extractScene1HeroSvg(p.scenesDir);
-  if (heroSvg) {
-    const html = buildAutoThumbnailHtml(topicData, palette, heroSvg);
-    const browser = await puppeteer.launch({ headless: true, args: ["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage"] });
-    try {
-      const page = await browser.newPage();
-      await page.setViewport({ width: WIDTH, height: HEIGHT, deviceScaleFactor: 1 });
-      await page.setContent(html, { waitUntil: "load" });
-      await page.evaluate(() => document.fonts.ready.then(() => true));
-      await page.screenshot({ path: outFile, type: "png" });
-    } finally {
-      await browser.close();
-    }
-    return;
-  }
+  // v3 Hybrid Standard: Use settled Scene 1 frame (with full PNG hero + SVG motion/badge/pill)
+  const captured = await captureSettledScene1Thumbnail(p.scenesDir, outFile);
+  if (captured) return;
 
   const at = Math.max(0, Math.min(1.5, duration - 0.2));
   await run("ffmpeg", ["-y", "-ss", String(at), "-i", videoFile, "-frames:v", "1", outFile]);

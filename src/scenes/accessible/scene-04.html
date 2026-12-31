@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=1080, height=1920" />
-  <title>accessible — Root Word &amp; Etymology</title>
+  <title>accessible — Root Word & Etymology</title>
   <link rel="stylesheet" href="../../templates/v2/base.css" />
   <link rel="stylesheet" href="./theme.css" />
 </head>
@@ -21,56 +21,66 @@
       </div>
     </div>
 
-    <div class="hero-stage">
+    <div style="position:absolute;z-index:6;top:292px;left:0;right:0;text-align:center;font-size:34px;font-weight:900;letter-spacing:5px;color:#FACC15;text-shadow:0 0 22px rgba(250,204,21,0.4);">
+      LATIN ROOT ORIGIN
+    </div>
+
+    <!-- Hybrid Etymology Stage: Sculpted Stone Archway PNG + Clean Spaced Root Formula -->
+    <div class="hero-stage" style="top: 326px; height: 1180px;">
       <div class="hero-camera">
-        <svg class="hero-svg" viewBox="0 0 1020 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="stoneL" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.28" />
-              <stop offset="100%" stop-color="#132A3D" stop-opacity="0.94" />
-            </linearGradient>
-            <linearGradient id="stoneR" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.28" />
-              <stop offset="100%" stop-color="#132A3D" stop-opacity="0.94" />
-            </linearGradient>
-            <radialGradient id="etymAura" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#FACC15" stop-opacity="0.28" />
-              <stop offset="100%" stop-color="#0B1722" stop-opacity="0" />
-            </radialGradient>
-          </defs>
-          <path d="M120 880 L120 340 A390 250 0 0 1 900 340 L900 880" stroke="rgba(250, 204, 21, 0.22)" stroke-width="5" fill="rgba(19, 42, 61, 0.42)" />
-          <text x="510" y="138" text-anchor="middle" style="fill:#FACC15;font-size:36px" font-weight="900" letter-spacing="5">LATIN ROOT ORIGIN</text>
+        <div class="hybrid-hero-wrap">
+          <svg class="hybrid-svg-overlay" viewBox="0 0 1080 1180" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="s4ArchGlow" cx="50%" cy="48%" r="44%">
+                <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.34" />
+                <stop offset="56%" stop-color="#FACC15" stop-opacity="0.16" />
+                <stop offset="100%" stop-color="#0B1722" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <ellipse id="s4-aura" cx="540" cy="560" rx="340" ry="380" fill="url(#s4ArchGlow)" />
+          </svg>
 
-          <g id="root-branches" stroke-linecap="round">
-            <path id="root-l1" d="M276 446 C276 584, 404 590, 466 676" stroke="#2DD4BF" stroke-width="9" stroke-dasharray="16 12" />
-            <path id="root-r1" d="M744 446 C744 584, 616 590, 554 676" stroke="#F59E0B" stroke-width="9" stroke-dasharray="16 12" />
-            <line id="root-stem" x1="510" y1="538" x2="510" y2="656" stroke="#FACC15" stroke-width="8" stroke-dasharray="14 12" />
-          </g>
+          <img
+            id="s4-png"
+            class="hybrid-png"
+            src="./asset/accessible_scene04.png"
+            alt="Classical stone archway with teal converging walkways"
+            style="width: 960px; height: 1180px; transform: scale(1.15) translateY(-10px);"
+          />
 
-          <g id="root-left">
-            <rect x="136" y="196" width="280" height="248" rx="40" fill="url(#stoneL)" stroke="#2DD4BF" stroke-width="5" />
-            <text x="276" y="314" text-anchor="middle" style="fill:#F0F9FF;font-size:58px" font-weight="900">ad-</text>
-            <text x="276" y="374" text-anchor="middle" style="fill:#FACC15;font-size:30px" font-weight="800">toward</text>
-          </g>
+          <!-- Clean vertical stack inside open arch window — ZERO overlap -->
+          <svg class="hybrid-svg-overlay" viewBox="0 0 1080 1180" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path id="s4-flow-l" d="M446 472 L446 534 L506 534 L506 566" stroke="#2DD4BF" stroke-width="6" stroke-dasharray="12 10" stroke-linecap="round" />
+            <path id="s4-flow-r" d="M634 472 L634 534 L574 534 L574 566" stroke="#F59E0B" stroke-width="6" stroke-dasharray="12 10" stroke-linecap="round" />
+            <line id="s4-flow-c" x1="540" y1="670" x2="540" y2="736" stroke="#34D399" stroke-width="6" stroke-dasharray="12 10" stroke-linecap="round" />
 
-          <g id="root-plus">
-            <circle cx="510" cy="320" r="46" fill="#1A3852" stroke="#FACC15" stroke-width="5" />
-            <text x="510" y="340" text-anchor="middle" style="fill:#FACC15;font-size:56px" font-weight="900">+</text>
-          </g>
+            <!-- Row 1 inside arch: ad- + cedere -->
+            <g id="root-ad">
+              <rect x="366" y="362" width="160" height="110" rx="24" fill="rgba(11,23,34,0.92)" stroke="#2DD4BF" stroke-width="4" />
+              <text x="446" y="416" text-anchor="middle" style="fill:#99F6E4;font-size:44px" font-weight="900">ad-</text>
+              <text x="446" y="452" text-anchor="middle" style="fill:#F0F9FF;font-size:24px" font-weight="700">toward</text>
+            </g>
 
-          <g id="root-right">
-            <rect x="604" y="196" width="280" height="248" rx="40" fill="url(#stoneR)" stroke="#F59E0B" stroke-width="5" />
-            <text x="744" y="314" text-anchor="middle" style="fill:#F0F9FF;font-size:56px" font-weight="900">cedere</text>
-            <text x="744" y="374" text-anchor="middle" style="fill:#FACC15;font-size:30px" font-weight="800">to go / yield</text>
-          </g>
+            <g id="root-ced">
+              <rect x="554" y="362" width="160" height="110" rx="24" fill="rgba(11,23,34,0.92)" stroke="#F59E0B" stroke-width="4" />
+              <text x="634" y="416" text-anchor="middle" style="fill:#FDE68A;font-size:38px" font-weight="900">cedere</text>
+              <text x="634" y="452" text-anchor="middle" style="fill:#F0F9FF;font-size:24px" font-weight="700">to go</text>
+            </g>
 
-          <ellipse id="origin-glow" cx="510" cy="770" rx="340" ry="140" fill="url(#etymAura)" />
-          <g id="root-result">
-            <rect x="170" y="666" width="680" height="196" rx="40" fill="#1A3852" stroke="#FACC15" stroke-width="5" />
-            <text x="510" y="762" text-anchor="middle" style="fill:#F0F9FF;font-size:62px" font-weight="900" letter-spacing="4">ACCESSIBLE</text>
-            <text x="510" y="820" text-anchor="middle" style="fill:#FACC15;font-size:32px" font-weight="800">“easy to reach or enter”</text>
-          </g>
-        </svg>
+            <!-- Row 2 inside arch: -ible -->
+            <g id="root-ible">
+              <rect x="448" y="566" width="184" height="104" rx="24" fill="rgba(11,23,34,0.92)" stroke="#34D399" stroke-width="4" />
+              <text x="540" y="616" text-anchor="middle" style="fill:#A7F3D0;font-size:42px" font-weight="900">-ible</text>
+              <text x="540" y="652" text-anchor="middle" style="fill:#F0F9FF;font-size:24px" font-weight="700">able to be</text>
+            </g>
+
+            <!-- Row 3 lower arch doorway: ACCESSIBLE -->
+            <g id="root-res">
+              <rect x="330" y="736" width="420" height="86" rx="28" fill="rgba(11,23,34,0.95)" stroke="#FACC15" stroke-width="4.5" />
+              <text x="540" y="793" text-anchor="middle" style="fill:#FEF08A;font-size:46px" font-weight="900" letter-spacing="3">ACCESSIBLE</text>
+            </g>
+          </svg>
+        </div>
       </div>
     </div>
 
@@ -84,18 +94,17 @@
   <script>
     window.registerScene("accessible-scene-04", 16.14, function (tl, ctx) {
       const dur = ctx.duration;
-      tl.from("#root-left", { scale: 0.78, x: -54, opacity: 0, duration: 0.65, ease: "back.out(1.6)", svgOrigin: "276 320" }, 0.15);
-      tl.from("#root-plus", { scale: 0, opacity: 0, duration: 0.4, ease: "back.out(1.9)", svgOrigin: "510 320" }, 0.6);
-      tl.from("#root-right", { scale: 0.78, x: 54, opacity: 0, duration: 0.65, ease: "back.out(1.6)", svgOrigin: "744 320" }, 0.85);
-      tl.from("#root-branches", { opacity: 0, duration: 0.55, ease: "power2.out" }, 1.2);
-      tl.from("#root-result", { scale: 0.84, opacity: 0, duration: 0.65, ease: "back.out(1.6)", svgOrigin: "510 764" }, 1.65);
-      ctx.ambient.strokeDash(tl, document.getElementById("root-l1"), dur, -42 * dur);
-      ctx.ambient.strokeDash(tl, document.getElementById("root-r1"), dur, -42 * dur);
-      ctx.ambient.strokeDash(tl, document.getElementById("root-stem"), dur, -36 * dur);
-      ctx.ambient.float(tl, "#root-left", dur, -12, 3.0);
-      ctx.ambient.float(tl, "#root-right", dur, 12, 3.0);
-      ctx.ambient.pulse(tl, "#origin-glow", dur, 1.14, 2.6, "510px 770px");
-      tl.to("#root-plus", { scale: 1.12, duration: 1.2, yoyo: true, repeat: Math.ceil(dur / 1.2), ease: "sine.inOut", svgOrigin: "510 320" }, 1.1);
+      tl.from("#s4-png", { y: 24, opacity: 0, duration: 0.72, ease: "power2.out" }, 0.05);
+      tl.from("#root-ad", { y: -18, opacity: 0, duration: 0.5, ease: "back.out(1.6)" }, 0.45);
+      tl.from("#root-ced", { y: -18, opacity: 0, duration: 0.5, ease: "back.out(1.6)" }, 0.65);
+      tl.from("#root-ible", { y: 18, opacity: 0, duration: 0.5, ease: "back.out(1.6)" }, 0.9);
+      tl.from("#root-res", { y: 18, opacity: 0, duration: 0.55, ease: "back.out(1.7)" }, 1.25);
+
+      ctx.ambient.strokeDash(tl, document.getElementById("s4-flow-l"), dur, -38 * dur);
+      ctx.ambient.strokeDash(tl, document.getElementById("s4-flow-r"), dur, -38 * dur);
+      ctx.ambient.strokeDash(tl, document.getElementById("s4-flow-c"), dur, -38 * dur);
+      ctx.ambient.pulse(tl, "#s4-aura", dur, 1.14, 2.8, "540px 560px");
+      ctx.ambient.pulse(tl, ".hero-badge", dur, 1.025, 3.4);
     });
   </script>
 </body>

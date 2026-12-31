@@ -158,6 +158,26 @@ def download_and_extract_artifact(
     return extracted_names
 
 
+def find_gh() -> str | None:
+    found = shutil.which("gh")
+    if found:
+        return found
+    for candidate in (r"C:\Program Files\GitHub CLI\gh.exe", r"C:\Program Files (x86)\GitHub CLI\gh.exe"):
+        if os.path.exists(candidate):
+            return candidate
+    return None
+
+
+def delete_remote_artifact(repo: str, art_id: int) -> bool:
+    gh = find_gh() or "gh"
+    cmd = [gh, "api", "-X", "DELETE", f"repos/{repo}/actions/artifacts/{art_id}"]
+    res = subprocess.run(cmd, capture_output=True, text=True)
+    if res.returncode != 0:
+        log(f"WARN: Could not delete remote artifact #{art_id}: {res.stderr.strip()}")
+        return False
+    return True
+
+
 def poll_once(
     repo: str,
     workflow: str,
@@ -165,6 +185,7 @@ def poll_once(
     state_path: Path,
     downloaded: Set[int],
     limit: int = 5,
+    auto_delete: bool = True,
 ) -> int:
     runs = list_recent_runs(repo, workflow, limit=limit)
     if not runs:
@@ -196,6 +217,9 @@ def poll_once(
                 new_count += 1
                 summary = " + ".join(files) if files else "(no .mp4/.png inside)"
                 log(f"Downloaded & extracted: {summary}  [{art_name}]")
+                if auto_delete and files:
+                    if delete_remote_artifact(repo, art_id):
+                        log(f"Deleted remote artifact #{art_id} ({art_name}) to free GitHub storage")
             except Exception as exc:
                 log(f"ERROR downloading {art_name} (#{art_id}): {exc}")
 
@@ -219,11 +243,13 @@ def main() -> None:
     parser.add_argument("--interval", type=int, default=DEFAULT_INTERVAL, help=f"Poll interval seconds (default: {DEFAULT_INTERVAL})")
     parser.add_argument("--runs", type=int, default=5, help="How many recent workflow runs to check (default: 5)")
     parser.add_argument("--once", action="store_true", help="Run a single check and exit.")
+    parser.add_argument("--keep-remote", action="store_true", help="Do not delete artifacts from GitHub after download.")
     args = parser.parse_args()
 
     repo_root = Path(__file__).resolve().parent.parent
     state_path = repo_root / STATE_FILENAME
     dest_dir = Path(args.dest)
+    auto_delete = not args.keep_remote
 
     if not check_gh():
         sys.exit(1)
@@ -231,6 +257,7 @@ def main() -> None:
     downloaded = load_state(state_path)
     log(f"Watcher started | repo={args.repo} | workflow={args.workflow}")
     log(f"Output folder   | {dest_dir}")
+    log(f"Auto-delete     | {'ON (frees GitHub 500 MB quota)' if auto_delete else 'OFF (--keep-remote)'}")
     log(f"Tracked IDs     | {len(downloaded)} already downloaded ({state_path.name})")
 
     try:
@@ -242,6 +269,7 @@ def main() -> None:
                 state_path=state_path,
                 downloaded=downloaded,
                 limit=args.runs,
+                auto_delete=auto_delete,
             )
             if args.once:
                 break
